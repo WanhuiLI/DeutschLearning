@@ -1,39 +1,259 @@
-const seed = [
-  ["der","Mann","男人"],["der","Vater","父亲"],["der","Bruder","兄弟"],["der","Freund","朋友（男）"],["der","Lehrer","男老师"],["der","Arzt","男医生"],["der","Name","名字"],["der","Junge","男孩"],["der","Mensch","人"],["der","Herr","先生"],
-  ["der","Tag","白天；日子"],["der","Morgen","早晨"],["der","Abend","傍晚"],["der","Monat","月份"],["der","Bahnhof","火车站"],["der","Zug","火车"],["der","Bus","公交车"],["der","Flughafen","机场"],["der","Weg","路；方法"],["der","Park","公园"],
-  ["der","Tisch","桌子"],["der","Stuhl","椅子"],["der","Schrank","柜子"],["der","Computer","电脑"],["der","Schlüssel","钥匙"],["der","Hund","狗"],["der","Fisch","鱼"],["der","Apfel","苹果"],["der","Kaffee","咖啡"],["der","Tee","茶"],
-  ["der","Käse","奶酪"],["der","Reis","米饭"],["der","Wein","葡萄酒"],["der","Saft","果汁"],["der","Kuchen","蛋糕"],["der","Salat","沙拉"],["der","Beruf","职业"],["der","Preis","价格"],["der","Termin","预约；约会"],["der","Urlaub","假期"],
-  ["der","Geburtstag","生日"],["der","Film","电影"],["der","Brief","信件"],["der","Fehler","错误"],["der","Plan","计划"],["der","Besuch","拜访；访问"],["der","Spaß","乐趣"],["der","Anfang","开始"],["der","Schluss","结束"],["der","Löffel","勺子"],
-  ["die","Frau","女人；妻子"],["die","Mutter","母亲"],["die","Schwester","姐妹"],["die","Tochter","女儿"],["die","Freundin","朋友（女）"],["die","Lehrerin","女老师"],["die","Ärztin","女医生"],["die","Familie","家庭"],["die","Zeit","时间"],["die","Woche","星期"],
-  ["die","Stunde","小时"],["die","Minute","分钟"],["die","Nacht","夜晚"],["die","Arbeit","工作"],["die","Schule","学校"],["die","Sprache","语言"],["die","Frage","问题"],["die","Antwort","回答"],["die","Stadt","城市"],["die","Straße","街道"],
-  ["die","Wohnung","公寓"],["die","Tür","门"],["die","Wand","墙"],["die","Küche","厨房"],["die","Tasche","包"],["die","Lampe","灯"],["die","Uhr","钟；手表"],["die","Zeitung","报纸"],["die","Musik","音乐"],["die","Milch","牛奶"],
-  ["die","Butter","黄油"],["die","Banane","香蕉"],["die","Orange","橙子"],["die","Tomate","西红柿"],["die","Kartoffel","土豆"],["die","Flasche","瓶子"],["die","Rechnung","账单"],["die","Hilfe","帮助"],["die","Idee","想法"],["die","Sonne","太阳"],
-  ["die","Welt","世界"],["die","Farbe","颜色"],["die","Reise","旅行"],["die","Seite","页；一边"],["die","Nachricht","消息"],["die","Haltestelle","车站；站点"],["die","Bäckerei","面包店"],["die","Jacke","夹克"],["die","Brille","眼镜"],["die","Gabel","叉子"],
-  ["das","Kind","孩子"],["das","Mädchen","女孩"],["das","Baby","婴儿"],["das","Haus","房子"],["das","Zimmer","房间"],["das","Bett","床"],["das","Fenster","窗户"],["das","Buch","书"],["das","Heft","练习本"],["das","Handy","手机"],
-  ["das","Telefon","电话"],["das","Auto","汽车"],["das","Fahrrad","自行车"],["das","Bild","图画；图片"],["das","Foto","照片"],["das","Geld","钱"],["das","Essen","食物；饭"],["das","Frühstück","早餐"],["das","Brot","面包"],["das","Ei","鸡蛋"],
-  ["das","Fleisch","肉"],["das","Gemüse","蔬菜"],["das","Obst","水果"],["das","Bier","啤酒"],["das","Wasser","水"],["das","Wetter","天气"],["das","Meer","海"],["das","Land","国家；乡村"],["das","Dorf","村庄"],["das","Hotel","酒店"],
-  ["das","Kino","电影院"],["das","Restaurant","餐馆"],["das","Geschäft","商店"],["das","Spiel","游戏"],["das","Gespräch","谈话"],["das","Problem","问题"],["das","Beispiel","例子"],["das","Ergebnis","结果"],["das","Leben","生活；生命"],["das","Ende","结尾"],
-  ["das","Licht","光；灯"],["das","Feuer","火"],["das","Kleid","连衣裙"],["das","Hemd","衬衫"],["das","Auge","眼睛"],["das","Ohr","耳朵"],["das","Bein","腿"],["das","Gesicht","脸"],["das","Herz","心"],["das","Krankenhaus","医院"]
-].map(([gender,word,meaning])=>({id:`seed-${word.toLowerCase()}`,gender,word,meaning,interval:0,due:0,seen:0,custom:false}));
+const KEY = "wortkarte-v1";
+const colors = { der: "#c9e6f3", die: "#f5d3cf", das: "#f3e5b7" };
+let data = loadLocal();
+let genderFilter = "all";
+let levelFilter = "all";
+let showChinese = Boolean(data.showChinese);
+let current = null;
+let toastTimer;
 
-const KEY="wortkarte-v1";const colors={der:"#c9e6f3",die:"#f5d3cf",das:"#f3e5b7"};let data=load();let filter="all";let current=null;let toastTimer;
-const stage=document.querySelector("#stage"),rating=document.querySelector("#rating"),dialog=document.querySelector("#addDialog"),helpDialog=document.querySelector("#helpDialog");
-function load(){try{const saved=JSON.parse(localStorage.getItem(KEY));if(saved&&Array.isArray(saved.cards))return saved}catch{}return{cards:seed,day:"",today:0}}
-function save(){localStorage.setItem(KEY,JSON.stringify(data))}
-function dayKey(){const d=new Date();return`${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`}
-function today(){if(data.day!==dayKey()){data.day=dayKey();data.today=0;save()}return data.today||0}
-function eligible(){const now=Date.now();return data.cards.filter(c=>(filter==="all"||c.gender===filter)&&(!c.due||c.due<=now))}
-function choose(){const pool=eligible();if(!pool.length){current=null;render();return}pool.sort((a,b)=>(a.interval-b.interval)||((a.seen||0)-(b.seen||0)));const unseen=pool.filter(c=>!c.seen);current=(unseen.length?unseen:pool)[Math.floor(Math.random()*Math.min(unseen.length||pool.length,4))];render()}
-function render(){const done=today();document.querySelector("#dailyLabel").textContent=`今日复习 ${done} / 15`;document.querySelector("#dailySub").textContent=done>=15?"今日目标完成，做得很好":"每天一点点，积累看得见";document.querySelector("#dailyBar").style.width=`${Math.min(done/15*100,100)}%`;document.querySelector("#deckCount").textContent=`词库 · ${data.cards.length} 个名词`;
-  document.querySelectorAll(".filter").forEach(b=>b.classList.toggle("active",b.dataset.filter===filter));
-  if(!current){rating.hidden=true;stage.innerHTML=`<div class="empty"><div class="empty-icon">☀️</div><h2>这一轮复习完成了</h2><p>${filter==="all"?"到期的卡片都复习完啦。":"这个词性目前没有到期卡片。"}<br>明天再来，记忆会更牢。</p><button id="showAll">继续看词库</button></div>`;document.querySelector("#showAll").onclick=()=>{filter="all";choose()};return}
-  const idx=data.cards.filter(c=>filter==="all"||c.gender===filter).findIndex(c=>c.id===current.id)+1,total=data.cards.filter(c=>filter==="all"||c.gender===filter).length;const flipped=current._flipped;stage.innerHTML=`<article class="card ${flipped?"flipped":""}" tabindex="0" role="button" aria-label="${flipped?"德语答案，点击返回题面":"中文提示，点击翻看答案"}"><div class="face front"><span class="tiny-label">先回忆冠词</span><span class="card-count">${String(idx).padStart(2,"0")} / ${String(total).padStart(2,"0")}</span><div class="meaning">${escapeHtml(current.meaning)}</div><div class="hint">想一想：der、die 还是 das？</div><div class="flipmark">轻点卡片翻面 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h13l-3-3M20 16H7l3 3"/><path d="M17 5l3 3-3 3M7 13l-3 3 3 3"/></svg></div></div><div class="face back" style="--gender-bg:${colors[current.gender]}"><span class="answer-label">${current.gender==="der"?"阳性 · MASCULINE":current.gender==="die"?"阴性 · FEMININE":"中性 · NEUTER"}</span><div class="answer-word"><span class="article">${current.gender}</span> ${escapeHtml(current.word)}</div><div class="translation">${escapeHtml(current.meaning)}</div><div class="gender-pill">${current.gender} · ${current.gender==="der"?"阳性":current.gender==="die"?"阴性":"中性"}</div><div class="flipmark">轻点返回题面</div></div></article>`;
-  const card=stage.querySelector(".card");card.onclick=()=>{current._flipped=!current._flipped;render()};card.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();current._flipped=!current._flipped;render()}};rating.hidden=!flipped;document.querySelector("#nextInterval").textContent=current.interval>=6?"30 天后复习":current.interval>=3?"7 天后复习":current.interval>=1?"3 天后复习":"明天复习";
+const stage = document.querySelector("#stage");
+const rating = document.querySelector("#rating");
+const addDialog = document.querySelector("#addDialog");
+const helpDialog = document.querySelector("#helpDialog");
+
+function loadLocal() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY));
+    if (saved && Array.isArray(saved.cards)) return saved;
+  } catch {}
+  return { cards: [], day: "", today: 0, showChinese: false };
 }
-function rate(kind){if(!current)return;current.seen=(current.seen||0)+1;data.today=today()+1;data.day=dayKey();if(kind==="again"){current.due=Date.now()+10*60*1000;current.interval=0;showToast("已加入稍后复习") }else if(kind==="hard"){current.due=Date.now()+24*60*60*1000;current.interval=Math.max(1,current.interval);showToast("明天再复习这张") }else{const steps=[1,3,7,14,30];const n=Math.min(current.interval,steps.length-1);current.interval=n+1;current.due=Date.now()+steps[n]*24*60*60*1000;showToast("记得不错，已安排下次复习") }delete current._flipped;save();choose()}
-function showToast(msg){const el=document.querySelector("#toast");el.textContent=msg;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),1800)}
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-document.querySelectorAll(".filter").forEach(b=>b.onclick=()=>{filter=b.dataset.filter;choose()});document.querySelectorAll(".rate").forEach(b=>b.onclick=()=>rate(b.dataset.rate));document.querySelector("#addBtn").onclick=()=>dialog.showModal();document.querySelector("#closeDialog").onclick=()=>dialog.close();document.querySelector("#helpBtn").onclick=()=>helpDialog.showModal();document.querySelector("#closeHelp").onclick=()=>helpDialog.close();
-let chosen="der";document.querySelectorAll(".gender-choice").forEach(b=>b.onclick=()=>{chosen=b.dataset.g;document.querySelectorAll(".gender-choice").forEach(x=>x.classList.toggle("selected",x===b))});
-document.querySelector("#addForm").onsubmit=e=>{e.preventDefault();const word=document.querySelector("#wordInput").value.trim();const meaning=document.querySelector("#meaningInput").value.trim();if(!word||!meaning)return;data.cards.push({id:`custom-${Date.now()}`,gender:chosen,word:word[0].toLocaleUpperCase()+word.slice(1),meaning,interval:0,due:0,seen:0,custom:true});save();dialog.close();e.target.reset();chosen="der";document.querySelectorAll(".gender-choice").forEach(x=>x.classList.toggle("selected",x.dataset.g==="der"));filter="all";showToast("新词已加入词库");choose()};
-if("serviceWorker"in navigator&&location.protocol.startsWith("http")){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}))}choose();
+
+function save() {
+  data.showChinese = showChinese;
+  localStorage.setItem(KEY, JSON.stringify(data));
+}
+
+function dayKey() {
+  const d = new Date();
+  return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+}
+
+function today() {
+  if (data.day !== dayKey()) {
+    data.day = dayKey();
+    data.today = 0;
+    save();
+  }
+  return data.today || 0;
+}
+
+function mergeVocabulary(vocab) {
+  const old = new Map(data.cards.map(card => [card.id, card]));
+  const knownIds = new Set(vocab.map(card => card.id));
+  const cards = vocab.map(card => {
+    const previous = old.get(card.id) || {};
+    return {
+      ...card,
+      interval: previous.interval || 0,
+      due: previous.due || 0,
+      seen: previous.seen || 0,
+      custom: false
+    };
+  });
+  for (const card of data.cards) {
+    if (card.custom && !knownIds.has(card.id)) {
+      cards.push({ ...card, en: card.en || "", level: card.level || "A1" });
+    }
+  }
+  data.cards = cards;
+  if (data.day !== dayKey()) {
+    data.day = dayKey();
+    data.today = 0;
+  }
+  save();
+}
+
+function filteredCards() {
+  return data.cards.filter(card =>
+    (genderFilter === "all" || card.gender === genderFilter) &&
+    (levelFilter === "all" || card.level === levelFilter)
+  );
+}
+
+function eligibleCards() {
+  const now = Date.now();
+  return filteredCards().filter(card => !card.due || card.due <= now);
+}
+
+function choose() {
+  const pool = eligibleCards();
+  if (!pool.length) {
+    current = null;
+    render();
+    return;
+  }
+  pool.sort((a, b) => (a.interval - b.interval) || ((a.seen || 0) - (b.seen || 0)));
+  const unseen = pool.filter(card => !card.seen);
+  const choices = unseen.length ? unseen : pool;
+  current = choices[Math.floor(Math.random() * Math.min(choices.length, 5))];
+  delete current._flipped;
+  render();
+}
+
+function render() {
+  const done = today();
+  document.querySelector("#dailyLabel").textContent = `今日复习 ${done} / 15`;
+  document.querySelector("#dailySub").textContent = done >= 15 ? "今日目标完成，做得很好" : "每天一点点，积累看得见";
+  document.querySelector("#dailyBar").style.width = `${Math.min(done / 15 * 100, 100)}%`;
+  document.querySelector("#deckCount").textContent = `词库 · ${data.cards.length} 个名词`;
+  document.querySelectorAll(".filter").forEach(button => button.classList.toggle("active", button.dataset.filter === genderFilter));
+  document.querySelectorAll(".level-filter").forEach(button => button.classList.toggle("active", button.dataset.level === levelFilter));
+
+  const list = filteredCards();
+  if (!current) {
+    rating.hidden = true;
+    const filterName = levelFilter === "all" ? "当前筛选" : levelFilter;
+    stage.innerHTML = `<div class="empty"><div class="empty-icon">☀️</div><h2>这一轮复习完成了</h2><p>${filterName}里到期的卡片都复习完啦。<br>明天再来，记忆会更牢。</p><button id="showAll">继续看全部词卡</button></div>`;
+    document.querySelector("#showAll").onclick = () => { genderFilter = "all"; levelFilter = "all"; choose(); };
+    return;
+  }
+
+  const index = list.findIndex(card => card.id === current.id) + 1;
+  const flipped = Boolean(current._flipped);
+  stage.innerHTML = `<article class="card ${flipped ? "flipped" : ""}" tabindex="0" role="button" aria-label="${flipped ? "德语答案，点击返回题面" : "英文提示，点击翻看答案"}">
+    <div class="face front">
+      <span class="tiny-label">EN → DE</span>
+      <div class="front-tools"><span class="card-count">${String(index).padStart(2, "0")} / ${String(list.length).padStart(2, "0")}</span><button class="zh-toggle" type="button" aria-label="${showChinese ? "隐藏中文" : "显示中文"}">${showChinese ? "隐藏中文" : "中文 +"}</button></div>
+      <div class="meaning-en">${escapeHtml(current.en || "Add an English meaning")}</div>
+      <div class="meaning-zh" ${showChinese ? "" : "hidden"}>${escapeHtml(current.zh || current.meaning || "")}</div>
+      <div class="hint">想一想：der、die 还是 das？</div>
+      <div class="flipmark">轻点卡片翻面 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h13l-3-3M20 16H7l3 3"/><path d="M17 5l3 3-3 3M7 13l-3 3 3 3"/></svg></div>
+    </div>
+    <div class="face back" style="--gender-bg:${colors[current.gender]}">
+      <span class="answer-label">${current.gender === "der" ? "阳性 · MASCULINE" : current.gender === "die" ? "阴性 · FEMININE" : "中性 · NEUTER"}</span>
+      <div class="answer-word"><span class="word-text"><span class="article">${current.gender}</span> ${escapeHtml(current.word)}</span><button class="speech-btn" type="button" aria-label="播放德语发音"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6l-5 4H4z"/><path d="M17 9a5 5 0 010 6M19.5 6.5a9 9 0 010 11"/></svg>发音</button></div>
+      <div class="translation-en">${escapeHtml(current.en || "")}</div>
+      <div class="translation">${escapeHtml(current.zh || current.meaning || "")}</div>
+      <div class="gender-pill">${current.gender} · ${current.gender === "der" ? "阳性" : current.gender === "die" ? "阴性" : "中性"}</div>
+      <div class="level-pill">${escapeHtml(current.level)} · CEFR</div>
+      <div class="flipmark">轻点返回题面</div>
+    </div>
+  </article>`;
+
+  const card = stage.querySelector(".card");
+  card.onclick = () => { current._flipped = !current._flipped; render(); };
+  card.onkeydown = event => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      current._flipped = !current._flipped;
+      render();
+    }
+  };
+  stage.querySelector(".zh-toggle").onclick = event => {
+    event.stopPropagation();
+    showChinese = !showChinese;
+    save();
+    render();
+  };
+  stage.querySelector(".speech-btn").onclick = event => {
+    event.stopPropagation();
+    speakCurrent();
+  };
+  rating.hidden = !flipped;
+  const intervals = [1, 3, 7, 14, 30];
+  const next = `${intervals[Math.min(current.interval, intervals.length - 1)]} 天后复习`;
+  document.querySelector("#nextInterval").textContent = next;
+}
+
+function speakCurrent() {
+  if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+    showToast("这台设备暂不支持网页语音");
+    return;
+  }
+  const synth = window.speechSynthesis;
+  const utterance = new SpeechSynthesisUtterance(`${current.gender} ${current.word}`);
+  utterance.lang = "de-DE";
+  utterance.rate = 0.88;
+  const germanVoice = synth.getVoices().find(voice => voice.lang.toLowerCase().startsWith("de"));
+  if (germanVoice) utterance.voice = germanVoice;
+  synth.cancel();
+  synth.speak(utterance);
+}
+
+function rate(kind) {
+  if (!current) return;
+  current.seen = (current.seen || 0) + 1;
+  data.today = today() + 1;
+  data.day = dayKey();
+  if (kind === "again") {
+    current.due = Date.now() + 10 * 60 * 1000;
+    current.interval = 0;
+    showToast("已加入稍后复习");
+  } else if (kind === "hard") {
+    current.due = Date.now() + 24 * 60 * 60 * 1000;
+    current.interval = Math.max(1, current.interval);
+    showToast("明天再复习这张");
+  } else {
+    const steps = [1, 3, 7, 14, 30];
+    const index = Math.min(current.interval, steps.length - 1);
+    current.interval = index + 1;
+    current.due = Date.now() + steps[index] * 24 * 60 * 60 * 1000;
+    showToast("记得不错，已安排下次复习");
+  }
+  save();
+  choose();
+}
+
+function showToast(message) {
+  const element = document.querySelector("#toast");
+  element.textContent = message;
+  element.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => element.classList.remove("show"), 1800);
+}
+
+function escapeHtml(value) {
+  return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
+}
+
+document.querySelectorAll(".filter").forEach(button => button.onclick = () => { genderFilter = button.dataset.filter; choose(); });
+document.querySelectorAll(".level-filter").forEach(button => button.onclick = () => { levelFilter = button.dataset.level; choose(); });
+document.querySelectorAll(".rate").forEach(button => button.onclick = () => rate(button.dataset.rate));
+document.querySelector("#addBtn").onclick = () => addDialog.showModal();
+document.querySelector("#closeDialog").onclick = () => addDialog.close();
+document.querySelector("#helpBtn").onclick = () => helpDialog.showModal();
+document.querySelector("#closeHelp").onclick = () => helpDialog.close();
+
+let chosenGender = "der";
+document.querySelectorAll(".gender-choice").forEach(button => button.onclick = () => {
+  chosenGender = button.dataset.g;
+  document.querySelectorAll(".gender-choice").forEach(choice => choice.classList.toggle("selected", choice === button));
+});
+
+document.querySelector("#addForm").onsubmit = event => {
+  event.preventDefault();
+  const word = document.querySelector("#wordInput").value.trim();
+  const en = document.querySelector("#englishInput").value.trim();
+  const zh = document.querySelector("#meaningInput").value.trim();
+  const level = document.querySelector("#levelInput").value;
+  if (!word || !en || !zh) return;
+  data.cards.push({ id: `custom-${Date.now()}`, gender: chosenGender, word: word[0].toLocaleUpperCase() + word.slice(1), en, zh, meaning: zh, level, interval: 0, due: 0, seen: 0, custom: true });
+  save();
+  addDialog.close();
+  event.target.reset();
+  chosenGender = "der";
+  document.querySelectorAll(".gender-choice").forEach(choice => choice.classList.toggle("selected", choice.dataset.g === "der"));
+  genderFilter = "all";
+  levelFilter = "all";
+  showToast("新词已加入词库");
+  choose();
+};
+
+async function initialize() {
+  try {
+    const response = await fetch("./vocab.json");
+    if (!response.ok) throw new Error("Vocabulary could not be loaded");
+    mergeVocabulary(await response.json());
+    choose();
+  } catch {
+    stage.innerHTML = `<div class="empty"><div class="empty-icon">📚</div><h2>词库暂时打不开</h2><p>请保持网络连接后刷新页面。</p></div>`;
+    rating.hidden = true;
+  }
+}
+
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+}
+initialize();

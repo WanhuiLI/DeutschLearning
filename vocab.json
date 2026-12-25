@@ -1,0 +1,5162 @@
+[
+  {
+    "id": "seed-mann",
+    "gender": "der",
+    "word": "Mann",
+    "en": "man",
+    "zh": "男人",
+    "level": "A1"
+  },
+  {
+    "id": "seed-vater",
+    "gender": "der",
+    "word": "Vater",
+    "en": "father",
+    "zh": "父亲",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bruder",
+    "gender": "der",
+    "word": "Bruder",
+    "en": "brother",
+    "zh": "兄弟",
+    "level": "A1"
+  },
+  {
+    "id": "seed-freund",
+    "gender": "der",
+    "word": "Freund",
+    "en": "male friend",
+    "zh": "朋友（男）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-lehrer",
+    "gender": "der",
+    "word": "Lehrer",
+    "en": "teacher",
+    "zh": "男老师",
+    "level": "A1"
+  },
+  {
+    "id": "seed-arzt",
+    "gender": "der",
+    "word": "Arzt",
+    "en": "doctor",
+    "zh": "男医生",
+    "level": "A1"
+  },
+  {
+    "id": "seed-name",
+    "gender": "der",
+    "word": "Name",
+    "en": "name",
+    "zh": "名字",
+    "level": "A1"
+  },
+  {
+    "id": "seed-junge",
+    "gender": "der",
+    "word": "Junge",
+    "en": "boy",
+    "zh": "男孩",
+    "level": "A1"
+  },
+  {
+    "id": "seed-mensch",
+    "gender": "der",
+    "word": "Mensch",
+    "en": "person",
+    "zh": "人",
+    "level": "A1"
+  },
+  {
+    "id": "seed-herr",
+    "gender": "der",
+    "word": "Herr",
+    "en": "sir; Mr.",
+    "zh": "先生",
+    "level": "A1"
+  },
+  {
+    "id": "seed-tag",
+    "gender": "der",
+    "word": "Tag",
+    "en": "day",
+    "zh": "白天；日子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-morgen",
+    "gender": "der",
+    "word": "Morgen",
+    "en": "morning",
+    "zh": "早晨",
+    "level": "A1"
+  },
+  {
+    "id": "seed-abend",
+    "gender": "der",
+    "word": "Abend",
+    "en": "evening",
+    "zh": "傍晚",
+    "level": "A1"
+  },
+  {
+    "id": "seed-monat",
+    "gender": "der",
+    "word": "Monat",
+    "en": "month",
+    "zh": "月份",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bahnhof",
+    "gender": "der",
+    "word": "Bahnhof",
+    "en": "train station",
+    "zh": "火车站",
+    "level": "A1"
+  },
+  {
+    "id": "seed-zug",
+    "gender": "der",
+    "word": "Zug",
+    "en": "train",
+    "zh": "火车",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bus",
+    "gender": "der",
+    "word": "Bus",
+    "en": "bus",
+    "zh": "公交车",
+    "level": "A1"
+  },
+  {
+    "id": "seed-flughafen",
+    "gender": "der",
+    "word": "Flughafen",
+    "en": "airport",
+    "zh": "机场",
+    "level": "A2"
+  },
+  {
+    "id": "seed-weg",
+    "gender": "der",
+    "word": "Weg",
+    "en": "way; path",
+    "zh": "路；方法",
+    "level": "A1"
+  },
+  {
+    "id": "seed-park",
+    "gender": "der",
+    "word": "Park",
+    "en": "park",
+    "zh": "公园",
+    "level": "A1"
+  },
+  {
+    "id": "seed-tisch",
+    "gender": "der",
+    "word": "Tisch",
+    "en": "table",
+    "zh": "桌子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-stuhl",
+    "gender": "der",
+    "word": "Stuhl",
+    "en": "chair",
+    "zh": "椅子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-schrank",
+    "gender": "der",
+    "word": "Schrank",
+    "en": "wardrobe",
+    "zh": "柜子",
+    "level": "A2"
+  },
+  {
+    "id": "seed-computer",
+    "gender": "der",
+    "word": "Computer",
+    "en": "computer",
+    "zh": "电脑",
+    "level": "A1"
+  },
+  {
+    "id": "seed-schlüssel",
+    "gender": "der",
+    "word": "Schlüssel",
+    "en": "key",
+    "zh": "钥匙",
+    "level": "A2"
+  },
+  {
+    "id": "seed-hund",
+    "gender": "der",
+    "word": "Hund",
+    "en": "dog",
+    "zh": "狗",
+    "level": "A1"
+  },
+  {
+    "id": "seed-fisch",
+    "gender": "der",
+    "word": "Fisch",
+    "en": "fish",
+    "zh": "鱼",
+    "level": "A1"
+  },
+  {
+    "id": "seed-apfel",
+    "gender": "der",
+    "word": "Apfel",
+    "en": "apple",
+    "zh": "苹果",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kaffee",
+    "gender": "der",
+    "word": "Kaffee",
+    "en": "coffee",
+    "zh": "咖啡",
+    "level": "A1"
+  },
+  {
+    "id": "seed-tee",
+    "gender": "der",
+    "word": "Tee",
+    "en": "tea",
+    "zh": "茶",
+    "level": "A1"
+  },
+  {
+    "id": "seed-käse",
+    "gender": "der",
+    "word": "Käse",
+    "en": "cheese",
+    "zh": "奶酪",
+    "level": "A1"
+  },
+  {
+    "id": "seed-reis",
+    "gender": "der",
+    "word": "Reis",
+    "en": "rice",
+    "zh": "米饭",
+    "level": "A1"
+  },
+  {
+    "id": "seed-wein",
+    "gender": "der",
+    "word": "Wein",
+    "en": "wine",
+    "zh": "葡萄酒",
+    "level": "A1"
+  },
+  {
+    "id": "seed-saft",
+    "gender": "der",
+    "word": "Saft",
+    "en": "juice",
+    "zh": "果汁",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kuchen",
+    "gender": "der",
+    "word": "Kuchen",
+    "en": "cake",
+    "zh": "蛋糕",
+    "level": "A1"
+  },
+  {
+    "id": "seed-salat",
+    "gender": "der",
+    "word": "Salat",
+    "en": "salad",
+    "zh": "沙拉",
+    "level": "A1"
+  },
+  {
+    "id": "seed-beruf",
+    "gender": "der",
+    "word": "Beruf",
+    "en": "job; profession",
+    "zh": "职业",
+    "level": "A2"
+  },
+  {
+    "id": "seed-preis",
+    "gender": "der",
+    "word": "Preis",
+    "en": "price",
+    "zh": "价格",
+    "level": "A1"
+  },
+  {
+    "id": "seed-termin",
+    "gender": "der",
+    "word": "Termin",
+    "en": "appointment",
+    "zh": "预约；约会",
+    "level": "A2"
+  },
+  {
+    "id": "seed-urlaub",
+    "gender": "der",
+    "word": "Urlaub",
+    "en": "holiday",
+    "zh": "假期",
+    "level": "A1"
+  },
+  {
+    "id": "seed-geburtstag",
+    "gender": "der",
+    "word": "Geburtstag",
+    "en": "birthday",
+    "zh": "生日",
+    "level": "A1"
+  },
+  {
+    "id": "seed-film",
+    "gender": "der",
+    "word": "Film",
+    "en": "film; movie",
+    "zh": "电影",
+    "level": "A1"
+  },
+  {
+    "id": "seed-brief",
+    "gender": "der",
+    "word": "Brief",
+    "en": "letter",
+    "zh": "信件",
+    "level": "A1"
+  },
+  {
+    "id": "seed-fehler",
+    "gender": "der",
+    "word": "Fehler",
+    "en": "mistake",
+    "zh": "错误",
+    "level": "A1"
+  },
+  {
+    "id": "seed-plan",
+    "gender": "der",
+    "word": "Plan",
+    "en": "plan",
+    "zh": "计划",
+    "level": "A1"
+  },
+  {
+    "id": "seed-besuch",
+    "gender": "der",
+    "word": "Besuch",
+    "en": "visit",
+    "zh": "拜访；访问",
+    "level": "A1"
+  },
+  {
+    "id": "seed-spaß",
+    "gender": "der",
+    "word": "Spaß",
+    "en": "fun",
+    "zh": "乐趣",
+    "level": "A1"
+  },
+  {
+    "id": "seed-anfang",
+    "gender": "der",
+    "word": "Anfang",
+    "en": "beginning",
+    "zh": "开始",
+    "level": "A1"
+  },
+  {
+    "id": "seed-schluss",
+    "gender": "der",
+    "word": "Schluss",
+    "en": "end",
+    "zh": "结束",
+    "level": "A1"
+  },
+  {
+    "id": "seed-löffel",
+    "gender": "der",
+    "word": "Löffel",
+    "en": "spoon",
+    "zh": "勺子",
+    "level": "A2"
+  },
+  {
+    "id": "seed-frau",
+    "gender": "die",
+    "word": "Frau",
+    "en": "woman; wife",
+    "zh": "女人；妻子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-mutter",
+    "gender": "die",
+    "word": "Mutter",
+    "en": "mother",
+    "zh": "母亲",
+    "level": "A1"
+  },
+  {
+    "id": "seed-schwester",
+    "gender": "die",
+    "word": "Schwester",
+    "en": "sister",
+    "zh": "姐妹",
+    "level": "A1"
+  },
+  {
+    "id": "seed-tochter",
+    "gender": "die",
+    "word": "Tochter",
+    "en": "daughter",
+    "zh": "女儿",
+    "level": "A1"
+  },
+  {
+    "id": "seed-freundin",
+    "gender": "die",
+    "word": "Freundin",
+    "en": "female friend",
+    "zh": "朋友（女）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-lehrerin",
+    "gender": "die",
+    "word": "Lehrerin",
+    "en": "teacher",
+    "zh": "女老师",
+    "level": "A1"
+  },
+  {
+    "id": "seed-ärztin",
+    "gender": "die",
+    "word": "Ärztin",
+    "en": "doctor",
+    "zh": "女医生",
+    "level": "A1"
+  },
+  {
+    "id": "seed-familie",
+    "gender": "die",
+    "word": "Familie",
+    "en": "family",
+    "zh": "家庭",
+    "level": "A1"
+  },
+  {
+    "id": "seed-zeit",
+    "gender": "die",
+    "word": "Zeit",
+    "en": "time",
+    "zh": "时间",
+    "level": "A1"
+  },
+  {
+    "id": "seed-woche",
+    "gender": "die",
+    "word": "Woche",
+    "en": "week",
+    "zh": "星期",
+    "level": "A1"
+  },
+  {
+    "id": "seed-stunde",
+    "gender": "die",
+    "word": "Stunde",
+    "en": "hour",
+    "zh": "小时",
+    "level": "A1"
+  },
+  {
+    "id": "seed-minute",
+    "gender": "die",
+    "word": "Minute",
+    "en": "minute",
+    "zh": "分钟",
+    "level": "A1"
+  },
+  {
+    "id": "seed-nacht",
+    "gender": "die",
+    "word": "Nacht",
+    "en": "night",
+    "zh": "夜晚",
+    "level": "A1"
+  },
+  {
+    "id": "seed-arbeit",
+    "gender": "die",
+    "word": "Arbeit",
+    "en": "work",
+    "zh": "工作",
+    "level": "A1"
+  },
+  {
+    "id": "seed-schule",
+    "gender": "die",
+    "word": "Schule",
+    "en": "school",
+    "zh": "学校",
+    "level": "A1"
+  },
+  {
+    "id": "seed-sprache",
+    "gender": "die",
+    "word": "Sprache",
+    "en": "language",
+    "zh": "语言",
+    "level": "A1"
+  },
+  {
+    "id": "seed-frage",
+    "gender": "die",
+    "word": "Frage",
+    "en": "question",
+    "zh": "问题",
+    "level": "A1"
+  },
+  {
+    "id": "seed-antwort",
+    "gender": "die",
+    "word": "Antwort",
+    "en": "answer",
+    "zh": "回答",
+    "level": "A1"
+  },
+  {
+    "id": "seed-stadt",
+    "gender": "die",
+    "word": "Stadt",
+    "en": "city",
+    "zh": "城市",
+    "level": "A1"
+  },
+  {
+    "id": "seed-straße",
+    "gender": "die",
+    "word": "Straße",
+    "en": "street",
+    "zh": "街道",
+    "level": "A1"
+  },
+  {
+    "id": "seed-wohnung",
+    "gender": "die",
+    "word": "Wohnung",
+    "en": "apartment",
+    "zh": "公寓",
+    "level": "A1"
+  },
+  {
+    "id": "seed-tür",
+    "gender": "die",
+    "word": "Tür",
+    "en": "door",
+    "zh": "门",
+    "level": "A1"
+  },
+  {
+    "id": "seed-wand",
+    "gender": "die",
+    "word": "Wand",
+    "en": "wall",
+    "zh": "墙",
+    "level": "A1"
+  },
+  {
+    "id": "seed-küche",
+    "gender": "die",
+    "word": "Küche",
+    "en": "kitchen",
+    "zh": "厨房",
+    "level": "A1"
+  },
+  {
+    "id": "seed-tasche",
+    "gender": "die",
+    "word": "Tasche",
+    "en": "bag",
+    "zh": "包",
+    "level": "A1"
+  },
+  {
+    "id": "seed-lampe",
+    "gender": "die",
+    "word": "Lampe",
+    "en": "lamp",
+    "zh": "灯",
+    "level": "A1"
+  },
+  {
+    "id": "seed-uhr",
+    "gender": "die",
+    "word": "Uhr",
+    "en": "clock; watch",
+    "zh": "钟；手表",
+    "level": "A1"
+  },
+  {
+    "id": "seed-zeitung",
+    "gender": "die",
+    "word": "Zeitung",
+    "en": "newspaper",
+    "zh": "报纸",
+    "level": "A1"
+  },
+  {
+    "id": "seed-musik",
+    "gender": "die",
+    "word": "Musik",
+    "en": "music",
+    "zh": "音乐",
+    "level": "A1"
+  },
+  {
+    "id": "seed-milch",
+    "gender": "die",
+    "word": "Milch",
+    "en": "milk",
+    "zh": "牛奶",
+    "level": "A1"
+  },
+  {
+    "id": "seed-butter",
+    "gender": "die",
+    "word": "Butter",
+    "en": "butter",
+    "zh": "黄油",
+    "level": "A1"
+  },
+  {
+    "id": "seed-banane",
+    "gender": "die",
+    "word": "Banane",
+    "en": "banana",
+    "zh": "香蕉",
+    "level": "A1"
+  },
+  {
+    "id": "seed-orange",
+    "gender": "die",
+    "word": "Orange",
+    "en": "orange",
+    "zh": "橙子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-tomate",
+    "gender": "die",
+    "word": "Tomate",
+    "en": "tomato",
+    "zh": "西红柿",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kartoffel",
+    "gender": "die",
+    "word": "Kartoffel",
+    "en": "potato",
+    "zh": "土豆",
+    "level": "A1"
+  },
+  {
+    "id": "seed-flasche",
+    "gender": "die",
+    "word": "Flasche",
+    "en": "bottle",
+    "zh": "瓶子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-rechnung",
+    "gender": "die",
+    "word": "Rechnung",
+    "en": "bill; invoice",
+    "zh": "账单",
+    "level": "A2"
+  },
+  {
+    "id": "seed-hilfe",
+    "gender": "die",
+    "word": "Hilfe",
+    "en": "help",
+    "zh": "帮助",
+    "level": "A1"
+  },
+  {
+    "id": "seed-idee",
+    "gender": "die",
+    "word": "Idee",
+    "en": "idea",
+    "zh": "想法",
+    "level": "A1"
+  },
+  {
+    "id": "seed-sonne",
+    "gender": "die",
+    "word": "Sonne",
+    "en": "sun",
+    "zh": "太阳",
+    "level": "A1"
+  },
+  {
+    "id": "seed-welt",
+    "gender": "die",
+    "word": "Welt",
+    "en": "world",
+    "zh": "世界",
+    "level": "A2"
+  },
+  {
+    "id": "seed-farbe",
+    "gender": "die",
+    "word": "Farbe",
+    "en": "color",
+    "zh": "颜色",
+    "level": "A2"
+  },
+  {
+    "id": "seed-reise",
+    "gender": "die",
+    "word": "Reise",
+    "en": "trip; journey",
+    "zh": "旅行",
+    "level": "A1"
+  },
+  {
+    "id": "seed-seite",
+    "gender": "die",
+    "word": "Seite",
+    "en": "page; side",
+    "zh": "页；一边",
+    "level": "A2"
+  },
+  {
+    "id": "seed-nachricht",
+    "gender": "die",
+    "word": "Nachricht",
+    "en": "message; news",
+    "zh": "消息",
+    "level": "A2"
+  },
+  {
+    "id": "seed-haltestelle",
+    "gender": "die",
+    "word": "Haltestelle",
+    "en": "stop",
+    "zh": "车站；站点",
+    "level": "A2"
+  },
+  {
+    "id": "seed-bäckerei",
+    "gender": "die",
+    "word": "Bäckerei",
+    "en": "bakery",
+    "zh": "面包店",
+    "level": "A2"
+  },
+  {
+    "id": "seed-jacke",
+    "gender": "die",
+    "word": "Jacke",
+    "en": "jacket",
+    "zh": "夹克",
+    "level": "A1"
+  },
+  {
+    "id": "seed-brille",
+    "gender": "die",
+    "word": "Brille",
+    "en": "glasses",
+    "zh": "眼镜",
+    "level": "A2"
+  },
+  {
+    "id": "seed-gabel",
+    "gender": "die",
+    "word": "Gabel",
+    "en": "fork",
+    "zh": "叉子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kind",
+    "gender": "das",
+    "word": "Kind",
+    "en": "child",
+    "zh": "孩子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-mädchen",
+    "gender": "das",
+    "word": "Mädchen",
+    "en": "girl",
+    "zh": "女孩",
+    "level": "A1"
+  },
+  {
+    "id": "seed-baby",
+    "gender": "das",
+    "word": "Baby",
+    "en": "baby",
+    "zh": "婴儿",
+    "level": "A1"
+  },
+  {
+    "id": "seed-haus",
+    "gender": "das",
+    "word": "Haus",
+    "en": "house",
+    "zh": "房子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-zimmer",
+    "gender": "das",
+    "word": "Zimmer",
+    "en": "room",
+    "zh": "房间",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bett",
+    "gender": "das",
+    "word": "Bett",
+    "en": "bed",
+    "zh": "床",
+    "level": "A1"
+  },
+  {
+    "id": "seed-fenster",
+    "gender": "das",
+    "word": "Fenster",
+    "en": "window",
+    "zh": "窗户",
+    "level": "A1"
+  },
+  {
+    "id": "seed-buch",
+    "gender": "das",
+    "word": "Buch",
+    "en": "book",
+    "zh": "书",
+    "level": "A1"
+  },
+  {
+    "id": "seed-heft",
+    "gender": "das",
+    "word": "Heft",
+    "en": "notebook",
+    "zh": "练习本",
+    "level": "A1"
+  },
+  {
+    "id": "seed-handy",
+    "gender": "das",
+    "word": "Handy",
+    "en": "mobile phone",
+    "zh": "手机",
+    "level": "A1"
+  },
+  {
+    "id": "seed-telefon",
+    "gender": "das",
+    "word": "Telefon",
+    "en": "telephone",
+    "zh": "电话",
+    "level": "A1"
+  },
+  {
+    "id": "seed-auto",
+    "gender": "das",
+    "word": "Auto",
+    "en": "car",
+    "zh": "汽车",
+    "level": "A1"
+  },
+  {
+    "id": "seed-fahrrad",
+    "gender": "das",
+    "word": "Fahrrad",
+    "en": "bicycle",
+    "zh": "自行车",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bild",
+    "gender": "das",
+    "word": "Bild",
+    "en": "picture",
+    "zh": "图画；图片",
+    "level": "A1"
+  },
+  {
+    "id": "seed-foto",
+    "gender": "das",
+    "word": "Foto",
+    "en": "photo",
+    "zh": "照片",
+    "level": "A1"
+  },
+  {
+    "id": "seed-geld",
+    "gender": "das",
+    "word": "Geld",
+    "en": "money",
+    "zh": "钱",
+    "level": "A1"
+  },
+  {
+    "id": "seed-essen",
+    "gender": "das",
+    "word": "Essen",
+    "en": "food; meal",
+    "zh": "食物；饭",
+    "level": "A1"
+  },
+  {
+    "id": "seed-frühstück",
+    "gender": "das",
+    "word": "Frühstück",
+    "en": "breakfast",
+    "zh": "早餐",
+    "level": "A1"
+  },
+  {
+    "id": "seed-brot",
+    "gender": "das",
+    "word": "Brot",
+    "en": "bread",
+    "zh": "面包",
+    "level": "A1"
+  },
+  {
+    "id": "seed-ei",
+    "gender": "das",
+    "word": "Ei",
+    "en": "egg",
+    "zh": "鸡蛋",
+    "level": "A1"
+  },
+  {
+    "id": "seed-fleisch",
+    "gender": "das",
+    "word": "Fleisch",
+    "en": "meat",
+    "zh": "肉",
+    "level": "A1"
+  },
+  {
+    "id": "seed-gemüse",
+    "gender": "das",
+    "word": "Gemüse",
+    "en": "vegetables",
+    "zh": "蔬菜",
+    "level": "A1"
+  },
+  {
+    "id": "seed-obst",
+    "gender": "das",
+    "word": "Obst",
+    "en": "fruit",
+    "zh": "水果",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bier",
+    "gender": "das",
+    "word": "Bier",
+    "en": "beer",
+    "zh": "啤酒",
+    "level": "A1"
+  },
+  {
+    "id": "seed-wasser",
+    "gender": "das",
+    "word": "Wasser",
+    "en": "water",
+    "zh": "水",
+    "level": "A1"
+  },
+  {
+    "id": "seed-wetter",
+    "gender": "das",
+    "word": "Wetter",
+    "en": "weather",
+    "zh": "天气",
+    "level": "A1"
+  },
+  {
+    "id": "seed-meer",
+    "gender": "das",
+    "word": "Meer",
+    "en": "sea",
+    "zh": "海",
+    "level": "A1"
+  },
+  {
+    "id": "seed-land",
+    "gender": "das",
+    "word": "Land",
+    "en": "country; land",
+    "zh": "国家；乡村",
+    "level": "A1"
+  },
+  {
+    "id": "seed-dorf",
+    "gender": "das",
+    "word": "Dorf",
+    "en": "village",
+    "zh": "村庄",
+    "level": "A1"
+  },
+  {
+    "id": "seed-hotel",
+    "gender": "das",
+    "word": "Hotel",
+    "en": "hotel",
+    "zh": "酒店",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kino",
+    "gender": "das",
+    "word": "Kino",
+    "en": "cinema",
+    "zh": "电影院",
+    "level": "A1"
+  },
+  {
+    "id": "seed-restaurant",
+    "gender": "das",
+    "word": "Restaurant",
+    "en": "restaurant",
+    "zh": "餐馆",
+    "level": "A1"
+  },
+  {
+    "id": "seed-geschäft",
+    "gender": "das",
+    "word": "Geschäft",
+    "en": "shop; business",
+    "zh": "商店",
+    "level": "A1"
+  },
+  {
+    "id": "seed-spiel",
+    "gender": "das",
+    "word": "Spiel",
+    "en": "game",
+    "zh": "游戏",
+    "level": "A1"
+  },
+  {
+    "id": "seed-gespräch",
+    "gender": "das",
+    "word": "Gespräch",
+    "en": "conversation",
+    "zh": "谈话",
+    "level": "A2"
+  },
+  {
+    "id": "seed-problem",
+    "gender": "das",
+    "word": "Problem",
+    "en": "problem",
+    "zh": "问题",
+    "level": "A1"
+  },
+  {
+    "id": "seed-beispiel",
+    "gender": "das",
+    "word": "Beispiel",
+    "en": "example",
+    "zh": "例子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-ergebnis",
+    "gender": "das",
+    "word": "Ergebnis",
+    "en": "result",
+    "zh": "结果",
+    "level": "B1"
+  },
+  {
+    "id": "seed-leben",
+    "gender": "das",
+    "word": "Leben",
+    "en": "life",
+    "zh": "生活；生命",
+    "level": "A1"
+  },
+  {
+    "id": "seed-ende",
+    "gender": "das",
+    "word": "Ende",
+    "en": "end",
+    "zh": "结尾",
+    "level": "A1"
+  },
+  {
+    "id": "seed-licht",
+    "gender": "das",
+    "word": "Licht",
+    "en": "light",
+    "zh": "光；灯",
+    "level": "A1"
+  },
+  {
+    "id": "seed-feuer",
+    "gender": "das",
+    "word": "Feuer",
+    "en": "fire",
+    "zh": "火",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kleid",
+    "gender": "das",
+    "word": "Kleid",
+    "en": "dress",
+    "zh": "连衣裙",
+    "level": "A1"
+  },
+  {
+    "id": "seed-hemd",
+    "gender": "das",
+    "word": "Hemd",
+    "en": "shirt",
+    "zh": "衬衫",
+    "level": "A1"
+  },
+  {
+    "id": "seed-auge",
+    "gender": "das",
+    "word": "Auge",
+    "en": "eye",
+    "zh": "眼睛",
+    "level": "A1"
+  },
+  {
+    "id": "seed-ohr",
+    "gender": "das",
+    "word": "Ohr",
+    "en": "ear",
+    "zh": "耳朵",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bein",
+    "gender": "das",
+    "word": "Bein",
+    "en": "leg",
+    "zh": "腿",
+    "level": "A1"
+  },
+  {
+    "id": "seed-gesicht",
+    "gender": "das",
+    "word": "Gesicht",
+    "en": "face",
+    "zh": "脸",
+    "level": "A1"
+  },
+  {
+    "id": "seed-herz",
+    "gender": "das",
+    "word": "Herz",
+    "en": "heart",
+    "zh": "心",
+    "level": "A1"
+  },
+  {
+    "id": "seed-krankenhaus",
+    "gender": "das",
+    "word": "Krankenhaus",
+    "en": "hospital",
+    "zh": "医院",
+    "level": "A1"
+  },
+  {
+    "id": "seed-sohn",
+    "gender": "der",
+    "word": "Sohn",
+    "en": "son",
+    "zh": "儿子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-opa",
+    "gender": "der",
+    "word": "Opa",
+    "en": "grandpa",
+    "zh": "爷爷；外公",
+    "level": "A1"
+  },
+  {
+    "id": "seed-onkel",
+    "gender": "der",
+    "word": "Onkel",
+    "en": "uncle",
+    "zh": "叔叔；舅舅",
+    "level": "A1"
+  },
+  {
+    "id": "seed-cousin",
+    "gender": "der",
+    "word": "Cousin",
+    "en": "male cousin",
+    "zh": "堂/表兄弟",
+    "level": "A1"
+  },
+  {
+    "id": "seed-nachbar",
+    "gender": "der",
+    "word": "Nachbar",
+    "en": "neighbor",
+    "zh": "邻居（男）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-schüler",
+    "gender": "der",
+    "word": "Schüler",
+    "en": "pupil",
+    "zh": "学生（中小学）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-student",
+    "gender": "der",
+    "word": "Student",
+    "en": "university student",
+    "zh": "大学生",
+    "level": "A1"
+  },
+  {
+    "id": "seed-chef",
+    "gender": "der",
+    "word": "Chef",
+    "en": "boss",
+    "zh": "老板；上司",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kollege",
+    "gender": "der",
+    "word": "Kollege",
+    "en": "colleague",
+    "zh": "同事（男）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-verkäufer",
+    "gender": "der",
+    "word": "Verkäufer",
+    "en": "salesperson",
+    "zh": "售货员（男）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-fahrer",
+    "gender": "der",
+    "word": "Fahrer",
+    "en": "driver",
+    "zh": "司机",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kellner",
+    "gender": "der",
+    "word": "Kellner",
+    "en": "waiter",
+    "zh": "男服务员",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bäcker",
+    "gender": "der",
+    "word": "Bäcker",
+    "en": "baker",
+    "zh": "面包师",
+    "level": "A1"
+  },
+  {
+    "id": "seed-koch",
+    "gender": "der",
+    "word": "Koch",
+    "en": "cook",
+    "zh": "厨师（男）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-gast",
+    "gender": "der",
+    "word": "Gast",
+    "en": "guest",
+    "zh": "客人",
+    "level": "A1"
+  },
+  {
+    "id": "seed-sportler",
+    "gender": "der",
+    "word": "Sportler",
+    "en": "athlete",
+    "zh": "运动员（男）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-briefkasten",
+    "gender": "der",
+    "word": "Briefkasten",
+    "en": "mailbox",
+    "zh": "信箱",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bleistift",
+    "gender": "der",
+    "word": "Bleistift",
+    "en": "pencil",
+    "zh": "铅笔",
+    "level": "A1"
+  },
+  {
+    "id": "seed-radiergummi",
+    "gender": "der",
+    "word": "Radiergummi",
+    "en": "eraser",
+    "zh": "橡皮",
+    "level": "A1"
+  },
+  {
+    "id": "seed-rucksack",
+    "gender": "der",
+    "word": "Rucksack",
+    "en": "backpack",
+    "zh": "背包",
+    "level": "A1"
+  },
+  {
+    "id": "seed-regenschirm",
+    "gender": "der",
+    "word": "Regenschirm",
+    "en": "umbrella",
+    "zh": "雨伞",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kühlschrank",
+    "gender": "der",
+    "word": "Kühlschrank",
+    "en": "refrigerator",
+    "zh": "冰箱",
+    "level": "A1"
+  },
+  {
+    "id": "seed-hut",
+    "gender": "der",
+    "word": "Hut",
+    "en": "hat",
+    "zh": "帽子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-schuh",
+    "gender": "der",
+    "word": "Schuh",
+    "en": "shoe",
+    "zh": "鞋",
+    "level": "A1"
+  },
+  {
+    "id": "seed-fuss",
+    "gender": "der",
+    "word": "Fuß",
+    "en": "foot",
+    "zh": "脚",
+    "level": "A1"
+  },
+  {
+    "id": "seed-arm",
+    "gender": "der",
+    "word": "Arm",
+    "en": "arm",
+    "zh": "手臂",
+    "level": "A1"
+  },
+  {
+    "id": "seed-finger",
+    "gender": "der",
+    "word": "Finger",
+    "en": "finger",
+    "zh": "手指",
+    "level": "A1"
+  },
+  {
+    "id": "seed-mund",
+    "gender": "der",
+    "word": "Mund",
+    "en": "mouth",
+    "zh": "嘴",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kopf",
+    "gender": "der",
+    "word": "Kopf",
+    "en": "head",
+    "zh": "头",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bauch",
+    "gender": "der",
+    "word": "Bauch",
+    "en": "stomach",
+    "zh": "肚子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-zahn",
+    "gender": "der",
+    "word": "Zahn",
+    "en": "tooth",
+    "zh": "牙齿",
+    "level": "A1"
+  },
+  {
+    "id": "seed-körper",
+    "gender": "der",
+    "word": "Körper",
+    "en": "body",
+    "zh": "身体",
+    "level": "A1"
+  },
+  {
+    "id": "seed-himmel",
+    "gender": "der",
+    "word": "Himmel",
+    "en": "sky",
+    "zh": "天空",
+    "level": "A1"
+  },
+  {
+    "id": "seed-baum",
+    "gender": "der",
+    "word": "Baum",
+    "en": "tree",
+    "zh": "树",
+    "level": "A1"
+  },
+  {
+    "id": "seed-berg",
+    "gender": "der",
+    "word": "Berg",
+    "en": "mountain",
+    "zh": "山",
+    "level": "A1"
+  },
+  {
+    "id": "seed-see",
+    "gender": "der",
+    "word": "See",
+    "en": "lake",
+    "zh": "湖",
+    "level": "A1"
+  },
+  {
+    "id": "seed-wald",
+    "gender": "der",
+    "word": "Wald",
+    "en": "forest",
+    "zh": "森林",
+    "level": "A1"
+  },
+  {
+    "id": "seed-garten",
+    "gender": "der",
+    "word": "Garten",
+    "en": "garden",
+    "zh": "花园",
+    "level": "A1"
+  },
+  {
+    "id": "seed-blumenladen",
+    "gender": "der",
+    "word": "Blumenladen",
+    "en": "flower shop",
+    "zh": "花店",
+    "level": "A1"
+  },
+  {
+    "id": "seed-oma",
+    "gender": "die",
+    "word": "Oma",
+    "en": "grandma",
+    "zh": "奶奶；外婆",
+    "level": "A1"
+  },
+  {
+    "id": "seed-tante",
+    "gender": "die",
+    "word": "Tante",
+    "en": "aunt",
+    "zh": "姑姑；阿姨",
+    "level": "A1"
+  },
+  {
+    "id": "seed-cousine",
+    "gender": "die",
+    "word": "Cousine",
+    "en": "female cousin",
+    "zh": "堂/表姐妹",
+    "level": "A1"
+  },
+  {
+    "id": "seed-nachbarin",
+    "gender": "die",
+    "word": "Nachbarin",
+    "en": "neighbor",
+    "zh": "邻居（女）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-schülerin",
+    "gender": "die",
+    "word": "Schülerin",
+    "en": "pupil",
+    "zh": "女学生",
+    "level": "A1"
+  },
+  {
+    "id": "seed-studentin",
+    "gender": "die",
+    "word": "Studentin",
+    "en": "university student",
+    "zh": "女大学生",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kollegin",
+    "gender": "die",
+    "word": "Kollegin",
+    "en": "colleague",
+    "zh": "同事（女）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-verkäuferin",
+    "gender": "die",
+    "word": "Verkäuferin",
+    "en": "salesperson",
+    "zh": "售货员（女）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kellnerin",
+    "gender": "die",
+    "word": "Kellnerin",
+    "en": "waitress",
+    "zh": "女服务员",
+    "level": "A1"
+  },
+  {
+    "id": "seed-bäckerin",
+    "gender": "die",
+    "word": "Bäckerin",
+    "en": "baker",
+    "zh": "女面包师",
+    "level": "A1"
+  },
+  {
+    "id": "seed-köchin",
+    "gender": "die",
+    "word": "Köchin",
+    "en": "cook",
+    "zh": "厨师（女）",
+    "level": "A1"
+  },
+  {
+    "id": "seed-maus",
+    "gender": "die",
+    "word": "Maus",
+    "en": "mouse",
+    "zh": "老鼠",
+    "level": "A1"
+  },
+  {
+    "id": "seed-katze",
+    "gender": "die",
+    "word": "Katze",
+    "en": "cat",
+    "zh": "猫",
+    "level": "A1"
+  },
+  {
+    "id": "seed-ente",
+    "gender": "die",
+    "word": "Ente",
+    "en": "duck",
+    "zh": "鸭子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-blume",
+    "gender": "die",
+    "word": "Blume",
+    "en": "flower",
+    "zh": "花",
+    "level": "A1"
+  },
+  {
+    "id": "seed-suppe",
+    "gender": "die",
+    "word": "Suppe",
+    "en": "soup",
+    "zh": "汤",
+    "level": "A1"
+  },
+  {
+    "id": "seed-pizza",
+    "gender": "die",
+    "word": "Pizza",
+    "en": "pizza",
+    "zh": "披萨",
+    "level": "A1"
+  },
+  {
+    "id": "seed-schokolade",
+    "gender": "die",
+    "word": "Schokolade",
+    "en": "chocolate",
+    "zh": "巧克力",
+    "level": "A1"
+  },
+  {
+    "id": "seed-marmelade",
+    "gender": "die",
+    "word": "Marmelade",
+    "en": "jam",
+    "zh": "果酱",
+    "level": "A1"
+  },
+  {
+    "id": "seed-seife",
+    "gender": "die",
+    "word": "Seife",
+    "en": "soap",
+    "zh": "肥皂",
+    "level": "A1"
+  },
+  {
+    "id": "seed-zahnbürste",
+    "gender": "die",
+    "word": "Zahnbürste",
+    "en": "toothbrush",
+    "zh": "牙刷",
+    "level": "A1"
+  },
+  {
+    "id": "seed-dusche",
+    "gender": "die",
+    "word": "Dusche",
+    "en": "shower",
+    "zh": "淋浴",
+    "level": "A1"
+  },
+  {
+    "id": "seed-toilette",
+    "gender": "die",
+    "word": "Toilette",
+    "en": "toilet",
+    "zh": "厕所",
+    "level": "A1"
+  },
+  {
+    "id": "seed-treppe",
+    "gender": "die",
+    "word": "Treppe",
+    "en": "stairs",
+    "zh": "楼梯",
+    "level": "A1"
+  },
+  {
+    "id": "seed-decke",
+    "gender": "die",
+    "word": "Decke",
+    "en": "ceiling; blanket",
+    "zh": "天花板；毯子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-karte",
+    "gender": "die",
+    "word": "Karte",
+    "en": "card; map",
+    "zh": "卡片；地图",
+    "level": "A1"
+  },
+  {
+    "id": "seed-adresse",
+    "gender": "die",
+    "word": "Adresse",
+    "en": "address",
+    "zh": "地址",
+    "level": "A1"
+  },
+  {
+    "id": "seed-nummer",
+    "gender": "die",
+    "word": "Nummer",
+    "en": "number",
+    "zh": "号码",
+    "level": "A1"
+  },
+  {
+    "id": "seed-e-mail",
+    "gender": "die",
+    "word": "E-Mail",
+    "en": "email",
+    "zh": "电子邮件",
+    "level": "A1"
+  },
+  {
+    "id": "seed-postkarte",
+    "gender": "die",
+    "word": "Postkarte",
+    "en": "postcard",
+    "zh": "明信片",
+    "level": "A1"
+  },
+  {
+    "id": "seed-fahrkarte",
+    "gender": "die",
+    "word": "Fahrkarte",
+    "en": "ticket",
+    "zh": "车票",
+    "level": "A1"
+  },
+  {
+    "id": "seed-klasse",
+    "gender": "die",
+    "word": "Klasse",
+    "en": "class",
+    "zh": "班级",
+    "level": "A1"
+  },
+  {
+    "id": "seed-pause",
+    "gender": "die",
+    "word": "Pause",
+    "en": "break",
+    "zh": "休息",
+    "level": "A1"
+  },
+  {
+    "id": "seed-hausaufgabe",
+    "gender": "die",
+    "word": "Hausaufgabe",
+    "en": "homework",
+    "zh": "家庭作业",
+    "level": "A1"
+  },
+  {
+    "id": "seed-prüfung",
+    "gender": "die",
+    "word": "Prüfung",
+    "en": "exam",
+    "zh": "考试",
+    "level": "A1"
+  },
+  {
+    "id": "seed-familienkarte",
+    "gender": "die",
+    "word": "Familienkarte",
+    "en": "family ticket",
+    "zh": "家庭票",
+    "level": "A1"
+  },
+  {
+    "id": "seed-wohnzimmer",
+    "gender": "das",
+    "word": "Wohnzimmer",
+    "en": "living room",
+    "zh": "客厅",
+    "level": "A1"
+  },
+  {
+    "id": "seed-badezimmer",
+    "gender": "das",
+    "word": "Badezimmer",
+    "en": "bathroom",
+    "zh": "浴室",
+    "level": "A1"
+  },
+  {
+    "id": "seed-büro",
+    "gender": "das",
+    "word": "Büro",
+    "en": "office",
+    "zh": "办公室",
+    "level": "A1"
+  },
+  {
+    "id": "seed-café",
+    "gender": "das",
+    "word": "Café",
+    "en": "café",
+    "zh": "咖啡馆",
+    "level": "A1"
+  },
+  {
+    "id": "seed-radio",
+    "gender": "das",
+    "word": "Radio",
+    "en": "radio",
+    "zh": "收音机",
+    "level": "A1"
+  },
+  {
+    "id": "seed-paket",
+    "gender": "das",
+    "word": "Paket",
+    "en": "parcel",
+    "zh": "包裹",
+    "level": "A1"
+  },
+  {
+    "id": "seed-wörterbuch",
+    "gender": "das",
+    "word": "Wörterbuch",
+    "en": "dictionary",
+    "zh": "词典",
+    "level": "A1"
+  },
+  {
+    "id": "seed-spielzeug",
+    "gender": "das",
+    "word": "Spielzeug",
+    "en": "toy",
+    "zh": "玩具",
+    "level": "A1"
+  },
+  {
+    "id": "seed-haustier",
+    "gender": "das",
+    "word": "Haustier",
+    "en": "pet",
+    "zh": "宠物",
+    "level": "A1"
+  },
+  {
+    "id": "seed-klassenzimmer",
+    "gender": "das",
+    "word": "Klassenzimmer",
+    "en": "classroom",
+    "zh": "教室",
+    "level": "A1"
+  },
+  {
+    "id": "seed-getränk",
+    "gender": "das",
+    "word": "Getränk",
+    "en": "drink",
+    "zh": "饮料",
+    "level": "A1"
+  },
+  {
+    "id": "seed-frühstücksei",
+    "gender": "das",
+    "word": "Frühstücksei",
+    "en": "breakfast egg",
+    "zh": "早餐鸡蛋",
+    "level": "A1"
+  },
+  {
+    "id": "seed-salz",
+    "gender": "das",
+    "word": "Salz",
+    "en": "salt",
+    "zh": "盐",
+    "level": "A1"
+  },
+  {
+    "id": "seed-zucker",
+    "gender": "der",
+    "word": "Zucker",
+    "en": "sugar",
+    "zh": "糖",
+    "level": "A1"
+  },
+  {
+    "id": "seed-mehl",
+    "gender": "das",
+    "word": "Mehl",
+    "en": "flour",
+    "zh": "面粉",
+    "level": "A1"
+  },
+  {
+    "id": "seed-öl",
+    "gender": "das",
+    "word": "Öl",
+    "en": "oil",
+    "zh": "油",
+    "level": "A1"
+  },
+  {
+    "id": "seed-hähnchen",
+    "gender": "das",
+    "word": "Hähnchen",
+    "en": "chicken",
+    "zh": "鸡肉；小鸡",
+    "level": "A1"
+  },
+  {
+    "id": "seed-obstgeschäft",
+    "gender": "das",
+    "word": "Obstgeschäft",
+    "en": "fruit shop",
+    "zh": "水果店",
+    "level": "A1"
+  },
+  {
+    "id": "seed-geschenk",
+    "gender": "das",
+    "word": "Geschenk",
+    "en": "gift",
+    "zh": "礼物",
+    "level": "A1"
+  },
+  {
+    "id": "seed-wort",
+    "gender": "das",
+    "word": "Wort",
+    "en": "word",
+    "zh": "单词",
+    "level": "A1"
+  },
+  {
+    "id": "seed-papier",
+    "gender": "das",
+    "word": "Papier",
+    "en": "paper",
+    "zh": "纸",
+    "level": "A1"
+  },
+  {
+    "id": "seed-lineal",
+    "gender": "das",
+    "word": "Lineal",
+    "en": "ruler",
+    "zh": "尺子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-messer",
+    "gender": "das",
+    "word": "Messer",
+    "en": "knife",
+    "zh": "刀",
+    "level": "A1"
+  },
+  {
+    "id": "seed-glas",
+    "gender": "das",
+    "word": "Glas",
+    "en": "glass",
+    "zh": "玻璃杯",
+    "level": "A1"
+  },
+  {
+    "id": "seed-regal",
+    "gender": "das",
+    "word": "Regal",
+    "en": "shelf",
+    "zh": "架子",
+    "level": "A1"
+  },
+  {
+    "id": "seed-sofa",
+    "gender": "das",
+    "word": "Sofa",
+    "en": "sofa",
+    "zh": "沙发",
+    "level": "A1"
+  },
+  {
+    "id": "seed-kissen",
+    "gender": "das",
+    "word": "Kissen",
+    "en": "pillow",
+    "zh": "枕头",
+    "level": "A1"
+  },
+  {
+    "id": "seed-tier",
+    "gender": "das",
+    "word": "Tier",
+    "en": "animal",
+    "zh": "动物",
+    "level": "A1"
+  },
+  {
+    "id": "seed-pferd",
+    "gender": "das",
+    "word": "Pferd",
+    "en": "horse",
+    "zh": "马",
+    "level": "A1"
+  },
+  {
+    "id": "seed-schaf",
+    "gender": "das",
+    "word": "Schaf",
+    "en": "sheep",
+    "zh": "绵羊",
+    "level": "A1"
+  },
+  {
+    "id": "seed-huhn",
+    "gender": "das",
+    "word": "Huhn",
+    "en": "chicken",
+    "zh": "鸡",
+    "level": "A1"
+  },
+  {
+    "id": "seed-babyzimmer",
+    "gender": "das",
+    "word": "Babyzimmer",
+    "en": "nursery",
+    "zh": "婴儿房",
+    "level": "A1"
+  },
+  {
+    "id": "seed-koffer",
+    "gender": "der",
+    "word": "Koffer",
+    "en": "suitcase",
+    "zh": "行李箱",
+    "level": "A2"
+  },
+  {
+    "id": "seed-fahrplan",
+    "gender": "der",
+    "word": "Fahrplan",
+    "en": "timetable",
+    "zh": "时刻表",
+    "level": "A2"
+  },
+  {
+    "id": "seed-bahnsteig",
+    "gender": "der",
+    "word": "Bahnsteig",
+    "en": "platform",
+    "zh": "站台",
+    "level": "A2"
+  },
+  {
+    "id": "seed-führerschein",
+    "gender": "der",
+    "word": "Führerschein",
+    "en": "driver's license",
+    "zh": "驾照",
+    "level": "A2"
+  },
+  {
+    "id": "seed-ausweis",
+    "gender": "der",
+    "word": "Ausweis",
+    "en": "identity card",
+    "zh": "证件",
+    "level": "A2"
+  },
+  {
+    "id": "seed-pass",
+    "gender": "der",
+    "word": "Pass",
+    "en": "passport",
+    "zh": "护照",
+    "level": "A2"
+  },
+  {
+    "id": "seed-umzug",
+    "gender": "der",
+    "word": "Umzug",
+    "en": "move; relocation",
+    "zh": "搬家",
+    "level": "A2"
+  },
+  {
+    "id": "seed-vermieter",
+    "gender": "der",
+    "word": "Vermieter",
+    "en": "landlord",
+    "zh": "房东",
+    "level": "A2"
+  },
+  {
+    "id": "seed-mieter",
+    "gender": "der",
+    "word": "Mieter",
+    "en": "tenant",
+    "zh": "租客",
+    "level": "A2"
+  },
+  {
+    "id": "seed-vertrag",
+    "gender": "der",
+    "word": "Vertrag",
+    "en": "contract",
+    "zh": "合同",
+    "level": "A2"
+  },
+  {
+    "id": "seed-auftrag",
+    "gender": "der",
+    "word": "Auftrag",
+    "en": "order; assignment",
+    "zh": "任务；订单",
+    "level": "A2"
+  },
+  {
+    "id": "seed-unfall",
+    "gender": "der",
+    "word": "Unfall",
+    "en": "accident",
+    "zh": "事故",
+    "level": "A2"
+  },
+  {
+    "id": "seed-schmerz",
+    "gender": "der",
+    "word": "Schmerz",
+    "en": "pain",
+    "zh": "疼痛",
+    "level": "A2"
+  },
+  {
+    "id": "seed-husten",
+    "gender": "der",
+    "word": "Husten",
+    "en": "cough",
+    "zh": "咳嗽",
+    "level": "A2"
+  },
+  {
+    "id": "seed-schnupfen",
+    "gender": "der",
+    "word": "Schnupfen",
+    "en": "cold; runny nose",
+    "zh": "感冒；流鼻涕",
+    "level": "A2"
+  },
+  {
+    "id": "seed-haushalt",
+    "gender": "der",
+    "word": "Haushalt",
+    "en": "household",
+    "zh": "家庭；家务",
+    "level": "A2"
+  },
+  {
+    "id": "seed-bericht",
+    "gender": "der",
+    "word": "Bericht",
+    "en": "report",
+    "zh": "报告",
+    "level": "A2"
+  },
+  {
+    "id": "seed-betrag",
+    "gender": "der",
+    "word": "Betrag",
+    "en": "amount",
+    "zh": "金额",
+    "level": "A2"
+  },
+  {
+    "id": "seed-lärm",
+    "gender": "der",
+    "word": "Lärm",
+    "en": "noise",
+    "zh": "噪音",
+    "level": "A2"
+  },
+  {
+    "id": "seed-akku",
+    "gender": "der",
+    "word": "Akku",
+    "en": "battery",
+    "zh": "电池",
+    "level": "A2"
+  },
+  {
+    "id": "seed-bildschirm",
+    "gender": "der",
+    "word": "Bildschirm",
+    "en": "screen",
+    "zh": "屏幕",
+    "level": "A2"
+  },
+  {
+    "id": "seed-lautsprecher",
+    "gender": "der",
+    "word": "Lautsprecher",
+    "en": "speaker",
+    "zh": "扬声器",
+    "level": "A2"
+  },
+  {
+    "id": "seed-supermarkt",
+    "gender": "der",
+    "word": "Supermarkt",
+    "en": "supermarket",
+    "zh": "超市",
+    "level": "A2"
+  },
+  {
+    "id": "seed-einkaufswagen",
+    "gender": "der",
+    "word": "Einkaufswagen",
+    "en": "shopping cart",
+    "zh": "购物车",
+    "level": "A2"
+  },
+  {
+    "id": "seed-abfall",
+    "gender": "der",
+    "word": "Abfall",
+    "en": "waste",
+    "zh": "垃圾",
+    "level": "A2"
+  },
+  {
+    "id": "seed-strom",
+    "gender": "der",
+    "word": "Strom",
+    "en": "electricity",
+    "zh": "电",
+    "level": "A2"
+  },
+  {
+    "id": "seed-verkehr",
+    "gender": "der",
+    "word": "Verkehr",
+    "en": "traffic",
+    "zh": "交通",
+    "level": "A2"
+  },
+  {
+    "id": "seed-stau",
+    "gender": "der",
+    "word": "Stau",
+    "en": "traffic jam",
+    "zh": "堵车",
+    "level": "A2"
+  },
+  {
+    "id": "seed-karton",
+    "gender": "der",
+    "word": "Karton",
+    "en": "cardboard box",
+    "zh": "纸箱",
+    "level": "A2"
+  },
+  {
+    "id": "seed-briefumschlag",
+    "gender": "der",
+    "word": "Briefumschlag",
+    "en": "envelope",
+    "zh": "信封",
+    "level": "A2"
+  },
+  {
+    "id": "seed-schalter",
+    "gender": "der",
+    "word": "Schalter",
+    "en": "counter; switch",
+    "zh": "柜台；开关",
+    "level": "A2"
+  },
+  {
+    "id": "seed-ausflug",
+    "gender": "der",
+    "word": "Ausflug",
+    "en": "excursion",
+    "zh": "短途旅行",
+    "level": "A2"
+  },
+  {
+    "id": "seed-wunsch",
+    "gender": "der",
+    "word": "Wunsch",
+    "en": "wish",
+    "zh": "愿望",
+    "level": "A2"
+  },
+  {
+    "id": "seed-vorschlag",
+    "gender": "der",
+    "word": "Vorschlag",
+    "en": "suggestion",
+    "zh": "建议",
+    "level": "A2"
+  },
+  {
+    "id": "seed-unterschied",
+    "gender": "der",
+    "word": "Unterschied",
+    "en": "difference",
+    "zh": "区别",
+    "level": "A2"
+  },
+  {
+    "id": "seed-vorteil",
+    "gender": "der",
+    "word": "Vorteil",
+    "en": "advantage",
+    "zh": "优点",
+    "level": "A2"
+  },
+  {
+    "id": "seed-nachteil",
+    "gender": "der",
+    "word": "Nachteil",
+    "en": "disadvantage",
+    "zh": "缺点",
+    "level": "A2"
+  },
+  {
+    "id": "seed-eindruck",
+    "gender": "der",
+    "word": "Eindruck",
+    "en": "impression",
+    "zh": "印象",
+    "level": "A2"
+  },
+  {
+    "id": "seed-nachmittag",
+    "gender": "der",
+    "word": "Nachmittag",
+    "en": "afternoon",
+    "zh": "下午",
+    "level": "A2"
+  },
+  {
+    "id": "seed-feierabend",
+    "gender": "der",
+    "word": "Feierabend",
+    "en": "end of workday",
+    "zh": "下班时间",
+    "level": "A2"
+  },
+  {
+    "id": "seed-kunde",
+    "gender": "der",
+    "word": "Kunde",
+    "en": "customer",
+    "zh": "顾客",
+    "level": "A2"
+  },
+  {
+    "id": "seed-bewerber",
+    "gender": "der",
+    "word": "Bewerber",
+    "en": "applicant",
+    "zh": "申请人",
+    "level": "A2"
+  },
+  {
+    "id": "seed-berater",
+    "gender": "der",
+    "word": "Berater",
+    "en": "advisor",
+    "zh": "顾问",
+    "level": "A2"
+  },
+  {
+    "id": "seed-wettbewerb",
+    "gender": "der",
+    "word": "Wettbewerb",
+    "en": "competition",
+    "zh": "竞赛",
+    "level": "A2"
+  },
+  {
+    "id": "seed-keller",
+    "gender": "der",
+    "word": "Keller",
+    "en": "basement",
+    "zh": "地下室",
+    "level": "A2"
+  },
+  {
+    "id": "seed-apotheke",
+    "gender": "die",
+    "word": "Apotheke",
+    "en": "pharmacy",
+    "zh": "药店",
+    "level": "A2"
+  },
+  {
+    "id": "seed-versicherung",
+    "gender": "die",
+    "word": "Versicherung",
+    "en": "insurance",
+    "zh": "保险",
+    "level": "A2"
+  },
+  {
+    "id": "seed-bewerbung",
+    "gender": "die",
+    "word": "Bewerbung",
+    "en": "application",
+    "zh": "申请",
+    "level": "A2"
+  },
+  {
+    "id": "seed-ausbildung",
+    "gender": "die",
+    "word": "Ausbildung",
+    "en": "training; vocational education",
+    "zh": "职业培训",
+    "level": "A2"
+  },
+  {
+    "id": "seed-universität",
+    "gender": "die",
+    "word": "Universität",
+    "en": "university",
+    "zh": "大学",
+    "level": "A2"
+  },
+  {
+    "id": "seed-anmeldung",
+    "gender": "die",
+    "word": "Anmeldung",
+    "en": "registration",
+    "zh": "登记",
+    "level": "A2"
+  },
+  {
+    "id": "seed-reservierung",
+    "gender": "die",
+    "word": "Reservierung",
+    "en": "reservation",
+    "zh": "预订",
+    "level": "A2"
+  },
+  {
+    "id": "seed-richtung",
+    "gender": "die",
+    "word": "Richtung",
+    "en": "direction",
+    "zh": "方向",
+    "level": "A2"
+  },
+  {
+    "id": "seed-ampel",
+    "gender": "die",
+    "word": "Ampel",
+    "en": "traffic light",
+    "zh": "红绿灯",
+    "level": "A2"
+  },
+  {
+    "id": "seed-kreuzung",
+    "gender": "die",
+    "word": "Kreuzung",
+    "en": "intersection",
+    "zh": "十字路口",
+    "level": "A2"
+  },
+  {
+    "id": "seed-unterkunft",
+    "gender": "die",
+    "word": "Unterkunft",
+    "en": "accommodation",
+    "zh": "住宿",
+    "level": "A2"
+  },
+  {
+    "id": "seed-einladung",
+    "gender": "die",
+    "word": "Einladung",
+    "en": "invitation",
+    "zh": "邀请",
+    "level": "A2"
+  },
+  {
+    "id": "seed-feier",
+    "gender": "die",
+    "word": "Feier",
+    "en": "celebration",
+    "zh": "庆祝活动",
+    "level": "A2"
+  },
+  {
+    "id": "seed-hochzeit",
+    "gender": "die",
+    "word": "Hochzeit",
+    "en": "wedding",
+    "zh": "婚礼",
+    "level": "A2"
+  },
+  {
+    "id": "seed-freizeit",
+    "gender": "die",
+    "word": "Freizeit",
+    "en": "free time",
+    "zh": "业余时间",
+    "level": "A2"
+  },
+  {
+    "id": "seed-umgebung",
+    "gender": "die",
+    "word": "Umgebung",
+    "en": "surroundings",
+    "zh": "周边环境",
+    "level": "A2"
+  },
+  {
+    "id": "seed-landschaft",
+    "gender": "die",
+    "word": "Landschaft",
+    "en": "landscape",
+    "zh": "风景",
+    "level": "A2"
+  },
+  {
+    "id": "seed-natur",
+    "gender": "die",
+    "word": "Natur",
+    "en": "nature",
+    "zh": "自然",
+    "level": "A2"
+  },
+  {
+    "id": "seed-bewegung",
+    "gender": "die",
+    "word": "Bewegung",
+    "en": "movement",
+    "zh": "运动",
+    "level": "A2"
+  },
+  {
+    "id": "seed-lebensmittel",
+    "gender": "das",
+    "word": "Lebensmittel",
+    "en": "food item",
+    "zh": "食品",
+    "level": "A2"
+  },
+  {
+    "id": "seed-reparatur",
+    "gender": "die",
+    "word": "Reparatur",
+    "en": "repair",
+    "zh": "维修",
+    "level": "A2"
+  },
+  {
+    "id": "seed-veranstaltung",
+    "gender": "die",
+    "word": "Veranstaltung",
+    "en": "event",
+    "zh": "活动",
+    "level": "A2"
+  },
+  {
+    "id": "seed-lieferung",
+    "gender": "die",
+    "word": "Lieferung",
+    "en": "delivery",
+    "zh": "送货",
+    "level": "A2"
+  },
+  {
+    "id": "seed-baustelle",
+    "gender": "die",
+    "word": "Baustelle",
+    "en": "construction site",
+    "zh": "施工现场",
+    "level": "A2"
+  },
+  {
+    "id": "seed-erkältung",
+    "gender": "die",
+    "word": "Erkältung",
+    "en": "cold",
+    "zh": "感冒",
+    "level": "A2"
+  },
+  {
+    "id": "seed-übung",
+    "gender": "die",
+    "word": "Übung",
+    "en": "exercise",
+    "zh": "练习",
+    "level": "A2"
+  },
+  {
+    "id": "seed-erlaubnis",
+    "gender": "die",
+    "word": "Erlaubnis",
+    "en": "permission",
+    "zh": "许可",
+    "level": "A2"
+  },
+  {
+    "id": "seed-erfahrung",
+    "gender": "die",
+    "word": "Erfahrung",
+    "en": "experience",
+    "zh": "经历",
+    "level": "A2"
+  },
+  {
+    "id": "seed-möglichkeit",
+    "gender": "die",
+    "word": "Möglichkeit",
+    "en": "possibility",
+    "zh": "可能性",
+    "level": "A2"
+  },
+  {
+    "id": "seed-wirklichkeit",
+    "gender": "die",
+    "word": "Wirklichkeit",
+    "en": "reality",
+    "zh": "现实",
+    "level": "A2"
+  },
+  {
+    "id": "seed-erinnerung",
+    "gender": "die",
+    "word": "Erinnerung",
+    "en": "memory",
+    "zh": "记忆",
+    "level": "A2"
+  },
+  {
+    "id": "seed-verspätung",
+    "gender": "die",
+    "word": "Verspätung",
+    "en": "delay",
+    "zh": "晚点",
+    "level": "A2"
+  },
+  {
+    "id": "seed-rezeption",
+    "gender": "die",
+    "word": "Rezeption",
+    "en": "reception",
+    "zh": "前台",
+    "level": "A2"
+  },
+  {
+    "id": "seed-aussicht",
+    "gender": "die",
+    "word": "Aussicht",
+    "en": "view",
+    "zh": "景色",
+    "level": "A2"
+  },
+  {
+    "id": "seed-küste",
+    "gender": "die",
+    "word": "Küste",
+    "en": "coast",
+    "zh": "海岸",
+    "level": "A2"
+  },
+  {
+    "id": "seed-insel",
+    "gender": "die",
+    "word": "Insel",
+    "en": "island",
+    "zh": "岛",
+    "level": "A2"
+  },
+  {
+    "id": "seed-fähre",
+    "gender": "die",
+    "word": "Fähre",
+    "en": "ferry",
+    "zh": "渡船",
+    "level": "A2"
+  },
+  {
+    "id": "seed-störung",
+    "gender": "die",
+    "word": "Störung",
+    "en": "problem; disruption",
+    "zh": "故障；干扰",
+    "level": "A2"
+  },
+  {
+    "id": "seed-vereinbarung",
+    "gender": "die",
+    "word": "Vereinbarung",
+    "en": "agreement",
+    "zh": "约定",
+    "level": "A2"
+  },
+  {
+    "id": "seed-ermässigung",
+    "gender": "die",
+    "word": "Ermäßigung",
+    "en": "discount",
+    "zh": "优惠",
+    "level": "A2"
+  },
+  {
+    "id": "seed-buchung",
+    "gender": "die",
+    "word": "Buchung",
+    "en": "booking",
+    "zh": "预订",
+    "level": "A2"
+  },
+  {
+    "id": "seed-kündigung",
+    "gender": "die",
+    "word": "Kündigung",
+    "en": "termination; notice",
+    "zh": "解约；辞职通知",
+    "level": "A2"
+  },
+  {
+    "id": "seed-miete",
+    "gender": "die",
+    "word": "Miete",
+    "en": "rent",
+    "zh": "房租",
+    "level": "A2"
+  },
+  {
+    "id": "seed-reinigung",
+    "gender": "die",
+    "word": "Reinigung",
+    "en": "cleaning",
+    "zh": "清洁",
+    "level": "A2"
+  },
+  {
+    "id": "seed-wäsche",
+    "gender": "die",
+    "word": "Wäsche",
+    "en": "laundry",
+    "zh": "洗好的衣物",
+    "level": "A2"
+  },
+  {
+    "id": "seed-waschmaschine",
+    "gender": "die",
+    "word": "Waschmaschine",
+    "en": "washing machine",
+    "zh": "洗衣机",
+    "level": "A2"
+  },
+  {
+    "id": "seed-heizung",
+    "gender": "die",
+    "word": "Heizung",
+    "en": "heating",
+    "zh": "暖气",
+    "level": "A2"
+  },
+  {
+    "id": "seed-medikament",
+    "gender": "das",
+    "word": "Medikament",
+    "en": "medicine",
+    "zh": "药物",
+    "level": "A2"
+  },
+  {
+    "id": "seed-rezept",
+    "gender": "das",
+    "word": "Rezept",
+    "en": "prescription; recipe",
+    "zh": "处方；食谱",
+    "level": "A2"
+  },
+  {
+    "id": "seed-pflaster",
+    "gender": "das",
+    "word": "Pflaster",
+    "en": "bandage",
+    "zh": "创可贴",
+    "level": "A2"
+  },
+  {
+    "id": "seed-angebot",
+    "gender": "das",
+    "word": "Angebot",
+    "en": "offer",
+    "zh": "报价；优惠",
+    "level": "A2"
+  },
+  {
+    "id": "seed-einzelzimmer",
+    "gender": "das",
+    "word": "Einzelzimmer",
+    "en": "single room",
+    "zh": "单人间",
+    "level": "A2"
+  },
+  {
+    "id": "seed-doppelzimmer",
+    "gender": "das",
+    "word": "Doppelzimmer",
+    "en": "double room",
+    "zh": "双人间",
+    "level": "A2"
+  },
+  {
+    "id": "seed-konzert",
+    "gender": "das",
+    "word": "Konzert",
+    "en": "concert",
+    "zh": "音乐会",
+    "level": "A2"
+  },
+  {
+    "id": "seed-museum",
+    "gender": "das",
+    "word": "Museum",
+    "en": "museum",
+    "zh": "博物馆",
+    "level": "A2"
+  },
+  {
+    "id": "seed-theater",
+    "gender": "das",
+    "word": "Theater",
+    "en": "theater",
+    "zh": "剧院",
+    "level": "A2"
+  },
+  {
+    "id": "seed-schwimmbad",
+    "gender": "das",
+    "word": "Schwimmbad",
+    "en": "swimming pool",
+    "zh": "游泳池",
+    "level": "A2"
+  },
+  {
+    "id": "seed-fitnessstudio",
+    "gender": "das",
+    "word": "Fitnessstudio",
+    "en": "gym",
+    "zh": "健身房",
+    "level": "A2"
+  },
+  {
+    "id": "seed-gerät",
+    "gender": "das",
+    "word": "Gerät",
+    "en": "device",
+    "zh": "设备",
+    "level": "A2"
+  },
+  {
+    "id": "seed-internet",
+    "gender": "das",
+    "word": "Internet",
+    "en": "internet",
+    "zh": "互联网",
+    "level": "A2"
+  },
+  {
+    "id": "seed-passwort",
+    "gender": "das",
+    "word": "Passwort",
+    "en": "password",
+    "zh": "密码",
+    "level": "A2"
+  },
+  {
+    "id": "seed-formular",
+    "gender": "das",
+    "word": "Formular",
+    "en": "form",
+    "zh": "表格",
+    "level": "A2"
+  },
+  {
+    "id": "seed-konto",
+    "gender": "das",
+    "word": "Konto",
+    "en": "account",
+    "zh": "账户",
+    "level": "A2"
+  },
+  {
+    "id": "seed-gepäck",
+    "gender": "das",
+    "word": "Gepäck",
+    "en": "luggage",
+    "zh": "行李",
+    "level": "A2"
+  },
+  {
+    "id": "seed-visum",
+    "gender": "das",
+    "word": "Visum",
+    "en": "visa",
+    "zh": "签证",
+    "level": "A2"
+  },
+  {
+    "id": "seed-stück",
+    "gender": "das",
+    "word": "Stück",
+    "en": "piece",
+    "zh": "件；块",
+    "level": "A2"
+  },
+  {
+    "id": "seed-fieber",
+    "gender": "das",
+    "word": "Fieber",
+    "en": "fever",
+    "zh": "发烧",
+    "level": "A2"
+  },
+  {
+    "id": "seed-einkommen",
+    "gender": "das",
+    "word": "Einkommen",
+    "en": "income",
+    "zh": "收入",
+    "level": "A2"
+  },
+  {
+    "id": "seed-verhalten",
+    "gender": "das",
+    "word": "Verhalten",
+    "en": "behavior",
+    "zh": "行为",
+    "level": "A2"
+  },
+  {
+    "id": "seed-erlebnis",
+    "gender": "das",
+    "word": "Erlebnis",
+    "en": "experience",
+    "zh": "经历",
+    "level": "A2"
+  },
+  {
+    "id": "seed-ereignis",
+    "gender": "das",
+    "word": "Ereignis",
+    "en": "event",
+    "zh": "事件",
+    "level": "A2"
+  },
+  {
+    "id": "seed-fahrzeug",
+    "gender": "das",
+    "word": "Fahrzeug",
+    "en": "vehicle",
+    "zh": "车辆",
+    "level": "A2"
+  },
+  {
+    "id": "seed-werkzeug",
+    "gender": "das",
+    "word": "Werkzeug",
+    "en": "tool",
+    "zh": "工具",
+    "level": "A2"
+  },
+  {
+    "id": "seed-gebäude",
+    "gender": "das",
+    "word": "Gebäude",
+    "en": "building",
+    "zh": "建筑",
+    "level": "A2"
+  },
+  {
+    "id": "seed-stockwerk",
+    "gender": "das",
+    "word": "Stockwerk",
+    "en": "floor",
+    "zh": "楼层",
+    "level": "A2"
+  },
+  {
+    "id": "seed-dach",
+    "gender": "das",
+    "word": "Dach",
+    "en": "roof",
+    "zh": "屋顶",
+    "level": "A2"
+  },
+  {
+    "id": "seed-bad",
+    "gender": "das",
+    "word": "Bad",
+    "en": "bathroom",
+    "zh": "浴室",
+    "level": "A2"
+  },
+  {
+    "id": "seed-benzin",
+    "gender": "das",
+    "word": "Benzin",
+    "en": "gasoline",
+    "zh": "汽油",
+    "level": "A2"
+  },
+  {
+    "id": "seed-geldstück",
+    "gender": "das",
+    "word": "Geldstück",
+    "en": "coin",
+    "zh": "硬币",
+    "level": "A2"
+  },
+  {
+    "id": "seed-zeugnis",
+    "gender": "das",
+    "word": "Zeugnis",
+    "en": "report card; certificate",
+    "zh": "成绩单；证书",
+    "level": "A2"
+  },
+  {
+    "id": "seed-bügeleisen",
+    "gender": "das",
+    "word": "Bügeleisen",
+    "en": "iron",
+    "zh": "熨斗",
+    "level": "A2"
+  },
+  {
+    "id": "seed-handtuch",
+    "gender": "das",
+    "word": "Handtuch",
+    "en": "towel",
+    "zh": "毛巾",
+    "level": "A2"
+  },
+  {
+    "id": "seed-kopfkissen",
+    "gender": "das",
+    "word": "Kopfkissen",
+    "en": "pillow",
+    "zh": "枕头",
+    "level": "A2"
+  },
+  {
+    "id": "seed-fach",
+    "gender": "das",
+    "word": "Fach",
+    "en": "subject; compartment",
+    "zh": "学科；隔间",
+    "level": "A2"
+  },
+  {
+    "id": "seed-fremdwort",
+    "gender": "das",
+    "word": "Fremdwort",
+    "en": "foreign word",
+    "zh": "外来词",
+    "level": "A2"
+  },
+  {
+    "id": "seed-lied",
+    "gender": "das",
+    "word": "Lied",
+    "en": "song",
+    "zh": "歌曲",
+    "level": "A2"
+  },
+  {
+    "id": "seed-instrument",
+    "gender": "das",
+    "word": "Instrument",
+    "en": "instrument",
+    "zh": "乐器",
+    "level": "A2"
+  },
+  {
+    "id": "seed-bereich",
+    "gender": "der",
+    "word": "Bereich",
+    "en": "area; field",
+    "zh": "领域",
+    "level": "B1"
+  },
+  {
+    "id": "seed-beitrag",
+    "gender": "der",
+    "word": "Beitrag",
+    "en": "contribution; post",
+    "zh": "贡献；帖子",
+    "level": "B1"
+  },
+  {
+    "id": "seed-einfluss",
+    "gender": "der",
+    "word": "Einfluss",
+    "en": "influence",
+    "zh": "影响",
+    "level": "B1"
+  },
+  {
+    "id": "seed-erfolg",
+    "gender": "der",
+    "word": "Erfolg",
+    "en": "success",
+    "zh": "成功",
+    "level": "B1"
+  },
+  {
+    "id": "seed-fortschritt",
+    "gender": "der",
+    "word": "Fortschritt",
+    "en": "progress",
+    "zh": "进步",
+    "level": "B1"
+  },
+  {
+    "id": "seed-grund",
+    "gender": "der",
+    "word": "Grund",
+    "en": "reason; ground",
+    "zh": "原因；地面",
+    "level": "B1"
+  },
+  {
+    "id": "seed-zusammenhang",
+    "gender": "der",
+    "word": "Zusammenhang",
+    "en": "connection",
+    "zh": "联系",
+    "level": "B1"
+  },
+  {
+    "id": "seed-zweck",
+    "gender": "der",
+    "word": "Zweck",
+    "en": "purpose",
+    "zh": "目的",
+    "level": "B1"
+  },
+  {
+    "id": "seed-prozess",
+    "gender": "der",
+    "word": "Prozess",
+    "en": "process",
+    "zh": "过程",
+    "level": "B1"
+  },
+  {
+    "id": "seed-einwohner",
+    "gender": "der",
+    "word": "Einwohner",
+    "en": "resident",
+    "zh": "居民",
+    "level": "B1"
+  },
+  {
+    "id": "seed-verein",
+    "gender": "der",
+    "word": "Verein",
+    "en": "club; association",
+    "zh": "协会",
+    "level": "B1"
+  },
+  {
+    "id": "seed-betrieb",
+    "gender": "der",
+    "word": "Betrieb",
+    "en": "company; operation",
+    "zh": "企业；运营",
+    "level": "B1"
+  },
+  {
+    "id": "seed-arbeitgeber",
+    "gender": "der",
+    "word": "Arbeitgeber",
+    "en": "employer",
+    "zh": "雇主",
+    "level": "B1"
+  },
+  {
+    "id": "seed-arbeitnehmer",
+    "gender": "der",
+    "word": "Arbeitnehmer",
+    "en": "employee",
+    "zh": "雇员",
+    "level": "B1"
+  },
+  {
+    "id": "seed-arbeitsplatz",
+    "gender": "der",
+    "word": "Arbeitsplatz",
+    "en": "workplace",
+    "zh": "工作岗位",
+    "level": "B1"
+  },
+  {
+    "id": "seed-umsatz",
+    "gender": "der",
+    "word": "Umsatz",
+    "en": "revenue; sales",
+    "zh": "营业额",
+    "level": "B1"
+  },
+  {
+    "id": "seed-lohn",
+    "gender": "der",
+    "word": "Lohn",
+    "en": "wage",
+    "zh": "工资",
+    "level": "B1"
+  },
+  {
+    "id": "seed-gehalt",
+    "gender": "der",
+    "word": "Gehalt",
+    "en": "salary",
+    "zh": "薪水",
+    "level": "B1"
+  },
+  {
+    "id": "seed-steuer",
+    "gender": "die",
+    "word": "Steuer",
+    "en": "tax",
+    "zh": "税",
+    "level": "B1"
+  },
+  {
+    "id": "seed-antrag",
+    "gender": "der",
+    "word": "Antrag",
+    "en": "application; request",
+    "zh": "申请",
+    "level": "B1"
+  },
+  {
+    "id": "seed-zugang",
+    "gender": "der",
+    "word": "Zugang",
+    "en": "access",
+    "zh": "入口；权限",
+    "level": "B1"
+  },
+  {
+    "id": "seed-umgang",
+    "gender": "der",
+    "word": "Umgang",
+    "en": "handling; interaction",
+    "zh": "处理；交往",
+    "level": "B1"
+  },
+  {
+    "id": "seed-anteil",
+    "gender": "der",
+    "word": "Anteil",
+    "en": "share; portion",
+    "zh": "份额",
+    "level": "B1"
+  },
+  {
+    "id": "seed-einblick",
+    "gender": "der",
+    "word": "Einblick",
+    "en": "insight",
+    "zh": "了解",
+    "level": "B1"
+  },
+  {
+    "id": "seed-beweis",
+    "gender": "der",
+    "word": "Beweis",
+    "en": "proof",
+    "zh": "证据",
+    "level": "B1"
+  },
+  {
+    "id": "seed-rahmen",
+    "gender": "der",
+    "word": "Rahmen",
+    "en": "framework; frame",
+    "zh": "框架；边框",
+    "level": "B1"
+  },
+  {
+    "id": "seed-schwerpunkt",
+    "gender": "der",
+    "word": "Schwerpunkt",
+    "en": "focus",
+    "zh": "重点",
+    "level": "B1"
+  },
+  {
+    "id": "seed-standort",
+    "gender": "der",
+    "word": "Standort",
+    "en": "location",
+    "zh": "地点",
+    "level": "B1"
+  },
+  {
+    "id": "seed-bestandteil",
+    "gender": "der",
+    "word": "Bestandteil",
+    "en": "component",
+    "zh": "组成部分",
+    "level": "B1"
+  },
+  {
+    "id": "seed-lebenslauf",
+    "gender": "der",
+    "word": "Lebenslauf",
+    "en": "curriculum vitae",
+    "zh": "简历",
+    "level": "B1"
+  },
+  {
+    "id": "seed-verlauf",
+    "gender": "der",
+    "word": "Verlauf",
+    "en": "course; progression",
+    "zh": "进程",
+    "level": "B1"
+  },
+  {
+    "id": "seed-bedarf",
+    "gender": "der",
+    "word": "Bedarf",
+    "en": "need",
+    "zh": "需求",
+    "level": "B1"
+  },
+  {
+    "id": "seed-einwand",
+    "gender": "der",
+    "word": "Einwand",
+    "en": "objection",
+    "zh": "异议",
+    "level": "B1"
+  },
+  {
+    "id": "seed-rückgang",
+    "gender": "der",
+    "word": "Rückgang",
+    "en": "decline",
+    "zh": "下降",
+    "level": "B1"
+  },
+  {
+    "id": "seed-verbraucher",
+    "gender": "der",
+    "word": "Verbraucher",
+    "en": "consumer",
+    "zh": "消费者",
+    "level": "B1"
+  },
+  {
+    "id": "seed-mitarbeiter",
+    "gender": "der",
+    "word": "Mitarbeiter",
+    "en": "employee",
+    "zh": "员工",
+    "level": "B1"
+  },
+  {
+    "id": "seed-anspruch",
+    "gender": "der",
+    "word": "Anspruch",
+    "en": "claim; standard",
+    "zh": "要求；标准",
+    "level": "B1"
+  },
+  {
+    "id": "seed-aufwand",
+    "gender": "der",
+    "word": "Aufwand",
+    "en": "effort; expense",
+    "zh": "投入；开销",
+    "level": "B1"
+  },
+  {
+    "id": "seed-umfang",
+    "gender": "der",
+    "word": "Umfang",
+    "en": "scope",
+    "zh": "范围",
+    "level": "B1"
+  },
+  {
+    "id": "seed-zugriff",
+    "gender": "der",
+    "word": "Zugriff",
+    "en": "access",
+    "zh": "访问权限",
+    "level": "B1"
+  },
+  {
+    "id": "seed-ausblick",
+    "gender": "der",
+    "word": "Ausblick",
+    "en": "outlook",
+    "zh": "展望",
+    "level": "B1"
+  },
+  {
+    "id": "seed-ausmass",
+    "gender": "das",
+    "word": "Ausmaß",
+    "en": "extent",
+    "zh": "程度",
+    "level": "B1"
+  },
+  {
+    "id": "seed-beleg",
+    "gender": "der",
+    "word": "Beleg",
+    "en": "receipt; evidence",
+    "zh": "收据；凭据",
+    "level": "B1"
+  },
+  {
+    "id": "seed-blickwinkel",
+    "gender": "der",
+    "word": "Blickwinkel",
+    "en": "perspective",
+    "zh": "视角",
+    "level": "B1"
+  },
+  {
+    "id": "seed-vorgang",
+    "gender": "der",
+    "word": "Vorgang",
+    "en": "process; event",
+    "zh": "过程；事件",
+    "level": "B1"
+  },
+  {
+    "id": "seed-entscheidung",
+    "gender": "die",
+    "word": "Entscheidung",
+    "en": "decision",
+    "zh": "决定",
+    "level": "B1"
+  },
+  {
+    "id": "seed-entwicklung",
+    "gender": "die",
+    "word": "Entwicklung",
+    "en": "development",
+    "zh": "发展",
+    "level": "B1"
+  },
+  {
+    "id": "seed-gesellschaft",
+    "gender": "die",
+    "word": "Gesellschaft",
+    "en": "society",
+    "zh": "社会",
+    "level": "B1"
+  },
+  {
+    "id": "seed-öffentlichkeit",
+    "gender": "die",
+    "word": "Öffentlichkeit",
+    "en": "public; public sphere",
+    "zh": "公众；公共领域",
+    "level": "B1"
+  },
+  {
+    "id": "seed-weiterbildung",
+    "gender": "die",
+    "word": "Weiterbildung",
+    "en": "further education",
+    "zh": "继续教育",
+    "level": "B1"
+  },
+  {
+    "id": "seed-forschung",
+    "gender": "die",
+    "word": "Forschung",
+    "en": "research",
+    "zh": "研究",
+    "level": "B1"
+  },
+  {
+    "id": "seed-wissenschaft",
+    "gender": "die",
+    "word": "Wissenschaft",
+    "en": "science",
+    "zh": "科学",
+    "level": "B1"
+  },
+  {
+    "id": "seed-politik",
+    "gender": "die",
+    "word": "Politik",
+    "en": "politics",
+    "zh": "政治",
+    "level": "B1"
+  },
+  {
+    "id": "seed-regierung",
+    "gender": "die",
+    "word": "Regierung",
+    "en": "government",
+    "zh": "政府",
+    "level": "B1"
+  },
+  {
+    "id": "seed-wirtschaft",
+    "gender": "die",
+    "word": "Wirtschaft",
+    "en": "economy",
+    "zh": "经济",
+    "level": "B1"
+  },
+  {
+    "id": "seed-kultur",
+    "gender": "die",
+    "word": "Kultur",
+    "en": "culture",
+    "zh": "文化",
+    "level": "B1"
+  },
+  {
+    "id": "seed-beziehung",
+    "gender": "die",
+    "word": "Beziehung",
+    "en": "relationship",
+    "zh": "关系",
+    "level": "B1"
+  },
+  {
+    "id": "seed-verantwortung",
+    "gender": "die",
+    "word": "Verantwortung",
+    "en": "responsibility",
+    "zh": "责任",
+    "level": "B1"
+  },
+  {
+    "id": "seed-gelegenheit",
+    "gender": "die",
+    "word": "Gelegenheit",
+    "en": "opportunity",
+    "zh": "机会",
+    "level": "B1"
+  },
+  {
+    "id": "seed-mehrheit",
+    "gender": "die",
+    "word": "Mehrheit",
+    "en": "majority",
+    "zh": "多数",
+    "level": "B1"
+  },
+  {
+    "id": "seed-minderheit",
+    "gender": "die",
+    "word": "Minderheit",
+    "en": "minority",
+    "zh": "少数",
+    "level": "B1"
+  },
+  {
+    "id": "seed-sicherheit",
+    "gender": "die",
+    "word": "Sicherheit",
+    "en": "safety; security",
+    "zh": "安全",
+    "level": "B1"
+  },
+  {
+    "id": "seed-freiheit",
+    "gender": "die",
+    "word": "Freiheit",
+    "en": "freedom",
+    "zh": "自由",
+    "level": "B1"
+  },
+  {
+    "id": "seed-gleichheit",
+    "gender": "die",
+    "word": "Gleichheit",
+    "en": "equality",
+    "zh": "平等",
+    "level": "B1"
+  },
+  {
+    "id": "seed-ernährung",
+    "gender": "die",
+    "word": "Ernährung",
+    "en": "nutrition",
+    "zh": "营养",
+    "level": "B1"
+  },
+  {
+    "id": "seed-leistung",
+    "gender": "die",
+    "word": "Leistung",
+    "en": "performance",
+    "zh": "表现；成绩",
+    "level": "B1"
+  },
+  {
+    "id": "seed-ursache",
+    "gender": "die",
+    "word": "Ursache",
+    "en": "cause",
+    "zh": "原因",
+    "level": "B1"
+  },
+  {
+    "id": "seed-wirkung",
+    "gender": "die",
+    "word": "Wirkung",
+    "en": "effect",
+    "zh": "作用",
+    "level": "B1"
+  },
+  {
+    "id": "seed-folge",
+    "gender": "die",
+    "word": "Folge",
+    "en": "consequence",
+    "zh": "后果",
+    "level": "B1"
+  },
+  {
+    "id": "seed-lösung",
+    "gender": "die",
+    "word": "Lösung",
+    "en": "solution",
+    "zh": "解决办法",
+    "level": "B1"
+  },
+  {
+    "id": "seed-diskussion",
+    "gender": "die",
+    "word": "Diskussion",
+    "en": "discussion",
+    "zh": "讨论",
+    "level": "B1"
+  },
+  {
+    "id": "seed-fähigkeit",
+    "gender": "die",
+    "word": "Fähigkeit",
+    "en": "ability",
+    "zh": "能力",
+    "level": "B1"
+  },
+  {
+    "id": "seed-kenntnis",
+    "gender": "die",
+    "word": "Kenntnis",
+    "en": "knowledge",
+    "zh": "知识",
+    "level": "B1"
+  },
+  {
+    "id": "seed-erkenntnis",
+    "gender": "die",
+    "word": "Erkenntnis",
+    "en": "insight",
+    "zh": "认识",
+    "level": "B1"
+  },
+  {
+    "id": "seed-absicht",
+    "gender": "die",
+    "word": "Absicht",
+    "en": "intention",
+    "zh": "意图",
+    "level": "B1"
+  },
+  {
+    "id": "seed-zukunft",
+    "gender": "die",
+    "word": "Zukunft",
+    "en": "future",
+    "zh": "未来",
+    "level": "B1"
+  },
+  {
+    "id": "seed-vergangenheit",
+    "gender": "die",
+    "word": "Vergangenheit",
+    "en": "past",
+    "zh": "过去",
+    "level": "B1"
+  },
+  {
+    "id": "seed-gegenwart",
+    "gender": "die",
+    "word": "Gegenwart",
+    "en": "present",
+    "zh": "现在",
+    "level": "B1"
+  },
+  {
+    "id": "seed-umwelt",
+    "gender": "die",
+    "word": "Umwelt",
+    "en": "environment",
+    "zh": "环境",
+    "level": "B1"
+  },
+  {
+    "id": "seed-erziehung",
+    "gender": "die",
+    "word": "Erziehung",
+    "en": "upbringing; education",
+    "zh": "教育；养育",
+    "level": "B1"
+  },
+  {
+    "id": "seed-auswirkung",
+    "gender": "die",
+    "word": "Auswirkung",
+    "en": "effect; impact",
+    "zh": "影响",
+    "level": "B1"
+  },
+  {
+    "id": "seed-massnahme",
+    "gender": "die",
+    "word": "Maßnahme",
+    "en": "measure",
+    "zh": "措施",
+    "level": "B1"
+  },
+  {
+    "id": "seed-bedingung",
+    "gender": "die",
+    "word": "Bedingung",
+    "en": "condition",
+    "zh": "条件",
+    "level": "B1"
+  },
+  {
+    "id": "seed-bevölkerung",
+    "gender": "die",
+    "word": "Bevölkerung",
+    "en": "population",
+    "zh": "人口",
+    "level": "B1"
+  },
+  {
+    "id": "seed-beschäftigung",
+    "gender": "die",
+    "word": "Beschäftigung",
+    "en": "employment",
+    "zh": "就业",
+    "level": "B1"
+  },
+  {
+    "id": "seed-industrie",
+    "gender": "die",
+    "word": "Industrie",
+    "en": "industry",
+    "zh": "工业",
+    "level": "B1"
+  },
+  {
+    "id": "seed-integration",
+    "gender": "die",
+    "word": "Integration",
+    "en": "integration",
+    "zh": "融合",
+    "level": "B1"
+  },
+  {
+    "id": "seed-vielfalt",
+    "gender": "die",
+    "word": "Vielfalt",
+    "en": "diversity",
+    "zh": "多样性",
+    "level": "B1"
+  },
+  {
+    "id": "seed-ungleichheit",
+    "gender": "die",
+    "word": "Ungleichheit",
+    "en": "inequality",
+    "zh": "不平等",
+    "level": "B1"
+  },
+  {
+    "id": "seed-perspektive",
+    "gender": "die",
+    "word": "Perspektive",
+    "en": "perspective",
+    "zh": "视角",
+    "level": "B1"
+  },
+  {
+    "id": "seed-strategie",
+    "gender": "die",
+    "word": "Strategie",
+    "en": "strategy",
+    "zh": "策略",
+    "level": "B1"
+  },
+  {
+    "id": "seed-debatte",
+    "gender": "die",
+    "word": "Debatte",
+    "en": "debate",
+    "zh": "辩论",
+    "level": "B1"
+  },
+  {
+    "id": "seed-gesetz",
+    "gender": "das",
+    "word": "Gesetz",
+    "en": "law",
+    "zh": "法律",
+    "level": "B1"
+  },
+  {
+    "id": "seed-ziel",
+    "gender": "das",
+    "word": "Ziel",
+    "en": "goal",
+    "zh": "目标",
+    "level": "B1"
+  },
+  {
+    "id": "seed-projekt",
+    "gender": "das",
+    "word": "Projekt",
+    "en": "project",
+    "zh": "项目",
+    "level": "B1"
+  },
+  {
+    "id": "seed-programm",
+    "gender": "das",
+    "word": "Programm",
+    "en": "program",
+    "zh": "计划；节目",
+    "level": "B1"
+  },
+  {
+    "id": "seed-thema",
+    "gender": "das",
+    "word": "Thema",
+    "en": "topic",
+    "zh": "主题",
+    "level": "B1"
+  },
+  {
+    "id": "seed-system",
+    "gender": "das",
+    "word": "System",
+    "en": "system",
+    "zh": "系统",
+    "level": "B1"
+  },
+  {
+    "id": "seed-netzwerk",
+    "gender": "das",
+    "word": "Netzwerk",
+    "en": "network",
+    "zh": "网络",
+    "level": "B1"
+  },
+  {
+    "id": "seed-verfahren",
+    "gender": "das",
+    "word": "Verfahren",
+    "en": "procedure",
+    "zh": "程序",
+    "level": "B1"
+  },
+  {
+    "id": "seed-material",
+    "gender": "das",
+    "word": "Material",
+    "en": "material",
+    "zh": "材料",
+    "level": "B1"
+  },
+  {
+    "id": "seed-produkt",
+    "gender": "das",
+    "word": "Produkt",
+    "en": "product",
+    "zh": "产品",
+    "level": "B1"
+  },
+  {
+    "id": "seed-klima",
+    "gender": "das",
+    "word": "Klima",
+    "en": "climate",
+    "zh": "气候",
+    "level": "B1"
+  },
+  {
+    "id": "seed-verständnis",
+    "gender": "das",
+    "word": "Verständnis",
+    "en": "understanding",
+    "zh": "理解",
+    "level": "B1"
+  },
+  {
+    "id": "seed-verhältnis",
+    "gender": "das",
+    "word": "Verhältnis",
+    "en": "relationship; ratio",
+    "zh": "关系；比例",
+    "level": "B1"
+  },
+  {
+    "id": "seed-vertrauen",
+    "gender": "das",
+    "word": "Vertrauen",
+    "en": "trust",
+    "zh": "信任",
+    "level": "B1"
+  },
+  {
+    "id": "seed-interesse",
+    "gender": "das",
+    "word": "Interesse",
+    "en": "interest",
+    "zh": "兴趣",
+    "level": "B1"
+  },
+  {
+    "id": "seed-bewusstsein",
+    "gender": "das",
+    "word": "Bewusstsein",
+    "en": "awareness",
+    "zh": "意识",
+    "level": "B1"
+  },
+  {
+    "id": "seed-wachstum",
+    "gender": "das",
+    "word": "Wachstum",
+    "en": "growth",
+    "zh": "增长",
+    "level": "B1"
+  },
+  {
+    "id": "seed-risiko",
+    "gender": "das",
+    "word": "Risiko",
+    "en": "risk",
+    "zh": "风险",
+    "level": "B1"
+  },
+  {
+    "id": "seed-konzept",
+    "gender": "das",
+    "word": "Konzept",
+    "en": "concept",
+    "zh": "概念",
+    "level": "B1"
+  },
+  {
+    "id": "seed-niveau",
+    "gender": "das",
+    "word": "Niveau",
+    "en": "level",
+    "zh": "水平",
+    "level": "B1"
+  },
+  {
+    "id": "seed-merkmal",
+    "gender": "das",
+    "word": "Merkmal",
+    "en": "feature",
+    "zh": "特征",
+    "level": "B1"
+  },
+  {
+    "id": "seed-umfeld",
+    "gender": "das",
+    "word": "Umfeld",
+    "en": "environment",
+    "zh": "周围环境",
+    "level": "B1"
+  },
+  {
+    "id": "seed-eigentum",
+    "gender": "das",
+    "word": "Eigentum",
+    "en": "property",
+    "zh": "财产",
+    "level": "B1"
+  },
+  {
+    "id": "seed-anliegen",
+    "gender": "das",
+    "word": "Anliegen",
+    "en": "concern; request",
+    "zh": "关切；请求",
+    "level": "B1"
+  },
+  {
+    "id": "seed-bedürfnis",
+    "gender": "das",
+    "word": "Bedürfnis",
+    "en": "need",
+    "zh": "需求",
+    "level": "B1"
+  },
+  {
+    "id": "seed-phänomen",
+    "gender": "das",
+    "word": "Phänomen",
+    "en": "phenomenon",
+    "zh": "现象",
+    "level": "B1"
+  },
+  {
+    "id": "seed-potenzial",
+    "gender": "das",
+    "word": "Potenzial",
+    "en": "potential",
+    "zh": "潜力",
+    "level": "B1"
+  },
+  {
+    "id": "seed-vorurteil",
+    "gender": "das",
+    "word": "Vorurteil",
+    "en": "prejudice",
+    "zh": "偏见",
+    "level": "B1"
+  },
+  {
+    "id": "seed-wissen",
+    "gender": "das",
+    "word": "Wissen",
+    "en": "knowledge",
+    "zh": "知识",
+    "level": "B1"
+  },
+  {
+    "id": "seed-interview",
+    "gender": "das",
+    "word": "Interview",
+    "en": "interview",
+    "zh": "采访",
+    "level": "B1"
+  },
+  {
+    "id": "seed-publikum",
+    "gender": "das",
+    "word": "Publikum",
+    "en": "audience",
+    "zh": "观众",
+    "level": "B1"
+  },
+  {
+    "id": "seed-verbot",
+    "gender": "das",
+    "word": "Verbot",
+    "en": "prohibition",
+    "zh": "禁令",
+    "level": "B1"
+  },
+  {
+    "id": "seed-gebiet",
+    "gender": "das",
+    "word": "Gebiet",
+    "en": "area; region",
+    "zh": "地区",
+    "level": "B1"
+  },
+  {
+    "id": "seed-recht",
+    "gender": "das",
+    "word": "Recht",
+    "en": "right; law",
+    "zh": "权利；法律",
+    "level": "B1"
+  },
+  {
+    "id": "seed-widerspruch",
+    "gender": "der",
+    "word": "Widerspruch",
+    "en": "contradiction; objection",
+    "zh": "矛盾；反对",
+    "level": "B2"
+  },
+  {
+    "id": "seed-standpunkt",
+    "gender": "der",
+    "word": "Standpunkt",
+    "en": "point of view",
+    "zh": "立场",
+    "level": "B2"
+  },
+  {
+    "id": "seed-fortbestand",
+    "gender": "der",
+    "word": "Fortbestand",
+    "en": "continued existence",
+    "zh": "延续",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zusammenbruch",
+    "gender": "der",
+    "word": "Zusammenbruch",
+    "en": "collapse",
+    "zh": "崩溃",
+    "level": "B2"
+  },
+  {
+    "id": "seed-rückschritt",
+    "gender": "der",
+    "word": "Rückschritt",
+    "en": "setback",
+    "zh": "倒退",
+    "level": "B2"
+  },
+  {
+    "id": "seed-aufschwung",
+    "gender": "der",
+    "word": "Aufschwung",
+    "en": "upswing",
+    "zh": "增长；复苏",
+    "level": "B2"
+  },
+  {
+    "id": "seed-begriff",
+    "gender": "der",
+    "word": "Begriff",
+    "en": "concept; term",
+    "zh": "概念；术语",
+    "level": "B2"
+  },
+  {
+    "id": "seed-sachverhalt",
+    "gender": "der",
+    "word": "Sachverhalt",
+    "en": "state of affairs",
+    "zh": "事实情况",
+    "level": "B2"
+  },
+  {
+    "id": "seed-tatbestand",
+    "gender": "der",
+    "word": "Tatbestand",
+    "en": "offense; facts",
+    "zh": "构成事实",
+    "level": "B2"
+  },
+  {
+    "id": "seed-umstand",
+    "gender": "der",
+    "word": "Umstand",
+    "en": "circumstance",
+    "zh": "情况",
+    "level": "B2"
+  },
+  {
+    "id": "seed-vorrang",
+    "gender": "der",
+    "word": "Vorrang",
+    "en": "priority",
+    "zh": "优先权",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zusatz",
+    "gender": "der",
+    "word": "Zusatz",
+    "en": "addition",
+    "zh": "补充",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zuschuss",
+    "gender": "der",
+    "word": "Zuschuss",
+    "en": "subsidy",
+    "zh": "补贴",
+    "level": "B2"
+  },
+  {
+    "id": "seed-aufstieg",
+    "gender": "der",
+    "word": "Aufstieg",
+    "en": "rise; promotion",
+    "zh": "上升；晋升",
+    "level": "B2"
+  },
+  {
+    "id": "seed-abstieg",
+    "gender": "der",
+    "word": "Abstieg",
+    "en": "decline; relegation",
+    "zh": "下降；降级",
+    "level": "B2"
+  },
+  {
+    "id": "seed-durchschnitt",
+    "gender": "der",
+    "word": "Durchschnitt",
+    "en": "average",
+    "zh": "平均值",
+    "level": "B2"
+  },
+  {
+    "id": "seed-einzelfall",
+    "gender": "der",
+    "word": "Einzelfall",
+    "en": "individual case",
+    "zh": "个案",
+    "level": "B2"
+  },
+  {
+    "id": "seed-einsatz",
+    "gender": "der",
+    "word": "Einsatz",
+    "en": "use; commitment",
+    "zh": "使用；投入",
+    "level": "B2"
+  },
+  {
+    "id": "seed-ertrag",
+    "gender": "der",
+    "word": "Ertrag",
+    "en": "yield; return",
+    "zh": "收益",
+    "level": "B2"
+  },
+  {
+    "id": "seed-gegenstand",
+    "gender": "der",
+    "word": "Gegenstand",
+    "en": "object; subject",
+    "zh": "物品；主题",
+    "level": "B2"
+  },
+  {
+    "id": "seed-hintergrund",
+    "gender": "der",
+    "word": "Hintergrund",
+    "en": "background",
+    "zh": "背景",
+    "level": "B2"
+  },
+  {
+    "id": "seed-kompromiss",
+    "gender": "der",
+    "word": "Kompromiss",
+    "en": "compromise",
+    "zh": "妥协",
+    "level": "B2"
+  },
+  {
+    "id": "seed-massstab",
+    "gender": "der",
+    "word": "Maßstab",
+    "en": "standard; scale",
+    "zh": "标准；尺度",
+    "level": "B2"
+  },
+  {
+    "id": "seed-nachweis",
+    "gender": "der",
+    "word": "Nachweis",
+    "en": "proof",
+    "zh": "证明",
+    "level": "B2"
+  },
+  {
+    "id": "seed-rückstand",
+    "gender": "der",
+    "word": "Rückstand",
+    "en": "backlog; residue",
+    "zh": "积压；残留",
+    "level": "B2"
+  },
+  {
+    "id": "seed-sachschaden",
+    "gender": "der",
+    "word": "Sachschaden",
+    "en": "property damage",
+    "zh": "财产损失",
+    "level": "B2"
+  },
+  {
+    "id": "seed-spielraum",
+    "gender": "der",
+    "word": "Spielraum",
+    "en": "scope; leeway",
+    "zh": "空间；余地",
+    "level": "B2"
+  },
+  {
+    "id": "seed-teilnehmer",
+    "gender": "der",
+    "word": "Teilnehmer",
+    "en": "participant",
+    "zh": "参与者",
+    "level": "B2"
+  },
+  {
+    "id": "seed-übergang",
+    "gender": "der",
+    "word": "Übergang",
+    "en": "transition",
+    "zh": "过渡",
+    "level": "B2"
+  },
+  {
+    "id": "seed-verstoss",
+    "gender": "der",
+    "word": "Verstoß",
+    "en": "violation",
+    "zh": "违规",
+    "level": "B2"
+  },
+  {
+    "id": "seed-vorsprung",
+    "gender": "der",
+    "word": "Vorsprung",
+    "en": "lead; advantage",
+    "zh": "领先优势",
+    "level": "B2"
+  },
+  {
+    "id": "seed-wandel",
+    "gender": "der",
+    "word": "Wandel",
+    "en": "change",
+    "zh": "变化",
+    "level": "B2"
+  },
+  {
+    "id": "seed-wert",
+    "gender": "der",
+    "word": "Wert",
+    "en": "value",
+    "zh": "价值",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zweifel",
+    "gender": "der",
+    "word": "Zweifel",
+    "en": "doubt",
+    "zh": "怀疑",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zustand",
+    "gender": "der",
+    "word": "Zustand",
+    "en": "condition; state",
+    "zh": "状态",
+    "level": "B2"
+  },
+  {
+    "id": "seed-abschluss",
+    "gender": "der",
+    "word": "Abschluss",
+    "en": "degree; completion",
+    "zh": "结业；学位",
+    "level": "B2"
+  },
+  {
+    "id": "seed-austausch",
+    "gender": "der",
+    "word": "Austausch",
+    "en": "exchange",
+    "zh": "交流",
+    "level": "B2"
+  },
+  {
+    "id": "seed-bezug",
+    "gender": "der",
+    "word": "Bezug",
+    "en": "reference; relation",
+    "zh": "联系；关联",
+    "level": "B2"
+  },
+  {
+    "id": "seed-eingriff",
+    "gender": "der",
+    "word": "Eingriff",
+    "en": "intervention",
+    "zh": "干预",
+    "level": "B2"
+  },
+  {
+    "id": "seed-entwurf",
+    "gender": "der",
+    "word": "Entwurf",
+    "en": "draft; design",
+    "zh": "草案；设计",
+    "level": "B2"
+  },
+  {
+    "id": "seed-voraussetzung",
+    "gender": "die",
+    "word": "Voraussetzung",
+    "en": "prerequisite",
+    "zh": "前提",
+    "level": "B2"
+  },
+  {
+    "id": "seed-herausforderung",
+    "gender": "die",
+    "word": "Herausforderung",
+    "en": "challenge",
+    "zh": "挑战",
+    "level": "B2"
+  },
+  {
+    "id": "seed-wahrnehmung",
+    "gender": "die",
+    "word": "Wahrnehmung",
+    "en": "perception",
+    "zh": "感知",
+    "level": "B2"
+  },
+  {
+    "id": "seed-nachhaltigkeit",
+    "gender": "die",
+    "word": "Nachhaltigkeit",
+    "en": "sustainability",
+    "zh": "可持续性",
+    "level": "B2"
+  },
+  {
+    "id": "seed-digitalisierung",
+    "gender": "die",
+    "word": "Digitalisierung",
+    "en": "digitalization",
+    "zh": "数字化",
+    "level": "B2"
+  },
+  {
+    "id": "seed-gleichberechtigung",
+    "gender": "die",
+    "word": "Gleichberechtigung",
+    "en": "equality of rights",
+    "zh": "平权",
+    "level": "B2"
+  },
+  {
+    "id": "seed-arbeitslosigkeit",
+    "gender": "die",
+    "word": "Arbeitslosigkeit",
+    "en": "unemployment",
+    "zh": "失业",
+    "level": "B2"
+  },
+  {
+    "id": "seed-infrastruktur",
+    "gender": "die",
+    "word": "Infrastruktur",
+    "en": "infrastructure",
+    "zh": "基础设施",
+    "level": "B2"
+  },
+  {
+    "id": "seed-investition",
+    "gender": "die",
+    "word": "Investition",
+    "en": "investment",
+    "zh": "投资",
+    "level": "B2"
+  },
+  {
+    "id": "seed-produktion",
+    "gender": "die",
+    "word": "Produktion",
+    "en": "production",
+    "zh": "生产",
+    "level": "B2"
+  },
+  {
+    "id": "seed-meinungsfreiheit",
+    "gender": "die",
+    "word": "Meinungsfreiheit",
+    "en": "freedom of opinion",
+    "zh": "言论自由",
+    "level": "B2"
+  },
+  {
+    "id": "seed-datenschutz",
+    "gender": "der",
+    "word": "Datenschutz",
+    "en": "data protection",
+    "zh": "数据保护",
+    "level": "B2"
+  },
+  {
+    "id": "seed-einschränkung",
+    "gender": "die",
+    "word": "Einschränkung",
+    "en": "restriction",
+    "zh": "限制",
+    "level": "B2"
+  },
+  {
+    "id": "seed-erleichterung",
+    "gender": "die",
+    "word": "Erleichterung",
+    "en": "relief; facilitation",
+    "zh": "缓解；便利",
+    "level": "B2"
+  },
+  {
+    "id": "seed-verfügbarkeit",
+    "gender": "die",
+    "word": "Verfügbarkeit",
+    "en": "availability",
+    "zh": "可用性",
+    "level": "B2"
+  },
+  {
+    "id": "seed-nutzung",
+    "gender": "die",
+    "word": "Nutzung",
+    "en": "use; usage",
+    "zh": "使用",
+    "level": "B2"
+  },
+  {
+    "id": "seed-gerechtigkeit",
+    "gender": "die",
+    "word": "Gerechtigkeit",
+    "en": "justice",
+    "zh": "公正",
+    "level": "B2"
+  },
+  {
+    "id": "seed-kompetenz",
+    "gender": "die",
+    "word": "Kompetenz",
+    "en": "competence",
+    "zh": "能力",
+    "level": "B2"
+  },
+  {
+    "id": "seed-auffassung",
+    "gender": "die",
+    "word": "Auffassung",
+    "en": "view; opinion",
+    "zh": "看法",
+    "level": "B2"
+  },
+  {
+    "id": "seed-anforderung",
+    "gender": "die",
+    "word": "Anforderung",
+    "en": "requirement",
+    "zh": "要求",
+    "level": "B2"
+  },
+  {
+    "id": "seed-annahme",
+    "gender": "die",
+    "word": "Annahme",
+    "en": "assumption",
+    "zh": "假设",
+    "level": "B2"
+  },
+  {
+    "id": "seed-ausnahme",
+    "gender": "die",
+    "word": "Ausnahme",
+    "en": "exception",
+    "zh": "例外",
+    "level": "B2"
+  },
+  {
+    "id": "seed-auseinandersetzung",
+    "gender": "die",
+    "word": "Auseinandersetzung",
+    "en": "confrontation; debate",
+    "zh": "争论；交锋",
+    "level": "B2"
+  },
+  {
+    "id": "seed-auszeichnung",
+    "gender": "die",
+    "word": "Auszeichnung",
+    "en": "award",
+    "zh": "奖项",
+    "level": "B2"
+  },
+  {
+    "id": "seed-befragung",
+    "gender": "die",
+    "word": "Befragung",
+    "en": "survey; questioning",
+    "zh": "调查；询问",
+    "level": "B2"
+  },
+  {
+    "id": "seed-begründung",
+    "gender": "die",
+    "word": "Begründung",
+    "en": "reasoning",
+    "zh": "理由",
+    "level": "B2"
+  },
+  {
+    "id": "seed-bemühung",
+    "gender": "die",
+    "word": "Bemühung",
+    "en": "effort",
+    "zh": "努力",
+    "level": "B2"
+  },
+  {
+    "id": "seed-beschwerde",
+    "gender": "die",
+    "word": "Beschwerde",
+    "en": "complaint",
+    "zh": "投诉",
+    "level": "B2"
+  },
+  {
+    "id": "seed-bestätigung",
+    "gender": "die",
+    "word": "Bestätigung",
+    "en": "confirmation",
+    "zh": "确认",
+    "level": "B2"
+  },
+  {
+    "id": "seed-beteiligung",
+    "gender": "die",
+    "word": "Beteiligung",
+    "en": "participation",
+    "zh": "参与",
+    "level": "B2"
+  },
+  {
+    "id": "seed-einführung",
+    "gender": "die",
+    "word": "Einführung",
+    "en": "introduction",
+    "zh": "引入",
+    "level": "B2"
+  },
+  {
+    "id": "seed-erwartung",
+    "gender": "die",
+    "word": "Erwartung",
+    "en": "expectation",
+    "zh": "期待",
+    "level": "B2"
+  },
+  {
+    "id": "seed-folgerung",
+    "gender": "die",
+    "word": "Folgerung",
+    "en": "conclusion",
+    "zh": "推论",
+    "level": "B2"
+  },
+  {
+    "id": "seed-genehmigung",
+    "gender": "die",
+    "word": "Genehmigung",
+    "en": "approval",
+    "zh": "批准",
+    "level": "B2"
+  },
+  {
+    "id": "seed-gewohnheit",
+    "gender": "die",
+    "word": "Gewohnheit",
+    "en": "habit",
+    "zh": "习惯",
+    "level": "B2"
+  },
+  {
+    "id": "seed-haltung",
+    "gender": "die",
+    "word": "Haltung",
+    "en": "attitude",
+    "zh": "态度",
+    "level": "B2"
+  },
+  {
+    "id": "seed-herangehensweise",
+    "gender": "die",
+    "word": "Herangehensweise",
+    "en": "approach",
+    "zh": "处理方式",
+    "level": "B2"
+  },
+  {
+    "id": "seed-konsequenz",
+    "gender": "die",
+    "word": "Konsequenz",
+    "en": "consequence",
+    "zh": "后果",
+    "level": "B2"
+  },
+  {
+    "id": "seed-leitlinie",
+    "gender": "die",
+    "word": "Leitlinie",
+    "en": "guideline",
+    "zh": "指导方针",
+    "level": "B2"
+  },
+  {
+    "id": "seed-persönlichkeit",
+    "gender": "die",
+    "word": "Persönlichkeit",
+    "en": "personality",
+    "zh": "个性",
+    "level": "B2"
+  },
+  {
+    "id": "seed-reaktion",
+    "gender": "die",
+    "word": "Reaktion",
+    "en": "reaction",
+    "zh": "反应",
+    "level": "B2"
+  },
+  {
+    "id": "seed-rücksicht",
+    "gender": "die",
+    "word": "Rücksicht",
+    "en": "consideration",
+    "zh": "体谅",
+    "level": "B2"
+  },
+  {
+    "id": "seed-schwierigkeit",
+    "gender": "die",
+    "word": "Schwierigkeit",
+    "en": "difficulty",
+    "zh": "困难",
+    "level": "B2"
+  },
+  {
+    "id": "seed-stellungnahme",
+    "gender": "die",
+    "word": "Stellungnahme",
+    "en": "statement; opinion",
+    "zh": "意见陈述",
+    "level": "B2"
+  },
+  {
+    "id": "seed-umsetzung",
+    "gender": "die",
+    "word": "Umsetzung",
+    "en": "implementation",
+    "zh": "落实",
+    "level": "B2"
+  },
+  {
+    "id": "seed-veränderung",
+    "gender": "die",
+    "word": "Veränderung",
+    "en": "change",
+    "zh": "改变",
+    "level": "B2"
+  },
+  {
+    "id": "seed-verbindung",
+    "gender": "die",
+    "word": "Verbindung",
+    "en": "connection",
+    "zh": "联系",
+    "level": "B2"
+  },
+  {
+    "id": "seed-vereinbarkeit",
+    "gender": "die",
+    "word": "Vereinbarkeit",
+    "en": "compatibility",
+    "zh": "兼容；协调",
+    "level": "B2"
+  },
+  {
+    "id": "seed-verfügung",
+    "gender": "die",
+    "word": "Verfügung",
+    "en": "disposal; provision",
+    "zh": "处置；支配",
+    "level": "B2"
+  },
+  {
+    "id": "seed-verpflichtung",
+    "gender": "die",
+    "word": "Verpflichtung",
+    "en": "obligation",
+    "zh": "义务",
+    "level": "B2"
+  },
+  {
+    "id": "seed-verschärfung",
+    "gender": "die",
+    "word": "Verschärfung",
+    "en": "intensification",
+    "zh": "加剧",
+    "level": "B2"
+  },
+  {
+    "id": "seed-verteilung",
+    "gender": "die",
+    "word": "Verteilung",
+    "en": "distribution",
+    "zh": "分配",
+    "level": "B2"
+  },
+  {
+    "id": "seed-wiedervereinigung",
+    "gender": "die",
+    "word": "Wiedervereinigung",
+    "en": "reunification",
+    "zh": "重新统一",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zustimmung",
+    "gender": "die",
+    "word": "Zustimmung",
+    "en": "consent",
+    "zh": "同意",
+    "level": "B2"
+  },
+  {
+    "id": "seed-vorhaben",
+    "gender": "das",
+    "word": "Vorhaben",
+    "en": "plan; undertaking",
+    "zh": "计划",
+    "level": "B2"
+  },
+  {
+    "id": "seed-vorgehen",
+    "gender": "das",
+    "word": "Vorgehen",
+    "en": "approach; procedure",
+    "zh": "做法；程序",
+    "level": "B2"
+  },
+  {
+    "id": "seed-vermögen",
+    "gender": "das",
+    "word": "Vermögen",
+    "en": "assets; ability",
+    "zh": "财产；能力",
+    "level": "B2"
+  },
+  {
+    "id": "seed-verzeichnis",
+    "gender": "das",
+    "word": "Verzeichnis",
+    "en": "directory; list",
+    "zh": "目录",
+    "level": "B2"
+  },
+  {
+    "id": "seed-versäumnis",
+    "gender": "das",
+    "word": "Versäumnis",
+    "en": "omission",
+    "zh": "疏忽",
+    "level": "B2"
+  },
+  {
+    "id": "seed-wesen",
+    "gender": "das",
+    "word": "Wesen",
+    "en": "being; nature",
+    "zh": "本质；生物",
+    "level": "B2"
+  },
+  {
+    "id": "seed-wohlbefinden",
+    "gender": "das",
+    "word": "Wohlbefinden",
+    "en": "well-being",
+    "zh": "身心健康",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zusammenleben",
+    "gender": "das",
+    "word": "Zusammenleben",
+    "en": "living together",
+    "zh": "共同生活",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zustandekommen",
+    "gender": "das",
+    "word": "Zustandekommen",
+    "en": "coming about",
+    "zh": "形成；达成",
+    "level": "B2"
+  },
+  {
+    "id": "seed-abkommen",
+    "gender": "das",
+    "word": "Abkommen",
+    "en": "agreement",
+    "zh": "协定",
+    "level": "B2"
+  },
+  {
+    "id": "seed-ansehen",
+    "gender": "das",
+    "word": "Ansehen",
+    "en": "reputation",
+    "zh": "声望",
+    "level": "B2"
+  },
+  {
+    "id": "seed-auftreten",
+    "gender": "das",
+    "word": "Auftreten",
+    "en": "appearance; conduct",
+    "zh": "表现；举止",
+    "level": "B2"
+  },
+  {
+    "id": "seed-bedenken",
+    "gender": "das",
+    "word": "Bedenken",
+    "en": "concern; reservation",
+    "zh": "顾虑",
+    "level": "B2"
+  },
+  {
+    "id": "seed-bekenntnis",
+    "gender": "das",
+    "word": "Bekenntnis",
+    "en": "confession; commitment",
+    "zh": "表白；信念",
+    "level": "B2"
+  },
+  {
+    "id": "seed-benehmen",
+    "gender": "das",
+    "word": "Benehmen",
+    "en": "behavior",
+    "zh": "举止",
+    "level": "B2"
+  },
+  {
+    "id": "seed-bestreben",
+    "gender": "das",
+    "word": "Bestreben",
+    "en": "endeavor",
+    "zh": "努力",
+    "level": "B2"
+  },
+  {
+    "id": "seed-erscheinungsbild",
+    "gender": "das",
+    "word": "Erscheinungsbild",
+    "en": "appearance",
+    "zh": "外观",
+    "level": "B2"
+  },
+  {
+    "id": "seed-einverständnis",
+    "gender": "das",
+    "word": "Einverständnis",
+    "en": "consent",
+    "zh": "同意",
+    "level": "B2"
+  },
+  {
+    "id": "seed-entgegenkommen",
+    "gender": "das",
+    "word": "Entgegenkommen",
+    "en": "accommodation",
+    "zh": "通融",
+    "level": "B2"
+  },
+  {
+    "id": "seed-erfordernis",
+    "gender": "das",
+    "word": "Erfordernis",
+    "en": "requirement",
+    "zh": "必要条件",
+    "level": "B2"
+  },
+  {
+    "id": "seed-erscheinen",
+    "gender": "das",
+    "word": "Erscheinen",
+    "en": "appearance; publication",
+    "zh": "出现；出版",
+    "level": "B2"
+  },
+  {
+    "id": "seed-gebot",
+    "gender": "das",
+    "word": "Gebot",
+    "en": "commandment; requirement",
+    "zh": "命令；要求",
+    "level": "B2"
+  },
+  {
+    "id": "seed-geschehen",
+    "gender": "das",
+    "word": "Geschehen",
+    "en": "happening",
+    "zh": "事件",
+    "level": "B2"
+  },
+  {
+    "id": "seed-geständnis",
+    "gender": "das",
+    "word": "Geständnis",
+    "en": "confession",
+    "zh": "供认",
+    "level": "B2"
+  },
+  {
+    "id": "seed-gleichgewicht",
+    "gender": "das",
+    "word": "Gleichgewicht",
+    "en": "balance",
+    "zh": "平衡",
+    "level": "B2"
+  },
+  {
+    "id": "seed-handeln",
+    "gender": "das",
+    "word": "Handeln",
+    "en": "action; conduct",
+    "zh": "行动",
+    "level": "B2"
+  },
+  {
+    "id": "seed-hindernis",
+    "gender": "das",
+    "word": "Hindernis",
+    "en": "obstacle",
+    "zh": "障碍",
+    "level": "B2"
+  },
+  {
+    "id": "seed-leitbild",
+    "gender": "das",
+    "word": "Leitbild",
+    "en": "guiding principle",
+    "zh": "指导理念",
+    "level": "B2"
+  },
+  {
+    "id": "seed-missverständnis",
+    "gender": "das",
+    "word": "Missverständnis",
+    "en": "misunderstanding",
+    "zh": "误解",
+    "level": "B2"
+  },
+  {
+    "id": "seed-nachsehen",
+    "gender": "das",
+    "word": "Nachsehen",
+    "en": "disadvantage",
+    "zh": "吃亏",
+    "level": "B2"
+  },
+  {
+    "id": "seed-schicksal",
+    "gender": "das",
+    "word": "Schicksal",
+    "en": "fate",
+    "zh": "命运",
+    "level": "B2"
+  },
+  {
+    "id": "seed-selbstbewusstsein",
+    "gender": "das",
+    "word": "Selbstbewusstsein",
+    "en": "self-confidence",
+    "zh": "自信",
+    "level": "B2"
+  },
+  {
+    "id": "seed-wagnis",
+    "gender": "das",
+    "word": "Wagnis",
+    "en": "risk",
+    "zh": "冒险",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zeitalter",
+    "gender": "das",
+    "word": "Zeitalter",
+    "en": "era",
+    "zh": "时代",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zutreffen",
+    "gender": "das",
+    "word": "Zutreffen",
+    "en": "accuracy; applicability",
+    "zh": "符合；属实",
+    "level": "B2"
+  },
+  {
+    "id": "seed-zweifelsfall",
+    "gender": "das",
+    "word": "Zweifelsfall",
+    "en": "doubtful case",
+    "zh": "有疑问的情况",
+    "level": "B2"
+  }
+]
