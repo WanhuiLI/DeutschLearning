@@ -4,6 +4,7 @@ let data = loadLocal();
 let genderFilter = "all";
 let levelFilter = "all";
 let showChinese = Boolean(data.showChinese);
+let masteredReview = false;
 let current = null;
 let toastTimer;
 
@@ -11,6 +12,7 @@ const stage = document.querySelector("#stage");
 const rating = document.querySelector("#rating");
 const addDialog = document.querySelector("#addDialog");
 const helpDialog = document.querySelector("#helpDialog");
+const masteredDialog = document.querySelector("#masteredDialog");
 
 function loadLocal() {
   try {
@@ -49,6 +51,8 @@ function mergeVocabulary(vocab) {
       interval: previous.interval || 0,
       due: previous.due || 0,
       seen: previous.seen || 0,
+      mastered: Boolean(previous.mastered),
+      masteredAt: previous.masteredAt || 0,
       custom: false
     };
   });
@@ -67,6 +71,7 @@ function mergeVocabulary(vocab) {
 
 function filteredCards() {
   return data.cards.filter(card =>
+    Boolean(card.mastered) === masteredReview &&
     (genderFilter === "all" || card.gender === genderFilter) &&
     (levelFilter === "all" || card.level === levelFilter)
   );
@@ -74,11 +79,15 @@ function filteredCards() {
 
 function eligibleCards() {
   const now = Date.now();
-  return filteredCards().filter(card => !card.due || card.due <= now);
+  return filteredCards().filter(card => masteredReview || !card.due || card.due <= now);
 }
 
 function choose() {
-  const pool = eligibleCards();
+  let pool = eligibleCards();
+  if (masteredReview && current && pool.length > 1) {
+    const withoutLast = pool.filter(card => card.id !== current.id);
+    if (withoutLast.length) pool = withoutLast;
+  }
   if (!pool.length) {
     current = null;
     render();
@@ -94,19 +103,30 @@ function choose() {
 
 function render() {
   const done = today();
-  document.querySelector("#dailyLabel").textContent = `今日复习 ${done} / 15`;
-  document.querySelector("#dailySub").textContent = done >= 15 ? "今日目标完成，做得很好" : "每天一点点，积累看得见";
-  document.querySelector("#dailyBar").style.width = `${Math.min(done / 15 * 100, 100)}%`;
-  document.querySelector("#deckCount").textContent = `词库 · ${data.cards.length} 个名词`;
+  const activeCount = data.cards.filter(card => !card.mastered).length;
+  const masteredCount = data.cards.filter(card => card.mastered).length;
+  document.querySelector("#dailyLabel").textContent = masteredReview ? `已掌握复习 · ${masteredCount} 个词` : `今日复习 ${done} / 15`;
+  document.querySelector("#dailySub").textContent = masteredReview ? "点按钮继续，或移回日常复习" : "已掌握的词可随时主动复习";
+  document.querySelector("#dailyBar").style.width = masteredReview ? "100%" : `${Math.min(done / 15 * 100, 100)}%`;
+  document.querySelector("#deckCount").textContent = masteredReview ? `主动复习 · ${masteredCount} 个名词` : `学习中 · ${activeCount} 个名词`;
+  document.querySelector("#masteredBtn").textContent = masteredReview ? "退出主动复习" : `已掌握 ${masteredCount}`;
   document.querySelectorAll(".filter").forEach(button => button.classList.toggle("active", button.dataset.filter === genderFilter));
   document.querySelectorAll(".level-filter").forEach(button => button.classList.toggle("active", button.dataset.level === levelFilter));
 
   const list = filteredCards();
   if (!current) {
     rating.hidden = true;
-    const filterName = levelFilter === "all" ? "当前筛选" : levelFilter;
-    stage.innerHTML = `<div class="empty"><div class="empty-icon">☀️</div><h2>这一轮复习完成了</h2><p>${filterName}里到期的卡片都复习完啦。<br>明天再来，记忆会更牢。</p><button id="showAll">继续看全部词卡</button></div>`;
-    document.querySelector("#showAll").onclick = () => { genderFilter = "all"; levelFilter = "all"; choose(); };
+    if (masteredReview && masteredCount === 0) {
+      stage.innerHTML = `<div class="empty"><div class="empty-icon">✓</div><h2>还没有已掌握的词</h2><p>日常复习时，选择「再也别出现」的词会放在这里。</p><button id="returnToLearning">返回日常复习</button></div>`;
+    } else if (masteredReview) {
+      stage.innerHTML = `<div class="empty"><div class="empty-icon">✓</div><h2>这组词复习完了</h2><p>已掌握的词都看过了。你可以再开始一轮，或返回日常复习。</p><button id="restartMastered">再来一轮</button><button id="returnToLearning">返回日常复习</button></div>`;
+    } else {
+      const filterName = levelFilter === "all" ? "当前筛选" : levelFilter;
+      stage.innerHTML = `<div class="empty"><div class="empty-icon">✓</div><h2>这一轮复习完成了</h2><p>${filterName}里到期的卡片都复习完了。</p><button id="showAll">继续看全部词卡</button></div>`;
+    }
+    document.querySelector("#returnToLearning")?.addEventListener("click", exitMasteredReview);
+    document.querySelector("#restartMastered")?.addEventListener("click", choose);
+    document.querySelector("#showAll")?.addEventListener("click", () => { genderFilter = "all"; levelFilter = "all"; choose(); });
     return;
   }
 
@@ -118,7 +138,6 @@ function render() {
       <div class="front-tools"><span class="card-count">${String(index).padStart(2, "0")} / ${String(list.length).padStart(2, "0")}</span><button class="zh-toggle" type="button" aria-label="${showChinese ? "隐藏中文" : "显示中文"}">${showChinese ? "隐藏中文" : "中文 +"}</button></div>
       <div class="meaning-en">${escapeHtml(current.en || "Add an English meaning")}</div>
       <div class="meaning-zh" ${showChinese ? "" : "hidden"}>${escapeHtml(current.zh || current.meaning || "")}</div>
-      <div class="hint">想一想：der、die 还是 das？</div>
       <div class="flipmark">轻点卡片翻面 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h13l-3-3M20 16H7l3 3"/><path d="M17 5l3 3-3 3M7 13l-3 3 3 3"/></svg></div>
     </div>
     <div class="face back" style="--gender-bg:${colors[current.gender]}">
@@ -152,9 +171,13 @@ function render() {
     speakCurrent();
   };
   rating.hidden = !flipped;
-  const intervals = [1, 3, 7, 14, 30];
-  const next = `${intervals[Math.min(current.interval, intervals.length - 1)]} 天后复习`;
-  document.querySelector("#nextInterval").textContent = next;
+  if (flipped && masteredReview) {
+    rating.innerHTML = `<button class="rate" data-action="next">再看一个</button><button class="rate mastered" data-action="unmaster">移回日常复习</button>`;
+  } else if (flipped) {
+    rating.innerHTML = `<button class="rate again" data-action="again">再考我一次</button><button class="rate mastered" data-action="master">再也别出现</button>`;
+  } else {
+    rating.replaceChildren();
+  }
 }
 
 function speakCurrent() {
@@ -172,28 +195,58 @@ function speakCurrent() {
   synth.speak(utterance);
 }
 
-function rate(kind) {
+function rate(action) {
   if (!current) return;
+  if (masteredReview) {
+    if (action === "unmaster") {
+      current.mastered = false;
+      current.masteredAt = 0;
+      current.due = 0;
+      save();
+      showToast("已移回日常复习");
+    }
+    choose();
+    return;
+  }
+
   current.seen = (current.seen || 0) + 1;
   data.today = today() + 1;
   data.day = dayKey();
-  if (kind === "again") {
+  if (action === "again") {
     current.due = Date.now() + 10 * 60 * 1000;
     current.interval = 0;
     showToast("已加入稍后复习");
-  } else if (kind === "hard") {
-    current.due = Date.now() + 24 * 60 * 60 * 1000;
-    current.interval = Math.max(1, current.interval);
-    showToast("明天再复习这张");
   } else {
-    const steps = [1, 3, 7, 14, 30];
-    const index = Math.min(current.interval, steps.length - 1);
-    current.interval = index + 1;
-    current.due = Date.now() + steps[index] * 24 * 60 * 60 * 1000;
-    showToast("记得不错，已安排下次复习");
+    current.mastered = true;
+    current.masteredAt = Date.now();
+    current.due = 0;
+    showToast("已放入已掌握列表");
   }
   save();
   choose();
+}
+
+function exitMasteredReview() {
+  masteredReview = false;
+  current = null;
+  choose();
+}
+
+function renderMasteredList() {
+  const list = data.cards.filter(card => card.mastered).sort((a, b) => a.word.localeCompare(b.word, "de"));
+  const container = document.querySelector("#masteredList");
+  container.innerHTML = list.length ? list.map(card => `<button class="mastered-item" type="button" data-id="${escapeHtml(card.id)}"><strong>${escapeHtml(card.gender)} ${escapeHtml(card.word)}</strong><span>${escapeHtml(card.en || card.zh || "")}</span></button>`).join("") : `<p class="note">列表目前是空的。</p>`;
+  container.querySelectorAll(".mastered-item").forEach(button => button.onclick = () => {
+    const selected = data.cards.find(card => card.id === button.dataset.id);
+    if (!selected) return;
+    masteredReview = true;
+    genderFilter = "all";
+    levelFilter = "all";
+    current = selected;
+    delete current._flipped;
+    masteredDialog.close();
+    render();
+  });
 }
 
 function showToast(message) {
@@ -210,11 +263,27 @@ function escapeHtml(value) {
 
 document.querySelectorAll(".filter").forEach(button => button.onclick = () => { genderFilter = button.dataset.filter; choose(); });
 document.querySelectorAll(".level-filter").forEach(button => button.onclick = () => { levelFilter = button.dataset.level; choose(); });
-document.querySelectorAll(".rate").forEach(button => button.onclick = () => rate(button.dataset.rate));
+rating.addEventListener("click", event => {
+  const button = event.target.closest("[data-action]");
+  if (button) rate(button.dataset.action);
+});
 document.querySelector("#addBtn").onclick = () => addDialog.showModal();
 document.querySelector("#closeDialog").onclick = () => addDialog.close();
 document.querySelector("#helpBtn").onclick = () => helpDialog.showModal();
 document.querySelector("#closeHelp").onclick = () => helpDialog.close();
+document.querySelector("#masteredBtn").onclick = () => {
+  if (masteredReview) { exitMasteredReview(); return; }
+  renderMasteredList();
+  masteredDialog.showModal();
+};
+document.querySelector("#closeMastered").onclick = () => masteredDialog.close();
+document.querySelector("#practiceMastered").onclick = () => {
+  masteredDialog.close();
+  masteredReview = true;
+  genderFilter = "all";
+  levelFilter = "all";
+  choose();
+};
 
 let chosenGender = "der";
 document.querySelectorAll(".gender-choice").forEach(button => button.onclick = () => {
@@ -229,7 +298,7 @@ document.querySelector("#addForm").onsubmit = event => {
   const zh = document.querySelector("#meaningInput").value.trim();
   const level = document.querySelector("#levelInput").value;
   if (!word || !en || !zh) return;
-  data.cards.push({ id: `custom-${Date.now()}`, gender: chosenGender, word: word[0].toLocaleUpperCase() + word.slice(1), en, zh, meaning: zh, level, interval: 0, due: 0, seen: 0, custom: true });
+  data.cards.push({ id: `custom-${Date.now()}`, gender: chosenGender, word: word[0].toLocaleUpperCase() + word.slice(1), en, zh, meaning: zh, level, interval: 0, due: 0, seen: 0, mastered: false, custom: true });
   save();
   addDialog.close();
   event.target.reset();
@@ -237,6 +306,7 @@ document.querySelector("#addForm").onsubmit = event => {
   document.querySelectorAll(".gender-choice").forEach(choice => choice.classList.toggle("selected", choice.dataset.g === "der"));
   genderFilter = "all";
   levelFilter = "all";
+  masteredReview = false;
   showToast("新词已加入词库");
   choose();
 };

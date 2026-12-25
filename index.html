@@ -18,15 +18,17 @@
   <style>
     .level-filters{display:flex;gap:7px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}.level-filters::-webkit-scrollbar{display:none}.level-filter{flex:0 0 auto;border:1px solid var(--line);background:#fbfaf6;border-radius:20px;padding:7px 12px;font-size:11px;font-weight:700;color:#777a72;cursor:pointer}.level-filter.active{background:#dce9df;border-color:#c8d8ca;color:#265d50}.front-tools{position:absolute;top:20px;right:20px;display:flex;align-items:center;gap:8px}.front-tools .card-count{position:static}.zh-toggle{border:1px solid #e8e5de;background:#f6f4ef;border-radius:18px;padding:6px 9px;color:#666b62;font-size:10px;font-weight:700;cursor:pointer}.meaning-en{font-size:30px;line-height:1.24;font-weight:700;letter-spacing:-.035em;max-width:90%}.meaning-zh{font-size:16px;font-weight:550;color:#777a72;margin-top:12px}.meaning-zh[hidden]{display:none}.speech-btn{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(37,44,40,.18);background:#ffffff80;border-radius:20px;padding:8px 12px;font-size:12px;font-weight:700;cursor:pointer}.speech-btn svg{width:16px;height:16px}.level-pill{margin-top:9px;font-size:10px;color:#555f57;font-weight:700;letter-spacing:.08em}.answer-word{display:flex;align-items:center;justify-content:center;gap:11px;flex-wrap:wrap}.answer-word .word-text{display:inline-block}.translation-en{font-size:14px;opacity:.72;margin-top:5px}.filter-caption{font-size:10px;color:#9a9c94;margin:-5px 0 9px 3px}.field select{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 13px;outline:none;background:#fffefa;color:var(--ink)}
   </style>
+  <style>
+    .rate-row{height:55px;grid-template-columns:repeat(2,minmax(0,1fr))}.rate{padding:0 7px}.rate.mastered{background:#e8eee8;border-color:#d4e0d6;color:#315b48}.footer-actions{display:flex;align-items:center;gap:12px}.mastered-list{display:grid;gap:7px;max-height:42vh;overflow:auto;margin-top:12px}.mastered-item{display:flex;justify-content:space-between;align-items:center;text-align:left;border:1px solid var(--line);background:#fffefa;border-radius:12px;padding:11px 12px;cursor:pointer}.mastered-item strong{font-size:13px}.mastered-item span{font-size:11px;color:var(--muted)}.mode-exit{margin-left:8px}.filter-caption{margin-top:0}
+  </style>
 </head>
 <body>
   <main class="shell">
     <header class="top">
-      <div class="brand"><div class="logo">W.</div><div><div class="brand-name">名词卡</div><div class="brand-sub">Deutsch · 词性练习</div></div></div>
+      <div class="brand"><div class="logo">W.</div><div><div class="brand-name">名词卡</div><div class="brand-sub" id="modeLabel">模块 1 · 名词</div></div></div>
       <button class="icon-btn" id="helpBtn" aria-label="安装说明">?</button>
     </header>
-    <section class="intro"><div class="eyebrow">每日一点，记得更牢</div><h1>今天来记几个名词吧。</h1><p>先想冠词和英文意思，再翻开卡片核对。</p></section>
-    <section class="stats" aria-live="polite"><div class="staticon">✦</div><div class="stattext"><strong id="dailyLabel">今日复习 0 / 15</strong><span id="dailySub">每天一点点，积累看得见</span></div><div class="track"><span id="dailyBar" style="width:0%"></span></div></section>
+    <section class="stats" aria-live="polite"><div class="staticon">✦</div><div class="stattext"><strong id="dailyLabel">今日复习 0 / 15</strong><span id="dailySub">已掌握的词可随时主动复习</span></div><div class="track"><span id="dailyBar" style="width:0%"></span></div></section>
     <nav class="filters" aria-label="按词性筛选">
       <button class="filter active" data-filter="all">全部</button><button class="filter" data-filter="der"><i class="dot der"></i>der</button><button class="filter" data-filter="die"><i class="dot die"></i>die</button><button class="filter" data-filter="das"><i class="dot das"></i>das</button>
     </nav>
@@ -35,14 +37,13 @@
       <button class="level-filter active" data-level="all">A1–B2</button><button class="level-filter" data-level="A1">A1</button><button class="level-filter" data-level="A2">A2</button><button class="level-filter" data-level="B1">B1</button><button class="level-filter" data-level="B2">B2</button>
     </nav>
     <section id="stage" class="card-area"></section>
-    <div id="rating" class="rate-row" hidden>
-      <button class="rate again" data-rate="again">再练一次<span>10 分钟后</span></button><button class="rate" data-rate="hard">有点难<span>明天再见</span></button><button class="rate good" data-rate="good">记住了<span id="nextInterval">明天复习</span></button>
-    </div>
-    <footer class="bottom"><span id="deckCount">词库 · 0 个名词</span><button class="add-btn" id="addBtn">＋ 添加自己的词</button></footer>
+    <div id="rating" class="rate-row" hidden></div>
+    <footer class="bottom"><span id="deckCount">学习中 · 0 个名词</span><div class="footer-actions"><button class="add-btn" id="masteredBtn">已掌握 0</button><button class="add-btn" id="addBtn">＋ 添加词卡</button></div></footer>
   </main>
   <div class="toast" id="toast" role="status"></div>
   <dialog id="addDialog"><form id="addForm" class="form"><div class="form-head"><h2>添加一个名词</h2><button class="close" type="button" id="closeDialog" aria-label="关闭">×</button></div><label class="field"><span>德语名词</span><input id="wordInput" required maxlength="60" placeholder="例如：Schmetterling" autocomplete="off"></label><label class="field"><span>英文意思</span><input id="englishInput" required maxlength="80" placeholder="例如：butterfly" autocomplete="off"></label><label class="field"><span>中文意思</span><input id="meaningInput" required maxlength="60" placeholder="例如：蝴蝶" autocomplete="off"></label><label class="field"><span>大致等级</span><select id="levelInput"><option>A1</option><option>A2</option><option>B1</option><option>B2</option></select></label><div class="field"><span>它的冠词是？</span><div class="genders"><button type="button" class="gender-choice selected" data-g="der">der<small>阳性</small></button><button type="button" class="gender-choice" data-g="die">die<small>阴性</small></button><button type="button" class="gender-choice" data-g="das">das<small>中性</small></button></div></div><button class="submit" type="submit">加入词库</button><p class="note">新词会从下一张卡开始出现。德语名词首字母请大写。</p></form></dialog>
-  <dialog id="helpDialog"><div class="form"><div class="form-head"><h2>名词卡使用说明</h2><button class="close" type="button" id="closeHelp" aria-label="关闭">×</button></div><div class="install-tip"><strong>语言与发音</strong><br>正面默认显示英文。点「中文」可显示或隐藏中文；翻面后点扬声器试听德语发音。语音来自设备的德语语音合成。</div><div class="install-tip"><strong>颜色记忆</strong><br>蓝色 der 阳性 · 粉色 die 阴性 · 黄色 das 中性。</div><div class="install-tip"><strong>等级范围</strong><br>词表按 A1、A2、B1、B2 分组。CEFR 没有一份适用于所有考试的完整 B2 名词清单；B2 部分是扩展学习词汇。</div><p class="note">词库与复习进度保存在这台设备的浏览器里。更换设备前，可继续用同一浏览器访问。</p></div></dialog>
+  <dialog id="helpDialog"><div class="form"><div class="form-head"><h2>名词卡</h2><button class="close" type="button" id="closeHelp" aria-label="关闭">×</button></div><div class="install-tip"><strong>复习</strong><br>「再考我一次」会稍后重新出现；「再也别出现」会移到已掌握列表。已掌握的词仍可从主界面入口主动复习。</div><div class="install-tip"><strong>语言与发音</strong><br>正面显示英文；点「中文」可切换中文。翻面后点「发音」试听德语语音。</div><div class="install-tip"><strong>颜色</strong><br>蓝色 der 阳性 · 粉色 die 阴性 · 黄色 das 中性。</div><p class="note">当前 645 词是学习精选，尚未逐条与 Goethe、telc 词表核对。Goethe 公布 A1–B1 考试词表；telc 的 A1–B1 下载属于课程词表，B2 的《Einfach besser! 500》是职业德语材料。<br><a href="https://www.goethe.de/de/spr/prf.html" target="_blank" rel="noreferrer">Goethe 考试与词表</a> · <a href="https://www.telc.net/lehrmaterialien/downloadbereich/" target="_blank" rel="noreferrer">telc 下载中心</a></p></div></dialog>
+  <dialog id="masteredDialog"><div class="form"><div class="form-head"><h2>已掌握的词</h2><button class="close" type="button" id="closeMastered" aria-label="关闭">×</button></div><p class="note">这些词不会进入日常复习。你可以点单词立即复习，或随机开始一轮。</p><button class="submit" type="button" id="practiceMastered">主动复习已掌握词</button><div id="masteredList" class="mastered-list"></div></div></dialog>
   <script src="app.js"></script>
 </body>
 </html>
