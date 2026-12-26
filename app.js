@@ -159,13 +159,9 @@ function render() {
       <div class="flipmark">轻点卡片翻面 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 8h13l-3-3M20 16H7l3 3"/><path d="M17 5l3 3-3 3M7 13l-3 3 3 3"/></svg></div>
     </div>
     <div class="face back" style="--gender-bg:${colors[current.gender]}">
-      <span class="answer-label">${current.gender === "der" ? "阳性 · MASCULINE" : current.gender === "die" ? "阴性 · FEMININE" : "中性 · NEUTER"}</span>
       <div class="answer-word"><span class="word-text"><span class="article">${current.gender}</span> ${escapeHtml(current.word)}</span><button class="speech-btn" type="button" aria-label="播放德语发音"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6l-5 4H4z"/><path d="M17 9a5 5 0 010 6M19.5 6.5a9 9 0 010 11"/></svg>发音</button></div>
       <div class="plural-info"><small>复数</small>${escapeHtml(pluralText)}</div>
       <div class="declension-pill">${escapeHtml(declensionText)}</div>
-      <div class="translation-en">${escapeHtml(current.en || "")}</div>
-      <div class="translation">${escapeHtml(current.zh || current.meaning || "")}</div>
-      <div class="gender-pill">${current.gender} · ${current.gender === "der" ? "阳性" : current.gender === "die" ? "阴性" : "中性"}</div>
       <div class="level-pill">${escapeHtml(current.level)} · CEFR</div>
       <div class="source-pill">${escapeHtml(sourceLabel)}</div>
       <div class="flipmark">轻点返回题面</div>
@@ -209,8 +205,17 @@ function speakCurrent() {
   const synth = window.speechSynthesis;
   const utterance = new SpeechSynthesisUtterance(`${current.gender} ${current.word}`);
   utterance.lang = "de-DE";
-  utterance.rate = 0.88;
-  const germanVoice = synth.getVoices().find(voice => voice.lang.toLowerCase().startsWith("de"));
+  utterance.rate = 0.98;
+  utterance.pitch = 1;
+  const germanVoices = synth.getVoices().filter(voice => voice.lang.toLowerCase().startsWith("de"));
+  const femaleName = /anna|marlene|vicki|viktoria|katja|petra|hedda|amala|female|frau/i;
+  const qualityName = /premium|enhanced|natural|siri/i;
+  const scoreVoice = voice =>
+    (voice.lang.toLowerCase() === "de-de" ? 20 : 0) +
+    (femaleName.test(`${voice.name} ${voice.voiceURI}`) ? 50 : 0) +
+    (qualityName.test(`${voice.name} ${voice.voiceURI}`) ? 30 : 0) -
+    (/compact/i.test(`${voice.name} ${voice.voiceURI}`) ? 10 : 0);
+  const germanVoice = germanVoices.sort((a, b) => scoreVoice(b) - scoreVoice(a))[0];
   if (germanVoice) utterance.voice = germanVoice;
   synth.cancel();
   synth.speak(utterance);
