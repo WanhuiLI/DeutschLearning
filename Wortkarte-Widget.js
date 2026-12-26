@@ -7,6 +7,19 @@ const colors = {
   die: new Color("#f5d3cf"),
   das: new Color("#f3e5b7")
 };
+const declensionLabels = {
+  strong: "强变化",
+  weak: "弱变化",
+  mixed: "混合变化",
+  "plural-only": "仅复数"
+};
+
+function pluralText(card) {
+  if (card.pluralStatus === "no-common-plural") return "无常用复数";
+  if (card.pluralStatus === "plural-only") return "仅复数";
+  if (!card.plural) return "复数待补";
+  return `复数：die ${card.plural}`;
+}
 
 let cards = [];
 try {
@@ -35,7 +48,13 @@ if (cards.length) {
   word.textColor = new Color("#242823");
   word.minimumScaleFactor = 0.65;
 
-  widget.addSpacer(5);
+  widget.addSpacer(3);
+  const forms = widget.addText(`${pluralText(card)} · ${declensionLabels[card.declension] || "变格待核"}`);
+  forms.font = Font.semiboldSystemFont(config.widgetFamily === "small" ? 9 : 11);
+  forms.textColor = new Color("#525950");
+  forms.minimumScaleFactor = 0.58;
+
+  widget.addSpacer(4);
   const english = widget.addText(card.en || "German noun");
   english.font = Font.mediumSystemFont(config.widgetFamily === "small" ? 12 : 14);
   english.textColor = new Color("#525950");

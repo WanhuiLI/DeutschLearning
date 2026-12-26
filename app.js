@@ -3,6 +3,7 @@ const colors = { der: "#c9e6f3", die: "#f5d3cf", das: "#f3e5b7" };
 let data = loadLocal();
 let genderFilter = "all";
 let levelFilter = "all";
+let declensionFilter = "all";
 let showChinese = Boolean(data.showChinese);
 let masteredReview = false;
 let current = null;
@@ -58,7 +59,14 @@ function mergeVocabulary(vocab) {
   });
   for (const card of data.cards) {
     if (card.custom && !knownIds.has(card.id)) {
-      cards.push({ ...card, en: card.en || "", level: card.level || "A1" });
+      cards.push({
+        ...card,
+        en: card.en || "",
+        level: card.level || "A1",
+        plural: card.plural || "",
+        pluralStatus: card.pluralStatus || (card.plural ? "known" : "unknown"),
+        declension: card.declension || "strong"
+      });
     }
   }
   data.cards = cards;
@@ -73,7 +81,8 @@ function filteredCards() {
   return data.cards.filter(card =>
     Boolean(card.mastered) === masteredReview &&
     (genderFilter === "all" || card.gender === genderFilter) &&
-    (levelFilter === "all" || card.level === levelFilter)
+    (levelFilter === "all" || card.level === levelFilter) &&
+    (declensionFilter === "all" || card.declension === declensionFilter)
   );
 }
 
@@ -112,6 +121,7 @@ function render() {
   document.querySelector("#masteredBtn").textContent = masteredReview ? "退出主动复习" : `已掌握 ${masteredCount}`;
   document.querySelectorAll(".filter").forEach(button => button.classList.toggle("active", button.dataset.filter === genderFilter));
   document.querySelectorAll(".level-filter").forEach(button => button.classList.toggle("active", button.dataset.level === levelFilter));
+  document.querySelectorAll(".declension-filter").forEach(button => button.classList.toggle("active", button.dataset.declension === declensionFilter));
 
   const list = filteredCards();
   if (!current) {
@@ -126,12 +136,20 @@ function render() {
     }
     document.querySelector("#returnToLearning")?.addEventListener("click", exitMasteredReview);
     document.querySelector("#restartMastered")?.addEventListener("click", choose);
-    document.querySelector("#showAll")?.addEventListener("click", () => { genderFilter = "all"; levelFilter = "all"; choose(); });
+    document.querySelector("#showAll")?.addEventListener("click", () => { genderFilter = "all"; levelFilter = "all"; declensionFilter = "all"; choose(); });
     return;
   }
 
   const index = list.findIndex(card => card.id === current.id) + 1;
   const flipped = Boolean(current._flipped);
+  const sourceLabel = current.sources?.length ? current.sources.join(" · ") : "精选补充";
+  const pluralText = current.pluralStatus === "no-common-plural"
+    ? "无常用复数"
+    : current.pluralStatus === "plural-only"
+      ? `仅复数 · die ${current.plural || current.word}`
+      : current.plural ? `${current.pluralStatus === "inferred" ? "推测 · " : ""}die ${current.plural}` : "复数待补";
+  const declensionLabels = { strong: "强变化", weak: "弱变化 · N-Deklination", mixed: "混合变化", "plural-only": "仅复数" };
+  const declensionText = declensionLabels[current.declension] || "变格待核";
   stage.innerHTML = `<article class="card ${flipped ? "flipped" : ""}" tabindex="0" role="button" aria-label="${flipped ? "德语答案，点击返回题面" : "英文提示，点击翻看答案"}">
     <div class="face front">
       <span class="tiny-label">EN → DE</span>
@@ -143,10 +161,13 @@ function render() {
     <div class="face back" style="--gender-bg:${colors[current.gender]}">
       <span class="answer-label">${current.gender === "der" ? "阳性 · MASCULINE" : current.gender === "die" ? "阴性 · FEMININE" : "中性 · NEUTER"}</span>
       <div class="answer-word"><span class="word-text"><span class="article">${current.gender}</span> ${escapeHtml(current.word)}</span><button class="speech-btn" type="button" aria-label="播放德语发音"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6l-5 4H4z"/><path d="M17 9a5 5 0 010 6M19.5 6.5a9 9 0 010 11"/></svg>发音</button></div>
+      <div class="plural-info"><small>复数</small>${escapeHtml(pluralText)}</div>
+      <div class="declension-pill">${escapeHtml(declensionText)}</div>
       <div class="translation-en">${escapeHtml(current.en || "")}</div>
       <div class="translation">${escapeHtml(current.zh || current.meaning || "")}</div>
       <div class="gender-pill">${current.gender} · ${current.gender === "der" ? "阳性" : current.gender === "die" ? "阴性" : "中性"}</div>
       <div class="level-pill">${escapeHtml(current.level)} · CEFR</div>
+      <div class="source-pill">${escapeHtml(sourceLabel)}</div>
       <div class="flipmark">轻点返回题面</div>
     </div>
   </article>`;
@@ -244,6 +265,7 @@ function renderMasteredList() {
     levelFilter = "all";
     current = selected;
     delete current._flipped;
+    declensionFilter = "all";
     masteredDialog.close();
     render();
   });
@@ -263,6 +285,7 @@ function escapeHtml(value) {
 
 document.querySelectorAll(".filter").forEach(button => button.onclick = () => { genderFilter = button.dataset.filter; choose(); });
 document.querySelectorAll(".level-filter").forEach(button => button.onclick = () => { levelFilter = button.dataset.level; choose(); });
+document.querySelectorAll(".declension-filter").forEach(button => button.onclick = () => { declensionFilter = button.dataset.declension; choose(); });
 rating.addEventListener("click", event => {
   const button = event.target.closest("[data-action]");
   if (button) rate(button.dataset.action);
@@ -282,6 +305,7 @@ document.querySelector("#practiceMastered").onclick = () => {
   masteredReview = true;
   genderFilter = "all";
   levelFilter = "all";
+  declensionFilter = "all";
   choose();
 };
 
@@ -296,9 +320,11 @@ document.querySelector("#addForm").onsubmit = event => {
   const word = document.querySelector("#wordInput").value.trim();
   const en = document.querySelector("#englishInput").value.trim();
   const zh = document.querySelector("#meaningInput").value.trim();
+  const plural = document.querySelector("#pluralInput").value.trim();
+  const declension = document.querySelector("#declensionInput").value;
   const level = document.querySelector("#levelInput").value;
   if (!word || !en || !zh) return;
-  data.cards.push({ id: `custom-${Date.now()}`, gender: chosenGender, word: word[0].toLocaleUpperCase() + word.slice(1), en, zh, meaning: zh, level, interval: 0, due: 0, seen: 0, mastered: false, custom: true });
+  data.cards.push({ id: `custom-${Date.now()}`, gender: chosenGender, word: word[0].toLocaleUpperCase() + word.slice(1), plural, pluralStatus: plural ? "known" : "unknown", declension, en, zh, meaning: zh, level, interval: 0, due: 0, seen: 0, mastered: false, custom: true });
   save();
   addDialog.close();
   event.target.reset();
@@ -306,6 +332,7 @@ document.querySelector("#addForm").onsubmit = event => {
   document.querySelectorAll(".gender-choice").forEach(choice => choice.classList.toggle("selected", choice.dataset.g === "der"));
   genderFilter = "all";
   levelFilter = "all";
+  declensionFilter = "all";
   masteredReview = false;
   showToast("新词已加入词库");
   choose();
