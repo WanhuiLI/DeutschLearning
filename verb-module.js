@@ -11,7 +11,6 @@
   const verbModule = document.querySelector("#verbModule");
   const helpButton = document.querySelector("#helpBtn");
   const modeLabel = document.querySelector("#modeLabel");
-  const verbQuiz = document.querySelector(".verb-quiz");
   const levelSelect = document.querySelector("#verbLevelFilter");
   const tenseSelect = document.querySelector("#verbTense");
 
@@ -42,6 +41,10 @@
 
   function taskKey(verb, mode = tense) {
     return `${verb.id}:${mode}`;
+  }
+
+  function answerCount() {
+    return tense === "perfect" ? 1 : PEOPLE.length;
   }
 
   function normalizeAnswer(value) {
@@ -91,7 +94,7 @@
     const choices = unseen.length ? unseen : pool;
     current = {
       verb: choices[Math.floor(Math.random() * Math.min(choices.length, 8))],
-      answers: Array(6).fill(""),
+      answers: Array(answerCount()).fill(""),
       checked: false,
       results: []
     };
@@ -103,11 +106,12 @@
   function renderEmpty() {
     const availableCount = verbs.filter(verb => level === "all" || verb.level === level).length;
     document.querySelector("#verbCardCount").textContent = `${availableCount} 个动词 · 今日 ${study.today || 0} 组`;
+    document.querySelector("#verbQuizType").textContent = tense === "perfect" ? "助动词 + Partizip II" : "六个人称变位";
     document.querySelector("#verbLemma").textContent = availableCount ? "这一轮练完了" : "这个等级暂时没有词";
     document.querySelector("#verbMeaning").textContent = "";
     document.querySelector("#verbTags").replaceChildren();
     document.querySelector("#verbPrompt").textContent = availableCount
-      ? "目前没有到期的变位组，可以继续练习或切换时态。"
+      ? "目前没有到期的练习组，可以继续练习或切换时态。"
       : "请选择其他等级继续。";
     document.querySelector("#verbRows").replaceChildren();
     document.querySelector(".umlaut-keys").hidden = true;
@@ -125,17 +129,18 @@
 
   function render() {
     const verb = current.verb;
-    const forms = verb.forms[tense];
     const tags = [verb.level, verb.kind, verb.category, verb.separable ? "可分动词" : ""].filter(Boolean);
     document.querySelector("#verbCardCount").textContent = `${verbs.filter(item => level === "all" || item.level === level).length} 个动词 · 今日 ${study.today || 0} 组`;
+    document.querySelector("#verbQuizType").textContent = tense === "perfect" ? "助动词 + Partizip II" : "六个人称变位";
     document.querySelector("#verbLemma").textContent = verb.word;
     document.querySelector("#verbMeaning").textContent = `${verb.en} · ${verb.zh}`;
     document.querySelector("#verbTags").innerHTML = tags.map(tag => `<span class="verb-tag ${tag === "unregelmäßig" ? "irregular" : ""}">${escapeHtml(tag)}</span>`).join("");
     document.querySelector("#verbPrompt").textContent = tense === "perfect"
-      ? "填写六个人称的完整 Perfekt 形式：助动词 + Partizip II。"
+      ? "只填写助动词原形 + Partizip II，例如 haben gemacht 或 sein gegangen。"
       : `填写六个人称的 ${TENSE_LABELS[tense]} 形式。`;
     document.querySelector(".umlaut-keys").hidden = false;
-    document.querySelector("#verbRows").innerHTML = PEOPLE.map((person, index) => {
+    const rowLabels = tense === "perfect" ? ["haben / sein"] : PEOPLE;
+    document.querySelector("#verbRows").innerHTML = rowLabels.map((person, index) => {
       const result = current.results[index];
       const status = current.checked ? (result.correct ? "correct" : "incorrect") : "";
       const mark = current.checked ? (result.correct ? "✓" : "×") : "";
@@ -143,7 +148,7 @@
         ? `<div class="verb-expected">正确形式：${escapeHtml(result.expected)}</div>` : "";
       return `<div class="verb-row ${status}">
         <label class="verb-person" for="verbInput${index}">${person}</label>
-        <input id="verbInput${index}" data-index="${index}" type="text" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="${person} 的 ${TENSE_LABELS[tense]} 变位" value="${escapeHtml(current.answers[index])}" ${current.checked ? "disabled" : ""}>
+        <input id="verbInput${index}" data-index="${index}" type="text" inputmode="text" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="${tense === "perfect" ? "助动词和过去分词" : `${person} 的 ${TENSE_LABELS[tense]} 变位`}" value="${escapeHtml(current.answers[index])}" ${current.checked ? "disabled" : ""}>
         <span class="verb-mark" aria-hidden="true">${mark}</span>${expected}
       </div>`;
     }).join("");
@@ -154,7 +159,7 @@
     const resultBox = document.querySelector("#verbResult");
     if (current.checked) {
       const score = current.results.filter(result => result.correct).length;
-      resultBox.textContent = `${score}/6 正确。按「重做这组」可再输入一次。`;
+      resultBox.textContent = `${score}/${current.results.length} 正确。按「重做这组」可再输入一次。`;
       resultBox.hidden = false;
     } else {
       resultBox.hidden = true;
@@ -172,7 +177,7 @@
           event.preventDefault();
           if (!current.checked) {
             const index = Number(event.target.dataset.index);
-            if (index < PEOPLE.length - 1) document.querySelector(`#verbInput${index + 1}`)?.focus();
+            if (index < answerCount() - 1) document.querySelector(`#verbInput${index + 1}`)?.focus();
             else checkAnswers();
           }
         }
@@ -182,11 +187,13 @@
 
   function checkAnswers() {
     if (!current || current.checked) return;
-    const expectedForms = current.verb.forms[tense];
+    const expectedForms = tense === "perfect"
+      ? [`${current.verb.auxiliary} ${current.verb.participle}`]
+      : current.verb.forms[tense];
     current.answers = [...document.querySelectorAll("#verbRows input")].map(input => input.value);
     current.results = current.answers.map((answer, index) => {
       const expected = expectedForms[index];
-      const alternatives = current.verb.alternatives?.[tense]?.[index] || [];
+      const alternatives = tense === "perfect" ? [] : current.verb.alternatives?.[tense]?.[index] || [];
       const accepted = [expected, ...alternatives].map(normalizeAnswer);
       return { expected, correct: accepted.includes(normalizeAnswer(answer)) };
     });
@@ -213,7 +220,7 @@
 
   function redoCurrent() {
     if (!current) return;
-    current.answers = Array(6).fill("");
+    current.answers = Array(answerCount()).fill("");
     current.checked = false;
     current.results = [];
     lastFocusedInput = null;
