@@ -1,0 +1,7734 @@
+[
+  {
+    "id": "verb-sein",
+    "word": "sein",
+    "en": "to be",
+    "zh": "是；在",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "Hilfsverb",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gewesen",
+    "forms": {
+      "present": [
+        "bin",
+        "bist",
+        "ist",
+        "sind",
+        "seid",
+        "sind"
+      ],
+      "preterite": [
+        "war",
+        "warst",
+        "war",
+        "waren",
+        "wart",
+        "waren"
+      ],
+      "perfect": [
+        "bin gewesen",
+        "bist gewesen",
+        "ist gewesen",
+        "sind gewesen",
+        "seid gewesen",
+        "sind gewesen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-haben",
+    "word": "haben",
+    "en": "to have",
+    "zh": "有",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "Hilfsverb",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gehabt",
+    "forms": {
+      "present": [
+        "habe",
+        "hast",
+        "hat",
+        "haben",
+        "habt",
+        "haben"
+      ],
+      "preterite": [
+        "hatte",
+        "hattest",
+        "hatte",
+        "hatten",
+        "hattet",
+        "hatten"
+      ],
+      "perfect": [
+        "habe gehabt",
+        "hast gehabt",
+        "hat gehabt",
+        "haben gehabt",
+        "habt gehabt",
+        "haben gehabt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-werden",
+    "word": "werden",
+    "en": "to become",
+    "zh": "变成；成为",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "Hilfsverb",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "geworden",
+    "forms": {
+      "present": [
+        "werde",
+        "wirst",
+        "wird",
+        "werden",
+        "werdet",
+        "werden"
+      ],
+      "preterite": [
+        "wurde",
+        "wurdest",
+        "wurde",
+        "wurden",
+        "wurdet",
+        "wurden"
+      ],
+      "perfect": [
+        "bin geworden",
+        "bist geworden",
+        "ist geworden",
+        "sind geworden",
+        "seid geworden",
+        "sind geworden"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-k-nnen",
+    "word": "können",
+    "en": "can; to be able to",
+    "zh": "能；会",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "Modalverb",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gekonnt",
+    "forms": {
+      "present": [
+        "kann",
+        "kannst",
+        "kann",
+        "können",
+        "könnt",
+        "können"
+      ],
+      "preterite": [
+        "konnte",
+        "konntest",
+        "konnte",
+        "konnten",
+        "konntet",
+        "konnten"
+      ],
+      "perfect": [
+        "habe gekonnt",
+        "hast gekonnt",
+        "hat gekonnt",
+        "haben gekonnt",
+        "habt gekonnt",
+        "haben gekonnt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-m-ssen",
+    "word": "müssen",
+    "en": "must; to have to",
+    "zh": "必须",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "Modalverb",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gemusst",
+    "forms": {
+      "present": [
+        "muss",
+        "musst",
+        "muss",
+        "müssen",
+        "müsst",
+        "müssen"
+      ],
+      "preterite": [
+        "musste",
+        "musstest",
+        "musste",
+        "mussten",
+        "musstet",
+        "mussten"
+      ],
+      "perfect": [
+        "habe gemusst",
+        "hast gemusst",
+        "hat gemusst",
+        "haben gemusst",
+        "habt gemusst",
+        "haben gemusst"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-wollen",
+    "word": "wollen",
+    "en": "to want",
+    "zh": "想要",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "Modalverb",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gewollt",
+    "forms": {
+      "present": [
+        "will",
+        "willst",
+        "will",
+        "wollen",
+        "wollt",
+        "wollen"
+      ],
+      "preterite": [
+        "wollte",
+        "wolltest",
+        "wollte",
+        "wollten",
+        "wolltet",
+        "wollten"
+      ],
+      "perfect": [
+        "habe gewollt",
+        "hast gewollt",
+        "hat gewollt",
+        "haben gewollt",
+        "habt gewollt",
+        "haben gewollt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-d-rfen",
+    "word": "dürfen",
+    "en": "may; to be allowed to",
+    "zh": "可以；获准",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "Modalverb",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gedurft",
+    "forms": {
+      "present": [
+        "darf",
+        "darfst",
+        "darf",
+        "dürfen",
+        "dürft",
+        "dürfen"
+      ],
+      "preterite": [
+        "durfte",
+        "durftest",
+        "durfte",
+        "durften",
+        "durftet",
+        "durften"
+      ],
+      "perfect": [
+        "habe gedurft",
+        "hast gedurft",
+        "hat gedurft",
+        "haben gedurft",
+        "habt gedurft",
+        "haben gedurft"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-sollen",
+    "word": "sollen",
+    "en": "should; to be supposed to",
+    "zh": "应该；被要求",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "Modalverb",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gesollt",
+    "forms": {
+      "present": [
+        "soll",
+        "sollst",
+        "soll",
+        "sollen",
+        "sollt",
+        "sollen"
+      ],
+      "preterite": [
+        "sollte",
+        "solltest",
+        "sollte",
+        "sollten",
+        "solltet",
+        "sollten"
+      ],
+      "perfect": [
+        "habe gesollt",
+        "hast gesollt",
+        "hat gesollt",
+        "haben gesollt",
+        "habt gesollt",
+        "haben gesollt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-m-gen",
+    "word": "mögen",
+    "en": "to like",
+    "zh": "喜欢",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "Modalverb",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gemocht",
+    "forms": {
+      "present": [
+        "mag",
+        "magst",
+        "mag",
+        "mögen",
+        "mögt",
+        "mögen"
+      ],
+      "preterite": [
+        "mochte",
+        "mochtest",
+        "mochte",
+        "mochten",
+        "mochtet",
+        "mochten"
+      ],
+      "perfect": [
+        "habe gemocht",
+        "hast gemocht",
+        "hat gemocht",
+        "haben gemocht",
+        "habt gemocht",
+        "haben gemocht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-machen",
+    "word": "machen",
+    "en": "to do; to make",
+    "zh": "做；制作",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gemacht",
+    "forms": {
+      "present": [
+        "mache",
+        "machst",
+        "macht",
+        "machen",
+        "macht",
+        "machen"
+      ],
+      "preterite": [
+        "machte",
+        "machtest",
+        "machte",
+        "machten",
+        "machtet",
+        "machten"
+      ],
+      "perfect": [
+        "habe gemacht",
+        "hast gemacht",
+        "hat gemacht",
+        "haben gemacht",
+        "habt gemacht",
+        "haben gemacht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-gehen",
+    "word": "gehen",
+    "en": "to go; to walk",
+    "zh": "去；走",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gegangen",
+    "forms": {
+      "present": [
+        "gehe",
+        "gehst",
+        "geht",
+        "gehen",
+        "geht",
+        "gehen"
+      ],
+      "preterite": [
+        "ging",
+        "gingst",
+        "ging",
+        "gingen",
+        "gingt",
+        "gingen"
+      ],
+      "perfect": [
+        "bin gegangen",
+        "bist gegangen",
+        "ist gegangen",
+        "sind gegangen",
+        "seid gegangen",
+        "sind gegangen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-kommen",
+    "word": "kommen",
+    "en": "to come",
+    "zh": "来",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gekommen",
+    "forms": {
+      "present": [
+        "komme",
+        "kommst",
+        "kommt",
+        "kommen",
+        "kommt",
+        "kommen"
+      ],
+      "preterite": [
+        "kam",
+        "kamst",
+        "kam",
+        "kamen",
+        "kamt",
+        "kamen"
+      ],
+      "perfect": [
+        "bin gekommen",
+        "bist gekommen",
+        "ist gekommen",
+        "sind gekommen",
+        "seid gekommen",
+        "sind gekommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-wohnen",
+    "word": "wohnen",
+    "en": "to live; to reside",
+    "zh": "居住",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gewohnt",
+    "forms": {
+      "present": [
+        "wohne",
+        "wohnst",
+        "wohnt",
+        "wohnen",
+        "wohnt",
+        "wohnen"
+      ],
+      "preterite": [
+        "wohnte",
+        "wohntest",
+        "wohnte",
+        "wohnten",
+        "wohntet",
+        "wohnten"
+      ],
+      "perfect": [
+        "habe gewohnt",
+        "hast gewohnt",
+        "hat gewohnt",
+        "haben gewohnt",
+        "habt gewohnt",
+        "haben gewohnt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-leben",
+    "word": "leben",
+    "en": "to live",
+    "zh": "生活；活着",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gelebt",
+    "forms": {
+      "present": [
+        "lebe",
+        "lebst",
+        "lebt",
+        "leben",
+        "lebt",
+        "leben"
+      ],
+      "preterite": [
+        "lebte",
+        "lebtest",
+        "lebte",
+        "lebten",
+        "lebtet",
+        "lebten"
+      ],
+      "perfect": [
+        "habe gelebt",
+        "hast gelebt",
+        "hat gelebt",
+        "haben gelebt",
+        "habt gelebt",
+        "haben gelebt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-lernen",
+    "word": "lernen",
+    "en": "to learn",
+    "zh": "学习",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gelernt",
+    "forms": {
+      "present": [
+        "lerne",
+        "lernst",
+        "lernt",
+        "lernen",
+        "lernt",
+        "lernen"
+      ],
+      "preterite": [
+        "lernte",
+        "lerntest",
+        "lernte",
+        "lernten",
+        "lerntet",
+        "lernten"
+      ],
+      "perfect": [
+        "habe gelernt",
+        "hast gelernt",
+        "hat gelernt",
+        "haben gelernt",
+        "habt gelernt",
+        "haben gelernt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-arbeiten",
+    "word": "arbeiten",
+    "en": "to work",
+    "zh": "工作",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gearbeitet",
+    "forms": {
+      "present": [
+        "arbeite",
+        "arbeitest",
+        "arbeitet",
+        "arbeiten",
+        "arbeitet",
+        "arbeiten"
+      ],
+      "preterite": [
+        "arbeitete",
+        "arbeitetest",
+        "arbeitete",
+        "arbeiteten",
+        "arbeitetet",
+        "arbeiteten"
+      ],
+      "perfect": [
+        "habe gearbeitet",
+        "hast gearbeitet",
+        "hat gearbeitet",
+        "haben gearbeitet",
+        "habt gearbeitet",
+        "haben gearbeitet"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-spielen",
+    "word": "spielen",
+    "en": "to play",
+    "zh": "玩；演奏",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gespielt",
+    "forms": {
+      "present": [
+        "spiele",
+        "spielst",
+        "spielt",
+        "spielen",
+        "spielt",
+        "spielen"
+      ],
+      "preterite": [
+        "spielte",
+        "spieltest",
+        "spielte",
+        "spielten",
+        "spieltet",
+        "spielten"
+      ],
+      "perfect": [
+        "habe gespielt",
+        "hast gespielt",
+        "hat gespielt",
+        "haben gespielt",
+        "habt gespielt",
+        "haben gespielt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-sprechen",
+    "word": "sprechen",
+    "en": "to speak",
+    "zh": "说；讲",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gesprochen",
+    "forms": {
+      "present": [
+        "spreche",
+        "sprichst",
+        "spricht",
+        "sprechen",
+        "sprecht",
+        "sprechen"
+      ],
+      "preterite": [
+        "sprach",
+        "sprachst",
+        "sprach",
+        "sprachen",
+        "spracht",
+        "sprachen"
+      ],
+      "perfect": [
+        "habe gesprochen",
+        "hast gesprochen",
+        "hat gesprochen",
+        "haben gesprochen",
+        "habt gesprochen",
+        "haben gesprochen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-fahren",
+    "word": "fahren",
+    "en": "to travel; to drive",
+    "zh": "乘车；开车",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gefahren",
+    "forms": {
+      "present": [
+        "fahre",
+        "fährst",
+        "fährt",
+        "fahren",
+        "fahrt",
+        "fahren"
+      ],
+      "preterite": [
+        "fuhr",
+        "fuhrst",
+        "fuhr",
+        "fuhren",
+        "fuhrt",
+        "fuhren"
+      ],
+      "perfect": [
+        "bin gefahren",
+        "bist gefahren",
+        "ist gefahren",
+        "sind gefahren",
+        "seid gefahren",
+        "sind gefahren"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-essen",
+    "word": "essen",
+    "en": "to eat",
+    "zh": "吃",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gegessen",
+    "forms": {
+      "present": [
+        "esse",
+        "isst",
+        "isst",
+        "essen",
+        "esst",
+        "essen"
+      ],
+      "preterite": [
+        "aß",
+        "aßest",
+        "aß",
+        "aßen",
+        "aßt",
+        "aßen"
+      ],
+      "perfect": [
+        "habe gegessen",
+        "hast gegessen",
+        "hat gegessen",
+        "haben gegessen",
+        "habt gegessen",
+        "haben gegessen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-trinken",
+    "word": "trinken",
+    "en": "to drink",
+    "zh": "喝",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "getrunken",
+    "forms": {
+      "present": [
+        "trinke",
+        "trinkst",
+        "trinkt",
+        "trinken",
+        "trinkt",
+        "trinken"
+      ],
+      "preterite": [
+        "trank",
+        "trankst",
+        "trank",
+        "tranken",
+        "trankt",
+        "tranken"
+      ],
+      "perfect": [
+        "habe getrunken",
+        "hast getrunken",
+        "hat getrunken",
+        "haben getrunken",
+        "habt getrunken",
+        "haben getrunken"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-lesen",
+    "word": "lesen",
+    "en": "to read",
+    "zh": "读",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gelesen",
+    "forms": {
+      "present": [
+        "lese",
+        "liest",
+        "liest",
+        "lesen",
+        "lest",
+        "lesen"
+      ],
+      "preterite": [
+        "las",
+        "lasest",
+        "las",
+        "lasen",
+        "last",
+        "lasen"
+      ],
+      "perfect": [
+        "habe gelesen",
+        "hast gelesen",
+        "hat gelesen",
+        "haben gelesen",
+        "habt gelesen",
+        "haben gelesen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-schreiben",
+    "word": "schreiben",
+    "en": "to write",
+    "zh": "写",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geschrieben",
+    "forms": {
+      "present": [
+        "schreibe",
+        "schreibst",
+        "schreibt",
+        "schreiben",
+        "schreibt",
+        "schreiben"
+      ],
+      "preterite": [
+        "schrieb",
+        "schriebst",
+        "schrieb",
+        "schrieben",
+        "schriebt",
+        "schrieben"
+      ],
+      "perfect": [
+        "habe geschrieben",
+        "hast geschrieben",
+        "hat geschrieben",
+        "haben geschrieben",
+        "habt geschrieben",
+        "haben geschrieben"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-h-ren",
+    "word": "hören",
+    "en": "to hear; to listen",
+    "zh": "听",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gehört",
+    "forms": {
+      "present": [
+        "höre",
+        "hörst",
+        "hört",
+        "hören",
+        "hört",
+        "hören"
+      ],
+      "preterite": [
+        "hörte",
+        "hörtest",
+        "hörte",
+        "hörten",
+        "hörtet",
+        "hörten"
+      ],
+      "perfect": [
+        "habe gehört",
+        "hast gehört",
+        "hat gehört",
+        "haben gehört",
+        "habt gehört",
+        "haben gehört"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-sehen",
+    "word": "sehen",
+    "en": "to see",
+    "zh": "看见",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gesehen",
+    "forms": {
+      "present": [
+        "sehe",
+        "siehst",
+        "sieht",
+        "sehen",
+        "seht",
+        "sehen"
+      ],
+      "preterite": [
+        "sah",
+        "sahst",
+        "sah",
+        "sahen",
+        "saht",
+        "sahen"
+      ],
+      "perfect": [
+        "habe gesehen",
+        "hast gesehen",
+        "hat gesehen",
+        "haben gesehen",
+        "habt gesehen",
+        "haben gesehen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-finden",
+    "word": "finden",
+    "en": "to find",
+    "zh": "找到；觉得",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gefunden",
+    "forms": {
+      "present": [
+        "finde",
+        "findest",
+        "findet",
+        "finden",
+        "findet",
+        "finden"
+      ],
+      "preterite": [
+        "fand",
+        "fandest",
+        "fand",
+        "fanden",
+        "fandet",
+        "fanden"
+      ],
+      "perfect": [
+        "habe gefunden",
+        "hast gefunden",
+        "hat gefunden",
+        "haben gefunden",
+        "habt gefunden",
+        "haben gefunden"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-brauchen",
+    "word": "brauchen",
+    "en": "to need",
+    "zh": "需要",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gebraucht",
+    "forms": {
+      "present": [
+        "brauche",
+        "brauchst",
+        "braucht",
+        "brauchen",
+        "braucht",
+        "brauchen"
+      ],
+      "preterite": [
+        "brauchte",
+        "brauchtest",
+        "brauchte",
+        "brauchten",
+        "brauchtet",
+        "brauchten"
+      ],
+      "perfect": [
+        "habe gebraucht",
+        "hast gebraucht",
+        "hat gebraucht",
+        "haben gebraucht",
+        "habt gebraucht",
+        "haben gebraucht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-kaufen",
+    "word": "kaufen",
+    "en": "to buy",
+    "zh": "买",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gekauft",
+    "forms": {
+      "present": [
+        "kaufe",
+        "kaufst",
+        "kauft",
+        "kaufen",
+        "kauft",
+        "kaufen"
+      ],
+      "preterite": [
+        "kaufte",
+        "kauftest",
+        "kaufte",
+        "kauften",
+        "kauftet",
+        "kauften"
+      ],
+      "perfect": [
+        "habe gekauft",
+        "hast gekauft",
+        "hat gekauft",
+        "haben gekauft",
+        "habt gekauft",
+        "haben gekauft"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-bezahlen",
+    "word": "bezahlen",
+    "en": "to pay",
+    "zh": "支付",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "bezahlt",
+    "forms": {
+      "present": [
+        "bezahle",
+        "bezahlst",
+        "bezahlt",
+        "bezahlen",
+        "bezahlt",
+        "bezahlen"
+      ],
+      "preterite": [
+        "bezahlte",
+        "bezahltest",
+        "bezahlte",
+        "bezahlten",
+        "bezahltet",
+        "bezahlten"
+      ],
+      "perfect": [
+        "habe bezahlt",
+        "hast bezahlt",
+        "hat bezahlt",
+        "haben bezahlt",
+        "habt bezahlt",
+        "haben bezahlt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1",
+      "telc B2 (500)"
+    ]
+  },
+  {
+    "id": "verb-kosten",
+    "word": "kosten",
+    "en": "to cost",
+    "zh": "花费；价格为",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gekostet",
+    "forms": {
+      "present": [
+        "koste",
+        "kostest",
+        "kostet",
+        "kosten",
+        "kostet",
+        "kosten"
+      ],
+      "preterite": [
+        "kostete",
+        "kostetest",
+        "kostete",
+        "kosteten",
+        "kostetet",
+        "kosteten"
+      ],
+      "perfect": [
+        "habe gekostet",
+        "hast gekostet",
+        "hat gekostet",
+        "haben gekostet",
+        "habt gekostet",
+        "haben gekostet"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-suchen",
+    "word": "suchen",
+    "en": "to look for",
+    "zh": "寻找",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gesucht",
+    "forms": {
+      "present": [
+        "suche",
+        "suchst",
+        "sucht",
+        "suchen",
+        "sucht",
+        "suchen"
+      ],
+      "preterite": [
+        "suchte",
+        "suchtest",
+        "suchte",
+        "suchten",
+        "suchtet",
+        "suchten"
+      ],
+      "perfect": [
+        "habe gesucht",
+        "hast gesucht",
+        "hat gesucht",
+        "haben gesucht",
+        "habt gesucht",
+        "haben gesucht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-nehmen",
+    "word": "nehmen",
+    "en": "to take",
+    "zh": "拿；取",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "genommen",
+    "forms": {
+      "present": [
+        "nehme",
+        "nimmst",
+        "nimmt",
+        "nehmen",
+        "nehmt",
+        "nehmen"
+      ],
+      "preterite": [
+        "nahm",
+        "nahmst",
+        "nahm",
+        "nahmen",
+        "nahmt",
+        "nahmen"
+      ],
+      "perfect": [
+        "habe genommen",
+        "hast genommen",
+        "hat genommen",
+        "haben genommen",
+        "habt genommen",
+        "haben genommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-geben",
+    "word": "geben",
+    "en": "to give",
+    "zh": "给",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gegeben",
+    "forms": {
+      "present": [
+        "gebe",
+        "gibst",
+        "gibt",
+        "geben",
+        "gebt",
+        "geben"
+      ],
+      "preterite": [
+        "gab",
+        "gabst",
+        "gab",
+        "gaben",
+        "gabt",
+        "gaben"
+      ],
+      "perfect": [
+        "habe gegeben",
+        "hast gegeben",
+        "hat gegeben",
+        "haben gegeben",
+        "habt gegeben",
+        "haben gegeben"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-bringen",
+    "word": "bringen",
+    "en": "to bring",
+    "zh": "带来",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gebracht",
+    "forms": {
+      "present": [
+        "bringe",
+        "bringst",
+        "bringt",
+        "bringen",
+        "bringt",
+        "bringen"
+      ],
+      "preterite": [
+        "brachte",
+        "brachtest",
+        "brachte",
+        "brachten",
+        "brachtet",
+        "brachten"
+      ],
+      "perfect": [
+        "habe gebracht",
+        "hast gebracht",
+        "hat gebracht",
+        "haben gebracht",
+        "habt gebracht",
+        "haben gebracht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-holen",
+    "word": "holen",
+    "en": "to fetch; to get",
+    "zh": "去取；拿来",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geholt",
+    "forms": {
+      "present": [
+        "hole",
+        "holst",
+        "holt",
+        "holen",
+        "holt",
+        "holen"
+      ],
+      "preterite": [
+        "holte",
+        "holtest",
+        "holte",
+        "holten",
+        "holtet",
+        "holten"
+      ],
+      "perfect": [
+        "habe geholt",
+        "hast geholt",
+        "hat geholt",
+        "haben geholt",
+        "habt geholt",
+        "haben geholt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-zeigen",
+    "word": "zeigen",
+    "en": "to show",
+    "zh": "展示；指给看",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gezeigt",
+    "forms": {
+      "present": [
+        "zeige",
+        "zeigst",
+        "zeigt",
+        "zeigen",
+        "zeigt",
+        "zeigen"
+      ],
+      "preterite": [
+        "zeigte",
+        "zeigtest",
+        "zeigte",
+        "zeigten",
+        "zeigtet",
+        "zeigten"
+      ],
+      "perfect": [
+        "habe gezeigt",
+        "hast gezeigt",
+        "hat gezeigt",
+        "haben gezeigt",
+        "habt gezeigt",
+        "haben gezeigt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-fragen",
+    "word": "fragen",
+    "en": "to ask",
+    "zh": "问",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gefragt",
+    "forms": {
+      "present": [
+        "frage",
+        "fragst",
+        "fragt",
+        "fragen",
+        "fragt",
+        "fragen"
+      ],
+      "preterite": [
+        "fragte",
+        "fragtest",
+        "fragte",
+        "fragten",
+        "fragtet",
+        "fragten"
+      ],
+      "perfect": [
+        "habe gefragt",
+        "hast gefragt",
+        "hat gefragt",
+        "haben gefragt",
+        "habt gefragt",
+        "haben gefragt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-antworten",
+    "word": "antworten",
+    "en": "to answer",
+    "zh": "回答",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geantwortet",
+    "forms": {
+      "present": [
+        "antworte",
+        "antwortest",
+        "antwortet",
+        "antworten",
+        "antwortet",
+        "antworten"
+      ],
+      "preterite": [
+        "antwortete",
+        "antwortetest",
+        "antwortete",
+        "antworteten",
+        "antwortetet",
+        "antworteten"
+      ],
+      "perfect": [
+        "habe geantwortet",
+        "hast geantwortet",
+        "hat geantwortet",
+        "haben geantwortet",
+        "habt geantwortet",
+        "haben geantwortet"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-sagen",
+    "word": "sagen",
+    "en": "to say",
+    "zh": "说",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gesagt",
+    "forms": {
+      "present": [
+        "sage",
+        "sagst",
+        "sagt",
+        "sagen",
+        "sagt",
+        "sagen"
+      ],
+      "preterite": [
+        "sagte",
+        "sagtest",
+        "sagte",
+        "sagten",
+        "sagtet",
+        "sagten"
+      ],
+      "perfect": [
+        "habe gesagt",
+        "hast gesagt",
+        "hat gesagt",
+        "haben gesagt",
+        "habt gesagt",
+        "haben gesagt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-erz-hlen",
+    "word": "erzählen",
+    "en": "to tell; to narrate",
+    "zh": "讲述",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "erzählt",
+    "forms": {
+      "present": [
+        "erzähle",
+        "erzählst",
+        "erzählt",
+        "erzählen",
+        "erzählt",
+        "erzählen"
+      ],
+      "preterite": [
+        "erzählte",
+        "erzähltest",
+        "erzählte",
+        "erzählten",
+        "erzähltet",
+        "erzählten"
+      ],
+      "perfect": [
+        "habe erzählt",
+        "hast erzählt",
+        "hat erzählt",
+        "haben erzählt",
+        "habt erzählt",
+        "haben erzählt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-wissen",
+    "word": "wissen",
+    "en": "to know (a fact)",
+    "zh": "知道",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gewusst",
+    "forms": {
+      "present": [
+        "weiß",
+        "weißt",
+        "weiß",
+        "wissen",
+        "wisst",
+        "wissen"
+      ],
+      "preterite": [
+        "wusste",
+        "wusstest",
+        "wusste",
+        "wussten",
+        "wusstet",
+        "wussten"
+      ],
+      "perfect": [
+        "habe gewusst",
+        "hast gewusst",
+        "hat gewusst",
+        "haben gewusst",
+        "habt gewusst",
+        "haben gewusst"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-kennen",
+    "word": "kennen",
+    "en": "to know; to be familiar with",
+    "zh": "认识；熟悉",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gekannt",
+    "forms": {
+      "present": [
+        "kenne",
+        "kennst",
+        "kennt",
+        "kennen",
+        "kennt",
+        "kennen"
+      ],
+      "preterite": [
+        "kannte",
+        "kanntest",
+        "kannte",
+        "kannten",
+        "kanntet",
+        "kannten"
+      ],
+      "perfect": [
+        "habe gekannt",
+        "hast gekannt",
+        "hat gekannt",
+        "haben gekannt",
+        "habt gekannt",
+        "haben gekannt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-denken",
+    "word": "denken",
+    "en": "to think",
+    "zh": "想；认为",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gedacht",
+    "forms": {
+      "present": [
+        "denke",
+        "denkst",
+        "denkt",
+        "denken",
+        "denkt",
+        "denken"
+      ],
+      "preterite": [
+        "dachte",
+        "dachtest",
+        "dachte",
+        "dachten",
+        "dachtet",
+        "dachten"
+      ],
+      "perfect": [
+        "habe gedacht",
+        "hast gedacht",
+        "hat gedacht",
+        "haben gedacht",
+        "habt gedacht",
+        "haben gedacht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-glauben",
+    "word": "glauben",
+    "en": "to believe; to think",
+    "zh": "相信；认为",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geglaubt",
+    "forms": {
+      "present": [
+        "glaube",
+        "glaubst",
+        "glaubt",
+        "glauben",
+        "glaubt",
+        "glauben"
+      ],
+      "preterite": [
+        "glaubte",
+        "glaubtest",
+        "glaubte",
+        "glaubten",
+        "glaubtet",
+        "glaubten"
+      ],
+      "perfect": [
+        "habe geglaubt",
+        "hast geglaubt",
+        "hat geglaubt",
+        "haben geglaubt",
+        "habt geglaubt",
+        "haben geglaubt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-heissen",
+    "word": "heißen",
+    "en": "to be called; to mean",
+    "zh": "叫作；意思是",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geheißen",
+    "forms": {
+      "present": [
+        "heiße",
+        "heißt",
+        "heißt",
+        "heißen",
+        "heißt",
+        "heißen"
+      ],
+      "preterite": [
+        "hieß",
+        "hießest",
+        "hieß",
+        "hießen",
+        "hießt",
+        "hießen"
+      ],
+      "perfect": [
+        "habe geheißen",
+        "hast geheißen",
+        "hat geheißen",
+        "haben geheißen",
+        "habt geheißen",
+        "haben geheißen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-bleiben",
+    "word": "bleiben",
+    "en": "to stay; to remain",
+    "zh": "停留；保持",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "geblieben",
+    "forms": {
+      "present": [
+        "bleibe",
+        "bleibst",
+        "bleibt",
+        "bleiben",
+        "bleibt",
+        "bleiben"
+      ],
+      "preterite": [
+        "blieb",
+        "bliebst",
+        "blieb",
+        "blieben",
+        "bliebt",
+        "blieben"
+      ],
+      "perfect": [
+        "bin geblieben",
+        "bist geblieben",
+        "ist geblieben",
+        "sind geblieben",
+        "seid geblieben",
+        "sind geblieben"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-stehen",
+    "word": "stehen",
+    "en": "to stand",
+    "zh": "站；处于",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gestanden",
+    "forms": {
+      "present": [
+        "stehe",
+        "stehst",
+        "steht",
+        "stehen",
+        "steht",
+        "stehen"
+      ],
+      "preterite": [
+        "stand",
+        "standest",
+        "stand",
+        "standen",
+        "standet",
+        "standen"
+      ],
+      "perfect": [
+        "habe gestanden",
+        "hast gestanden",
+        "hat gestanden",
+        "haben gestanden",
+        "habt gestanden",
+        "haben gestanden"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-sitzen",
+    "word": "sitzen",
+    "en": "to sit",
+    "zh": "坐",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gesessen",
+    "forms": {
+      "present": [
+        "sitze",
+        "sitzt",
+        "sitzt",
+        "sitzen",
+        "sitzt",
+        "sitzen"
+      ],
+      "preterite": [
+        "saß",
+        "saßest",
+        "saß",
+        "saßen",
+        "saßt",
+        "saßen"
+      ],
+      "perfect": [
+        "habe gesessen",
+        "hast gesessen",
+        "hat gesessen",
+        "haben gesessen",
+        "habt gesessen",
+        "haben gesessen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-liegen",
+    "word": "liegen",
+    "en": "to lie; to be located",
+    "zh": "躺；位于",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gelegen",
+    "forms": {
+      "present": [
+        "liege",
+        "liegst",
+        "liegt",
+        "liegen",
+        "liegt",
+        "liegen"
+      ],
+      "preterite": [
+        "lag",
+        "lagst",
+        "lag",
+        "lagen",
+        "lagt",
+        "lagen"
+      ],
+      "perfect": [
+        "habe gelegen",
+        "hast gelegen",
+        "hat gelegen",
+        "haben gelegen",
+        "habt gelegen",
+        "haben gelegen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-schlafen",
+    "word": "schlafen",
+    "en": "to sleep",
+    "zh": "睡觉",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geschlafen",
+    "forms": {
+      "present": [
+        "schlafe",
+        "schläfst",
+        "schläft",
+        "schlafen",
+        "schlaft",
+        "schlafen"
+      ],
+      "preterite": [
+        "schlief",
+        "schliefst",
+        "schlief",
+        "schliefen",
+        "schlieft",
+        "schliefen"
+      ],
+      "perfect": [
+        "habe geschlafen",
+        "hast geschlafen",
+        "hat geschlafen",
+        "haben geschlafen",
+        "habt geschlafen",
+        "haben geschlafen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-helfen",
+    "word": "helfen",
+    "en": "to help",
+    "zh": "帮助",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geholfen",
+    "forms": {
+      "present": [
+        "helfe",
+        "hilfst",
+        "hilft",
+        "helfen",
+        "helft",
+        "helfen"
+      ],
+      "preterite": [
+        "half",
+        "halfst",
+        "half",
+        "halfen",
+        "halft",
+        "halfen"
+      ],
+      "perfect": [
+        "habe geholfen",
+        "hast geholfen",
+        "hat geholfen",
+        "haben geholfen",
+        "habt geholfen",
+        "haben geholfen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-treffen",
+    "word": "treffen",
+    "en": "to meet",
+    "zh": "遇见；会面",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "getroffen",
+    "forms": {
+      "present": [
+        "treffe",
+        "triffst",
+        "trifft",
+        "treffen",
+        "trefft",
+        "treffen"
+      ],
+      "preterite": [
+        "traf",
+        "trafst",
+        "traf",
+        "trafen",
+        "traft",
+        "trafen"
+      ],
+      "perfect": [
+        "habe getroffen",
+        "hast getroffen",
+        "hat getroffen",
+        "haben getroffen",
+        "habt getroffen",
+        "haben getroffen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-ffnen",
+    "word": "öffnen",
+    "en": "to open",
+    "zh": "打开",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geöffnet",
+    "forms": {
+      "present": [
+        "öffne",
+        "öffnest",
+        "öffnet",
+        "öffnen",
+        "öffnet",
+        "öffnen"
+      ],
+      "preterite": [
+        "öffnete",
+        "öffnetest",
+        "öffnete",
+        "öffneten",
+        "öffnetet",
+        "öffneten"
+      ],
+      "perfect": [
+        "habe geöffnet",
+        "hast geöffnet",
+        "hat geöffnet",
+        "haben geöffnet",
+        "habt geöffnet",
+        "haben geöffnet"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-schliessen",
+    "word": "schließen",
+    "en": "to close",
+    "zh": "关闭",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geschlossen",
+    "forms": {
+      "present": [
+        "schließe",
+        "schließt",
+        "schließt",
+        "schließen",
+        "schließt",
+        "schließen"
+      ],
+      "preterite": [
+        "schloss",
+        "schlossest",
+        "schloss",
+        "schlossen",
+        "schlosst",
+        "schlossen"
+      ],
+      "perfect": [
+        "habe geschlossen",
+        "hast geschlossen",
+        "hat geschlossen",
+        "haben geschlossen",
+        "habt geschlossen",
+        "haben geschlossen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-reisen",
+    "word": "reisen",
+    "en": "to travel",
+    "zh": "旅行",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gereist",
+    "forms": {
+      "present": [
+        "reise",
+        "reist",
+        "reist",
+        "reisen",
+        "reist",
+        "reisen"
+      ],
+      "preterite": [
+        "reiste",
+        "reistest",
+        "reiste",
+        "reisten",
+        "reistet",
+        "reisten"
+      ],
+      "perfect": [
+        "bin gereist",
+        "bist gereist",
+        "ist gereist",
+        "sind gereist",
+        "seid gereist",
+        "sind gereist"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-besuchen",
+    "word": "besuchen",
+    "en": "to visit",
+    "zh": "拜访；参观",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "besucht",
+    "forms": {
+      "present": [
+        "besuche",
+        "besuchst",
+        "besucht",
+        "besuchen",
+        "besucht",
+        "besuchen"
+      ],
+      "preterite": [
+        "besuchte",
+        "besuchtest",
+        "besuchte",
+        "besuchten",
+        "besuchtet",
+        "besuchten"
+      ],
+      "perfect": [
+        "habe besucht",
+        "hast besucht",
+        "hat besucht",
+        "haben besucht",
+        "habt besucht",
+        "haben besucht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-warten",
+    "word": "warten",
+    "en": "to wait",
+    "zh": "等待",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gewartet",
+    "forms": {
+      "present": [
+        "warte",
+        "wartest",
+        "wartet",
+        "warten",
+        "wartet",
+        "warten"
+      ],
+      "preterite": [
+        "wartete",
+        "wartetest",
+        "wartete",
+        "warteten",
+        "wartetet",
+        "warteten"
+      ],
+      "perfect": [
+        "habe gewartet",
+        "hast gewartet",
+        "hat gewartet",
+        "haben gewartet",
+        "habt gewartet",
+        "haben gewartet"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-funktionieren",
+    "word": "funktionieren",
+    "en": "to work; to function",
+    "zh": "运转；起作用",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "funktioniert",
+    "forms": {
+      "present": [
+        "funktioniere",
+        "funktionierst",
+        "funktioniert",
+        "funktionieren",
+        "funktioniert",
+        "funktionieren"
+      ],
+      "preterite": [
+        "funktionierte",
+        "funktioniertest",
+        "funktionierte",
+        "funktionierten",
+        "funktioniertet",
+        "funktionierten"
+      ],
+      "perfect": [
+        "habe funktioniert",
+        "hast funktioniert",
+        "hat funktioniert",
+        "haben funktioniert",
+        "habt funktioniert",
+        "haben funktioniert"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-tragen",
+    "word": "tragen",
+    "en": "to carry; to wear",
+    "zh": "携带；穿戴",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "getragen",
+    "forms": {
+      "present": [
+        "trage",
+        "trägst",
+        "trägt",
+        "tragen",
+        "tragt",
+        "tragen"
+      ],
+      "preterite": [
+        "trug",
+        "trugst",
+        "trug",
+        "trugen",
+        "trugt",
+        "trugen"
+      ],
+      "perfect": [
+        "habe getragen",
+        "hast getragen",
+        "hat getragen",
+        "haben getragen",
+        "habt getragen",
+        "haben getragen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-halten",
+    "word": "halten",
+    "en": "to hold; to stop",
+    "zh": "拿着；停",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gehalten",
+    "forms": {
+      "present": [
+        "halte",
+        "hältst",
+        "hält",
+        "halten",
+        "haltet",
+        "halten"
+      ],
+      "preterite": [
+        "hielt",
+        "hieltest",
+        "hielt",
+        "hielten",
+        "hieltet",
+        "hielten"
+      ],
+      "perfect": [
+        "habe gehalten",
+        "hast gehalten",
+        "hat gehalten",
+        "haben gehalten",
+        "habt gehalten",
+        "haben gehalten"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-lassen",
+    "word": "lassen",
+    "en": "to let; to leave",
+    "zh": "让；留下",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gelassen",
+    "forms": {
+      "present": [
+        "lasse",
+        "lässt",
+        "lässt",
+        "lassen",
+        "lasst",
+        "lassen"
+      ],
+      "preterite": [
+        "ließ",
+        "ließest",
+        "ließ",
+        "ließen",
+        "ließt",
+        "ließen"
+      ],
+      "perfect": [
+        "habe gelassen",
+        "hast gelassen",
+        "hat gelassen",
+        "haben gelassen",
+        "habt gelassen",
+        "haben gelassen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-fallen",
+    "word": "fallen",
+    "en": "to fall",
+    "zh": "掉落",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gefallen",
+    "forms": {
+      "present": [
+        "falle",
+        "fällst",
+        "fällt",
+        "fallen",
+        "fallt",
+        "fallen"
+      ],
+      "preterite": [
+        "fiel",
+        "fielst",
+        "fiel",
+        "fielen",
+        "fielt",
+        "fielen"
+      ],
+      "perfect": [
+        "bin gefallen",
+        "bist gefallen",
+        "ist gefallen",
+        "sind gefallen",
+        "seid gefallen",
+        "sind gefallen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-fliegen",
+    "word": "fliegen",
+    "en": "to fly",
+    "zh": "飞；乘飞机",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "geflogen",
+    "forms": {
+      "present": [
+        "fliege",
+        "fliegst",
+        "fliegt",
+        "fliegen",
+        "fliegt",
+        "fliegen"
+      ],
+      "preterite": [
+        "flog",
+        "flogst",
+        "flog",
+        "flogen",
+        "flogt",
+        "flogen"
+      ],
+      "perfect": [
+        "bin geflogen",
+        "bist geflogen",
+        "ist geflogen",
+        "sind geflogen",
+        "seid geflogen",
+        "sind geflogen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-laufen",
+    "word": "laufen",
+    "en": "to run; to walk",
+    "zh": "跑；走",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gelaufen",
+    "forms": {
+      "present": [
+        "laufe",
+        "läufst",
+        "läuft",
+        "laufen",
+        "lauft",
+        "laufen"
+      ],
+      "preterite": [
+        "lief",
+        "liefst",
+        "lief",
+        "liefen",
+        "lieft",
+        "liefen"
+      ],
+      "perfect": [
+        "bin gelaufen",
+        "bist gelaufen",
+        "ist gelaufen",
+        "sind gelaufen",
+        "seid gelaufen",
+        "sind gelaufen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-vergessen",
+    "word": "vergessen",
+    "en": "to forget",
+    "zh": "忘记",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "vergessen",
+    "forms": {
+      "present": [
+        "vergesse",
+        "vergisst",
+        "vergisst",
+        "vergessen",
+        "vergesst",
+        "vergessen"
+      ],
+      "preterite": [
+        "vergaß",
+        "vergaßest",
+        "vergaß",
+        "vergaßen",
+        "vergaßt",
+        "vergaßen"
+      ],
+      "perfect": [
+        "habe vergessen",
+        "hast vergessen",
+        "hat vergessen",
+        "haben vergessen",
+        "habt vergessen",
+        "haben vergessen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-verlieren",
+    "word": "verlieren",
+    "en": "to lose",
+    "zh": "丢失；输掉",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verloren",
+    "forms": {
+      "present": [
+        "verliere",
+        "verlierst",
+        "verliert",
+        "verlieren",
+        "verliert",
+        "verlieren"
+      ],
+      "preterite": [
+        "verlor",
+        "verlorst",
+        "verlor",
+        "verloren",
+        "verlort",
+        "verloren"
+      ],
+      "perfect": [
+        "habe verloren",
+        "hast verloren",
+        "hat verloren",
+        "haben verloren",
+        "habt verloren",
+        "haben verloren"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-gewinnen",
+    "word": "gewinnen",
+    "en": "to win",
+    "zh": "赢得",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gewonnen",
+    "forms": {
+      "present": [
+        "gewinne",
+        "gewinnst",
+        "gewinnt",
+        "gewinnen",
+        "gewinnt",
+        "gewinnen"
+      ],
+      "preterite": [
+        "gewann",
+        "gewannst",
+        "gewann",
+        "gewannen",
+        "gewannt",
+        "gewannen"
+      ],
+      "perfect": [
+        "habe gewonnen",
+        "hast gewonnen",
+        "hat gewonnen",
+        "haben gewonnen",
+        "habt gewonnen",
+        "haben gewonnen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-anbieten",
+    "word": "anbieten",
+    "en": "to offer",
+    "zh": "提供",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "an",
+    "auxiliary": "haben",
+    "participle": "angeboten",
+    "forms": {
+      "present": [
+        "biete an",
+        "bietest an",
+        "bietet an",
+        "bieten an",
+        "bietet an",
+        "bieten an"
+      ],
+      "preterite": [
+        "bot an",
+        "botest an",
+        "bot an",
+        "boten an",
+        "botet an",
+        "boten an"
+      ],
+      "perfect": [
+        "habe angeboten",
+        "hast angeboten",
+        "hat angeboten",
+        "haben angeboten",
+        "habt angeboten",
+        "haben angeboten"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-ankommen",
+    "word": "ankommen",
+    "en": "to arrive",
+    "zh": "到达",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "an",
+    "auxiliary": "sein",
+    "participle": "angekommen",
+    "forms": {
+      "present": [
+        "komme an",
+        "kommst an",
+        "kommt an",
+        "kommen an",
+        "kommt an",
+        "kommen an"
+      ],
+      "preterite": [
+        "kam an",
+        "kamst an",
+        "kam an",
+        "kamen an",
+        "kamt an",
+        "kamen an"
+      ],
+      "perfect": [
+        "bin angekommen",
+        "bist angekommen",
+        "ist angekommen",
+        "sind angekommen",
+        "seid angekommen",
+        "sind angekommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-abfahren",
+    "word": "abfahren",
+    "en": "to depart",
+    "zh": "出发",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "ab",
+    "auxiliary": "sein",
+    "participle": "abgefahren",
+    "forms": {
+      "present": [
+        "fahre ab",
+        "fährst ab",
+        "fährt ab",
+        "fahren ab",
+        "fahrt ab",
+        "fahren ab"
+      ],
+      "preterite": [
+        "fuhr ab",
+        "fuhrst ab",
+        "fuhr ab",
+        "fuhren ab",
+        "fuhrt ab",
+        "fuhren ab"
+      ],
+      "perfect": [
+        "bin abgefahren",
+        "bist abgefahren",
+        "ist abgefahren",
+        "sind abgefahren",
+        "seid abgefahren",
+        "sind abgefahren"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-einsteigen",
+    "word": "einsteigen",
+    "en": "to get on; to board",
+    "zh": "上车",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "ein",
+    "auxiliary": "sein",
+    "participle": "eingestiegen",
+    "forms": {
+      "present": [
+        "steige ein",
+        "steigst ein",
+        "steigt ein",
+        "steigen ein",
+        "steigt ein",
+        "steigen ein"
+      ],
+      "preterite": [
+        "stieg ein",
+        "stiegst ein",
+        "stieg ein",
+        "stiegen ein",
+        "stiegt ein",
+        "stiegen ein"
+      ],
+      "perfect": [
+        "bin eingestiegen",
+        "bist eingestiegen",
+        "ist eingestiegen",
+        "sind eingestiegen",
+        "seid eingestiegen",
+        "sind eingestiegen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-aussteigen",
+    "word": "aussteigen",
+    "en": "to get off; to exit",
+    "zh": "下车；出去",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "aus",
+    "auxiliary": "sein",
+    "participle": "ausgestiegen",
+    "forms": {
+      "present": [
+        "steige aus",
+        "steigst aus",
+        "steigt aus",
+        "steigen aus",
+        "steigt aus",
+        "steigen aus"
+      ],
+      "preterite": [
+        "stieg aus",
+        "stiegst aus",
+        "stieg aus",
+        "stiegen aus",
+        "stiegt aus",
+        "stiegen aus"
+      ],
+      "perfect": [
+        "bin ausgestiegen",
+        "bist ausgestiegen",
+        "ist ausgestiegen",
+        "sind ausgestiegen",
+        "seid ausgestiegen",
+        "sind ausgestiegen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-umsteigen",
+    "word": "umsteigen",
+    "en": "to change (trains/buses)",
+    "zh": "换乘",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "um",
+    "auxiliary": "sein",
+    "participle": "umgestiegen",
+    "forms": {
+      "present": [
+        "steige um",
+        "steigst um",
+        "steigt um",
+        "steigen um",
+        "steigt um",
+        "steigen um"
+      ],
+      "preterite": [
+        "stieg um",
+        "stiegst um",
+        "stieg um",
+        "stiegen um",
+        "stiegt um",
+        "stiegen um"
+      ],
+      "perfect": [
+        "bin umgestiegen",
+        "bist umgestiegen",
+        "ist umgestiegen",
+        "sind umgestiegen",
+        "seid umgestiegen",
+        "sind umgestiegen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-anrufen",
+    "word": "anrufen",
+    "en": "to call (by phone)",
+    "zh": "打电话",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "an",
+    "auxiliary": "haben",
+    "participle": "angerufen",
+    "forms": {
+      "present": [
+        "rufe an",
+        "rufst an",
+        "ruft an",
+        "rufen an",
+        "ruft an",
+        "rufen an"
+      ],
+      "preterite": [
+        "rief an",
+        "riefst an",
+        "rief an",
+        "riefen an",
+        "rieft an",
+        "riefen an"
+      ],
+      "perfect": [
+        "habe angerufen",
+        "hast angerufen",
+        "hat angerufen",
+        "haben angerufen",
+        "habt angerufen",
+        "haben angerufen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-aufstehen",
+    "word": "aufstehen",
+    "en": "to get up; to stand up",
+    "zh": "起床；站起来",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "auf",
+    "auxiliary": "sein",
+    "participle": "aufgestanden",
+    "forms": {
+      "present": [
+        "stehe auf",
+        "stehst auf",
+        "steht auf",
+        "stehen auf",
+        "steht auf",
+        "stehen auf"
+      ],
+      "preterite": [
+        "stand auf",
+        "standest auf",
+        "stand auf",
+        "standen auf",
+        "standet auf",
+        "standen auf"
+      ],
+      "perfect": [
+        "bin aufgestanden",
+        "bist aufgestanden",
+        "ist aufgestanden",
+        "sind aufgestanden",
+        "seid aufgestanden",
+        "sind aufgestanden"
+      ]
+    },
+    "alternatives": {
+      "preterite": {
+        "1": [
+          "standst auf"
+        ]
+      }
+    },
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-einkaufen",
+    "word": "einkaufen",
+    "en": "to shop",
+    "zh": "购物",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "ein",
+    "auxiliary": "haben",
+    "participle": "eingekauft",
+    "forms": {
+      "present": [
+        "kaufe ein",
+        "kaufst ein",
+        "kauft ein",
+        "kaufen ein",
+        "kauft ein",
+        "kaufen ein"
+      ],
+      "preterite": [
+        "kaufte ein",
+        "kauftest ein",
+        "kaufte ein",
+        "kauften ein",
+        "kauftet ein",
+        "kauften ein"
+      ],
+      "perfect": [
+        "habe eingekauft",
+        "hast eingekauft",
+        "hat eingekauft",
+        "haben eingekauft",
+        "habt eingekauft",
+        "haben eingekauft"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-anfangen",
+    "word": "anfangen",
+    "en": "to begin; to start",
+    "zh": "开始",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "an",
+    "auxiliary": "haben",
+    "participle": "angefangen",
+    "forms": {
+      "present": [
+        "fange an",
+        "fängst an",
+        "fängt an",
+        "fangen an",
+        "fangt an",
+        "fangen an"
+      ],
+      "preterite": [
+        "fing an",
+        "fingst an",
+        "fing an",
+        "fingen an",
+        "fingt an",
+        "fingen an"
+      ],
+      "perfect": [
+        "habe angefangen",
+        "hast angefangen",
+        "hat angefangen",
+        "haben angefangen",
+        "habt angefangen",
+        "haben angefangen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-aufh-ren",
+    "word": "aufhören",
+    "en": "to stop; to finish",
+    "zh": "停止；结束",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "auf",
+    "auxiliary": "haben",
+    "participle": "aufgehört",
+    "forms": {
+      "present": [
+        "höre auf",
+        "hörst auf",
+        "hört auf",
+        "hören auf",
+        "hört auf",
+        "hören auf"
+      ],
+      "preterite": [
+        "hörte auf",
+        "hörtest auf",
+        "hörte auf",
+        "hörten auf",
+        "hörtet auf",
+        "hörten auf"
+      ],
+      "perfect": [
+        "habe aufgehört",
+        "hast aufgehört",
+        "hat aufgehört",
+        "haben aufgehört",
+        "habt aufgehört",
+        "haben aufgehört"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-einladen",
+    "word": "einladen",
+    "en": "to invite",
+    "zh": "邀请",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "ein",
+    "auxiliary": "haben",
+    "participle": "eingeladen",
+    "forms": {
+      "present": [
+        "lade ein",
+        "lädst ein",
+        "lädt ein",
+        "laden ein",
+        "ladet ein",
+        "laden ein"
+      ],
+      "preterite": [
+        "lud ein",
+        "ludest ein",
+        "lud ein",
+        "luden ein",
+        "ludet ein",
+        "luden ein"
+      ],
+      "perfect": [
+        "habe eingeladen",
+        "hast eingeladen",
+        "hat eingeladen",
+        "haben eingeladen",
+        "habt eingeladen",
+        "haben eingeladen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-mitbringen",
+    "word": "mitbringen",
+    "en": "to bring along",
+    "zh": "带来；随身带来",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "mit",
+    "auxiliary": "haben",
+    "participle": "mitgebracht",
+    "forms": {
+      "present": [
+        "bringe mit",
+        "bringst mit",
+        "bringt mit",
+        "bringen mit",
+        "bringt mit",
+        "bringen mit"
+      ],
+      "preterite": [
+        "brachte mit",
+        "brachtest mit",
+        "brachte mit",
+        "brachten mit",
+        "brachtet mit",
+        "brachten mit"
+      ],
+      "perfect": [
+        "habe mitgebracht",
+        "hast mitgebracht",
+        "hat mitgebracht",
+        "haben mitgebracht",
+        "habt mitgebracht",
+        "haben mitgebracht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-zur-ckkommen",
+    "word": "zurückkommen",
+    "en": "to come back",
+    "zh": "回来",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "zurück",
+    "auxiliary": "sein",
+    "participle": "zurückgekommen",
+    "forms": {
+      "present": [
+        "komme zurück",
+        "kommst zurück",
+        "kommt zurück",
+        "kommen zurück",
+        "kommt zurück",
+        "kommen zurück"
+      ],
+      "preterite": [
+        "kam zurück",
+        "kamst zurück",
+        "kam zurück",
+        "kamen zurück",
+        "kamt zurück",
+        "kamen zurück"
+      ],
+      "perfect": [
+        "bin zurückgekommen",
+        "bist zurückgekommen",
+        "ist zurückgekommen",
+        "sind zurückgekommen",
+        "seid zurückgekommen",
+        "sind zurückgekommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-aussehen",
+    "word": "aussehen",
+    "en": "to look; to appear",
+    "zh": "看起来",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "aus",
+    "auxiliary": "haben",
+    "participle": "ausgesehen",
+    "forms": {
+      "present": [
+        "sehe aus",
+        "siehst aus",
+        "sieht aus",
+        "sehen aus",
+        "seht aus",
+        "sehen aus"
+      ],
+      "preterite": [
+        "sah aus",
+        "sahst aus",
+        "sah aus",
+        "sahen aus",
+        "saht aus",
+        "sahen aus"
+      ],
+      "perfect": [
+        "habe ausgesehen",
+        "hast ausgesehen",
+        "hat ausgesehen",
+        "haben ausgesehen",
+        "habt ausgesehen",
+        "haben ausgesehen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-teilnehmen",
+    "word": "teilnehmen",
+    "en": "to take part",
+    "zh": "参加",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "teil",
+    "auxiliary": "haben",
+    "participle": "teilgenommen",
+    "forms": {
+      "present": [
+        "nehme teil",
+        "nimmst teil",
+        "nimmt teil",
+        "nehmen teil",
+        "nehmt teil",
+        "nehmen teil"
+      ],
+      "preterite": [
+        "nahm teil",
+        "nahmst teil",
+        "nahm teil",
+        "nahmen teil",
+        "nahmt teil",
+        "nahmen teil"
+      ],
+      "perfect": [
+        "habe teilgenommen",
+        "hast teilgenommen",
+        "hat teilgenommen",
+        "haben teilgenommen",
+        "habt teilgenommen",
+        "haben teilgenommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-vorbereiten",
+    "word": "vorbereiten",
+    "en": "to prepare",
+    "zh": "准备",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "vor",
+    "auxiliary": "haben",
+    "participle": "vorbereitet",
+    "forms": {
+      "present": [
+        "bereite vor",
+        "bereitest vor",
+        "bereitet vor",
+        "bereiten vor",
+        "bereitet vor",
+        "bereiten vor"
+      ],
+      "preterite": [
+        "bereitete vor",
+        "bereitetest vor",
+        "bereitete vor",
+        "bereiteten vor",
+        "bereitetet vor",
+        "bereiteten vor"
+      ],
+      "perfect": [
+        "habe vorbereitet",
+        "hast vorbereitet",
+        "hat vorbereitet",
+        "haben vorbereitet",
+        "habt vorbereitet",
+        "haben vorbereitet"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-erkl-ren",
+    "word": "erklären",
+    "en": "to explain",
+    "zh": "解释",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "erklärt",
+    "forms": {
+      "present": [
+        "erkläre",
+        "erklärst",
+        "erklärt",
+        "erklären",
+        "erklärt",
+        "erklären"
+      ],
+      "preterite": [
+        "erklärte",
+        "erklärtest",
+        "erklärte",
+        "erklärten",
+        "erklärtet",
+        "erklärten"
+      ],
+      "perfect": [
+        "habe erklärt",
+        "hast erklärt",
+        "hat erklärt",
+        "haben erklärt",
+        "habt erklärt",
+        "haben erklärt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-benutzen",
+    "word": "benutzen",
+    "en": "to use",
+    "zh": "使用",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "benutzt",
+    "forms": {
+      "present": [
+        "benutze",
+        "benutzt",
+        "benutzt",
+        "benutzen",
+        "benutzt",
+        "benutzen"
+      ],
+      "preterite": [
+        "benutzte",
+        "benutztest",
+        "benutzte",
+        "benutzten",
+        "benutztet",
+        "benutzten"
+      ],
+      "perfect": [
+        "habe benutzt",
+        "hast benutzt",
+        "hat benutzt",
+        "haben benutzt",
+        "habt benutzt",
+        "haben benutzt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-verstehen",
+    "word": "verstehen",
+    "en": "to understand",
+    "zh": "理解",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verstanden",
+    "forms": {
+      "present": [
+        "verstehe",
+        "verstehst",
+        "versteht",
+        "verstehen",
+        "versteht",
+        "verstehen"
+      ],
+      "preterite": [
+        "verstand",
+        "verstandest",
+        "verstand",
+        "verstanden",
+        "verstandet",
+        "verstanden"
+      ],
+      "perfect": [
+        "habe verstanden",
+        "hast verstanden",
+        "hat verstanden",
+        "haben verstanden",
+        "habt verstanden",
+        "haben verstanden"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-bekommen",
+    "word": "bekommen",
+    "en": "to get; to receive",
+    "zh": "得到；收到",
+    "level": "A1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "bekommen",
+    "forms": {
+      "present": [
+        "bekomme",
+        "bekommst",
+        "bekommt",
+        "bekommen",
+        "bekommt",
+        "bekommen"
+      ],
+      "preterite": [
+        "bekam",
+        "bekamst",
+        "bekam",
+        "bekamen",
+        "bekamt",
+        "bekamen"
+      ],
+      "perfect": [
+        "habe bekommen",
+        "hast bekommen",
+        "hat bekommen",
+        "haben bekommen",
+        "habt bekommen",
+        "haben bekommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-bitten",
+    "word": "bitten",
+    "en": "to ask; to request",
+    "zh": "请求",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gebeten",
+    "forms": {
+      "present": [
+        "bitte",
+        "bittest",
+        "bittet",
+        "bitten",
+        "bittet",
+        "bitten"
+      ],
+      "preterite": [
+        "bat",
+        "batest",
+        "bat",
+        "baten",
+        "batet",
+        "baten"
+      ],
+      "perfect": [
+        "habe gebeten",
+        "hast gebeten",
+        "hat gebeten",
+        "haben gebeten",
+        "habt gebeten",
+        "haben gebeten"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-beginnen",
+    "word": "beginnen",
+    "en": "to begin",
+    "zh": "开始",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "begonnen",
+    "forms": {
+      "present": [
+        "beginne",
+        "beginnst",
+        "beginnt",
+        "beginnen",
+        "beginnt",
+        "beginnen"
+      ],
+      "preterite": [
+        "begann",
+        "begannst",
+        "begann",
+        "begannen",
+        "begannt",
+        "begannen"
+      ],
+      "perfect": [
+        "habe begonnen",
+        "hast begonnen",
+        "hat begonnen",
+        "haben begonnen",
+        "habt begonnen",
+        "haben begonnen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-entscheiden",
+    "word": "entscheiden",
+    "en": "to decide",
+    "zh": "决定",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "entschieden",
+    "forms": {
+      "present": [
+        "entscheide",
+        "entscheidest",
+        "entscheidet",
+        "entscheiden",
+        "entscheidet",
+        "entscheiden"
+      ],
+      "preterite": [
+        "entschied",
+        "entschiedest",
+        "entschied",
+        "entschieden",
+        "entschiedet",
+        "entschieden"
+      ],
+      "perfect": [
+        "habe entschieden",
+        "hast entschieden",
+        "hat entschieden",
+        "haben entschieden",
+        "habt entschieden",
+        "haben entschieden"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-empfehlen",
+    "word": "empfehlen",
+    "en": "to recommend",
+    "zh": "推荐",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "empfohlen",
+    "forms": {
+      "present": [
+        "empfehle",
+        "empfiehlst",
+        "empfiehlt",
+        "empfehlen",
+        "empfehlt",
+        "empfehlen"
+      ],
+      "preterite": [
+        "empfahl",
+        "empfahlst",
+        "empfahl",
+        "empfahlen",
+        "empfahlt",
+        "empfahlen"
+      ],
+      "perfect": [
+        "habe empfohlen",
+        "hast empfohlen",
+        "hat empfohlen",
+        "haben empfohlen",
+        "habt empfohlen",
+        "haben empfohlen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-beschreiben",
+    "word": "beschreiben",
+    "en": "to describe",
+    "zh": "描述",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "beschrieben",
+    "forms": {
+      "present": [
+        "beschreibe",
+        "beschreibst",
+        "beschreibt",
+        "beschreiben",
+        "beschreibt",
+        "beschreiben"
+      ],
+      "preterite": [
+        "beschrieb",
+        "beschriebst",
+        "beschrieb",
+        "beschrieben",
+        "beschriebt",
+        "beschrieben"
+      ],
+      "perfect": [
+        "habe beschrieben",
+        "hast beschrieben",
+        "hat beschrieben",
+        "haben beschrieben",
+        "habt beschrieben",
+        "haben beschrieben"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-vergleichen",
+    "word": "vergleichen",
+    "en": "to compare",
+    "zh": "比较",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verglichen",
+    "forms": {
+      "present": [
+        "vergleiche",
+        "vergleichst",
+        "vergleicht",
+        "vergleichen",
+        "vergleicht",
+        "vergleichen"
+      ],
+      "preterite": [
+        "verglich",
+        "verglichst",
+        "verglich",
+        "verglichen",
+        "verglicht",
+        "verglichen"
+      ],
+      "perfect": [
+        "habe verglichen",
+        "hast verglichen",
+        "hat verglichen",
+        "haben verglichen",
+        "habt verglichen",
+        "haben verglichen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-erlauben",
+    "word": "erlauben",
+    "en": "to allow",
+    "zh": "允许",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "erlaubt",
+    "forms": {
+      "present": [
+        "erlaube",
+        "erlaubst",
+        "erlaubt",
+        "erlauben",
+        "erlaubt",
+        "erlauben"
+      ],
+      "preterite": [
+        "erlaubte",
+        "erlaubtest",
+        "erlaubte",
+        "erlaubten",
+        "erlaubtet",
+        "erlaubten"
+      ],
+      "perfect": [
+        "habe erlaubt",
+        "hast erlaubt",
+        "hat erlaubt",
+        "haben erlaubt",
+        "habt erlaubt",
+        "haben erlaubt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-verbieten",
+    "word": "verbieten",
+    "en": "to forbid",
+    "zh": "禁止",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verboten",
+    "forms": {
+      "present": [
+        "verbiete",
+        "verbietest",
+        "verbietet",
+        "verbieten",
+        "verbietet",
+        "verbieten"
+      ],
+      "preterite": [
+        "verbot",
+        "verbotest",
+        "verbot",
+        "verboten",
+        "verbotet",
+        "verboten"
+      ],
+      "perfect": [
+        "habe verboten",
+        "hast verboten",
+        "hat verboten",
+        "haben verboten",
+        "habt verboten",
+        "haben verboten"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-ausw-hlen",
+    "word": "auswählen",
+    "en": "to select; to choose",
+    "zh": "选择",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "aus",
+    "auxiliary": "haben",
+    "participle": "ausgewählt",
+    "forms": {
+      "present": [
+        "wähle aus",
+        "wählst aus",
+        "wählt aus",
+        "wählen aus",
+        "wählt aus",
+        "wählen aus"
+      ],
+      "preterite": [
+        "wählte aus",
+        "wähltest aus",
+        "wählte aus",
+        "wählten aus",
+        "wähltet aus",
+        "wählten aus"
+      ],
+      "perfect": [
+        "habe ausgewählt",
+        "hast ausgewählt",
+        "hat ausgewählt",
+        "haben ausgewählt",
+        "habt ausgewählt",
+        "haben ausgewählt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-entstehen",
+    "word": "entstehen",
+    "en": "to arise; to develop",
+    "zh": "产生；形成",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "entstanden",
+    "forms": {
+      "present": [
+        "entstehe",
+        "entstehst",
+        "entsteht",
+        "entstehen",
+        "entsteht",
+        "entstehen"
+      ],
+      "preterite": [
+        "entstand",
+        "entstandest",
+        "entstand",
+        "entstanden",
+        "entstandet",
+        "entstanden"
+      ],
+      "perfect": [
+        "bin entstanden",
+        "bist entstanden",
+        "ist entstanden",
+        "sind entstanden",
+        "seid entstanden",
+        "sind entstanden"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-entwickeln",
+    "word": "entwickeln",
+    "en": "to develop",
+    "zh": "发展；开发",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "entwickelt",
+    "forms": {
+      "present": [
+        "entwickle",
+        "entwickelst",
+        "entwickelt",
+        "entwickeln",
+        "entwickelt",
+        "entwickeln"
+      ],
+      "preterite": [
+        "entwickelte",
+        "entwickeltest",
+        "entwickelte",
+        "entwickelten",
+        "entwickeltet",
+        "entwickelten"
+      ],
+      "perfect": [
+        "habe entwickelt",
+        "hast entwickelt",
+        "hat entwickelt",
+        "haben entwickelt",
+        "habt entwickelt",
+        "haben entwickelt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-ver-ndern",
+    "word": "verändern",
+    "en": "to change; to alter",
+    "zh": "改变",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verändert",
+    "forms": {
+      "present": [
+        "verändere",
+        "veränderst",
+        "verändert",
+        "verändern",
+        "verändert",
+        "verändern"
+      ],
+      "preterite": [
+        "veränderte",
+        "verändertest",
+        "veränderte",
+        "veränderten",
+        "verändertet",
+        "veränderten"
+      ],
+      "perfect": [
+        "habe verändert",
+        "hast verändert",
+        "hat verändert",
+        "haben verändert",
+        "habt verändert",
+        "haben verändert"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-verbessern",
+    "word": "verbessern",
+    "en": "to improve",
+    "zh": "改善；提高",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verbessert",
+    "forms": {
+      "present": [
+        "verbessere",
+        "verbesserst",
+        "verbessert",
+        "verbessern",
+        "verbessert",
+        "verbessern"
+      ],
+      "preterite": [
+        "verbesserte",
+        "verbessertest",
+        "verbesserte",
+        "verbesserten",
+        "verbessertet",
+        "verbesserten"
+      ],
+      "perfect": [
+        "habe verbessert",
+        "hast verbessert",
+        "hat verbessert",
+        "haben verbessert",
+        "habt verbessert",
+        "haben verbessert"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-versuchen",
+    "word": "versuchen",
+    "en": "to try; to attempt",
+    "zh": "尝试",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "versucht",
+    "forms": {
+      "present": [
+        "versuche",
+        "versuchst",
+        "versucht",
+        "versuchen",
+        "versucht",
+        "versuchen"
+      ],
+      "preterite": [
+        "versuchte",
+        "versuchtest",
+        "versuchte",
+        "versuchten",
+        "versuchtet",
+        "versuchten"
+      ],
+      "perfect": [
+        "habe versucht",
+        "hast versucht",
+        "hat versucht",
+        "haben versucht",
+        "habt versucht",
+        "haben versucht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-vermeiden",
+    "word": "vermeiden",
+    "en": "to avoid",
+    "zh": "避免",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "vermieden",
+    "forms": {
+      "present": [
+        "vermeide",
+        "vermeidest",
+        "vermeidet",
+        "vermeiden",
+        "vermeidet",
+        "vermeiden"
+      ],
+      "preterite": [
+        "vermied",
+        "vermiedest",
+        "vermied",
+        "vermieden",
+        "vermiedet",
+        "vermieden"
+      ],
+      "perfect": [
+        "habe vermieden",
+        "hast vermieden",
+        "hat vermieden",
+        "haben vermieden",
+        "habt vermieden",
+        "haben vermieden"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-vorschlagen",
+    "word": "vorschlagen",
+    "en": "to suggest; to propose",
+    "zh": "建议；提议",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "vor",
+    "auxiliary": "haben",
+    "participle": "vorgeschlagen",
+    "forms": {
+      "present": [
+        "schlage vor",
+        "schlägst vor",
+        "schlägt vor",
+        "schlagen vor",
+        "schlagt vor",
+        "schlagen vor"
+      ],
+      "preterite": [
+        "schlug vor",
+        "schlugst vor",
+        "schlug vor",
+        "schlugen vor",
+        "schlugt vor",
+        "schlugen vor"
+      ],
+      "perfect": [
+        "habe vorgeschlagen",
+        "hast vorgeschlagen",
+        "hat vorgeschlagen",
+        "haben vorgeschlagen",
+        "habt vorgeschlagen",
+        "haben vorgeschlagen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-feststellen",
+    "word": "feststellen",
+    "en": "to determine; to notice",
+    "zh": "确定；发现",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "fest",
+    "auxiliary": "haben",
+    "participle": "festgestellt",
+    "forms": {
+      "present": [
+        "stelle fest",
+        "stellst fest",
+        "stellt fest",
+        "stellen fest",
+        "stellt fest",
+        "stellen fest"
+      ],
+      "preterite": [
+        "stellte fest",
+        "stelltest fest",
+        "stellte fest",
+        "stellten fest",
+        "stelltet fest",
+        "stellten fest"
+      ],
+      "perfect": [
+        "habe festgestellt",
+        "hast festgestellt",
+        "hat festgestellt",
+        "haben festgestellt",
+        "habt festgestellt",
+        "haben festgestellt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-erreichen",
+    "word": "erreichen",
+    "en": "to reach; to achieve",
+    "zh": "到达；实现",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "erreicht",
+    "forms": {
+      "present": [
+        "erreiche",
+        "erreichst",
+        "erreicht",
+        "erreichen",
+        "erreicht",
+        "erreichen"
+      ],
+      "preterite": [
+        "erreichte",
+        "erreichtest",
+        "erreichte",
+        "erreichten",
+        "erreichtet",
+        "erreichten"
+      ],
+      "perfect": [
+        "habe erreicht",
+        "hast erreicht",
+        "hat erreicht",
+        "haben erreicht",
+        "habt erreicht",
+        "haben erreicht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-wirken",
+    "word": "wirken",
+    "en": "to have an effect; to seem",
+    "zh": "起作用；显得",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gewirkt",
+    "forms": {
+      "present": [
+        "wirke",
+        "wirkst",
+        "wirkt",
+        "wirken",
+        "wirkt",
+        "wirken"
+      ],
+      "preterite": [
+        "wirkte",
+        "wirktest",
+        "wirkte",
+        "wirkten",
+        "wirktet",
+        "wirkten"
+      ],
+      "perfect": [
+        "habe gewirkt",
+        "hast gewirkt",
+        "hat gewirkt",
+        "haben gewirkt",
+        "habt gewirkt",
+        "haben gewirkt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-unterst-tzen",
+    "word": "unterstützen",
+    "en": "to support",
+    "zh": "支持",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "unterstützt",
+    "forms": {
+      "present": [
+        "unterstütze",
+        "unterstützt",
+        "unterstützt",
+        "unterstützen",
+        "unterstützt",
+        "unterstützen"
+      ],
+      "preterite": [
+        "unterstützte",
+        "unterstütztest",
+        "unterstützte",
+        "unterstützten",
+        "unterstütztet",
+        "unterstützten"
+      ],
+      "perfect": [
+        "habe unterstützt",
+        "hast unterstützt",
+        "hat unterstützt",
+        "haben unterstützt",
+        "habt unterstützt",
+        "haben unterstützt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-fehlen",
+    "word": "fehlen",
+    "en": "to be missing; to be absent",
+    "zh": "缺少；不在",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gefehlt",
+    "forms": {
+      "present": [
+        "fehle",
+        "fehlst",
+        "fehlt",
+        "fehlen",
+        "fehlt",
+        "fehlen"
+      ],
+      "preterite": [
+        "fehlte",
+        "fehltest",
+        "fehlte",
+        "fehlten",
+        "fehltet",
+        "fehlten"
+      ],
+      "perfect": [
+        "habe gefehlt",
+        "hast gefehlt",
+        "hat gefehlt",
+        "haben gefehlt",
+        "habt gefehlt",
+        "haben gefehlt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-reichen",
+    "word": "reichen",
+    "en": "to be enough; to pass",
+    "zh": "足够；递给",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gereicht",
+    "forms": {
+      "present": [
+        "reiche",
+        "reichst",
+        "reicht",
+        "reichen",
+        "reicht",
+        "reichen"
+      ],
+      "preterite": [
+        "reichte",
+        "reichtest",
+        "reichte",
+        "reichten",
+        "reichtet",
+        "reichten"
+      ],
+      "perfect": [
+        "habe gereicht",
+        "hast gereicht",
+        "hat gereicht",
+        "haben gereicht",
+        "habt gereicht",
+        "haben gereicht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-schaffen",
+    "word": "schaffen",
+    "en": "to manage; to accomplish",
+    "zh": "完成；办到",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geschafft",
+    "forms": {
+      "present": [
+        "schaffe",
+        "schaffst",
+        "schafft",
+        "schaffen",
+        "schafft",
+        "schaffen"
+      ],
+      "preterite": [
+        "schaffte",
+        "schafftest",
+        "schaffte",
+        "schafften",
+        "schafftet",
+        "schafften"
+      ],
+      "perfect": [
+        "habe geschafft",
+        "hast geschafft",
+        "hat geschafft",
+        "haben geschafft",
+        "habt geschafft",
+        "haben geschafft"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-behandeln",
+    "word": "behandeln",
+    "en": "to treat; to deal with",
+    "zh": "治疗；处理",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "behandelt",
+    "forms": {
+      "present": [
+        "behandle",
+        "behandelst",
+        "behandelt",
+        "behandeln",
+        "behandelt",
+        "behandeln"
+      ],
+      "preterite": [
+        "behandelte",
+        "behandeltest",
+        "behandelte",
+        "behandelten",
+        "behandeltet",
+        "behandelten"
+      ],
+      "perfect": [
+        "habe behandelt",
+        "hast behandelt",
+        "hat behandelt",
+        "haben behandelt",
+        "habt behandelt",
+        "haben behandelt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-w-hlen",
+    "word": "wählen",
+    "en": "to choose; to vote",
+    "zh": "选择；选举",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gewählt",
+    "forms": {
+      "present": [
+        "wähle",
+        "wählst",
+        "wählt",
+        "wählen",
+        "wählt",
+        "wählen"
+      ],
+      "preterite": [
+        "wählte",
+        "wähltest",
+        "wählte",
+        "wählten",
+        "wähltet",
+        "wählten"
+      ],
+      "perfect": [
+        "habe gewählt",
+        "hast gewählt",
+        "hat gewählt",
+        "haben gewählt",
+        "habt gewählt",
+        "haben gewählt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-ver-ffentlichen",
+    "word": "veröffentlichen",
+    "en": "to publish",
+    "zh": "发表；出版",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "veröffentlicht",
+    "forms": {
+      "present": [
+        "veröffentliche",
+        "veröffentlichst",
+        "veröffentlicht",
+        "veröffentlichen",
+        "veröffentlicht",
+        "veröffentlichen"
+      ],
+      "preterite": [
+        "veröffentlichte",
+        "veröffentlichtest",
+        "veröffentlichte",
+        "veröffentlichten",
+        "veröffentlichtet",
+        "veröffentlichten"
+      ],
+      "perfect": [
+        "habe veröffentlicht",
+        "hast veröffentlicht",
+        "hat veröffentlicht",
+        "haben veröffentlicht",
+        "habt veröffentlicht",
+        "haben veröffentlicht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-diskutieren",
+    "word": "diskutieren",
+    "en": "to discuss",
+    "zh": "讨论",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "diskutiert",
+    "forms": {
+      "present": [
+        "diskutiere",
+        "diskutierst",
+        "diskutiert",
+        "diskutieren",
+        "diskutiert",
+        "diskutieren"
+      ],
+      "preterite": [
+        "diskutierte",
+        "diskutiertest",
+        "diskutierte",
+        "diskutierten",
+        "diskutiertet",
+        "diskutierten"
+      ],
+      "perfect": [
+        "habe diskutiert",
+        "hast diskutiert",
+        "hat diskutiert",
+        "haben diskutiert",
+        "habt diskutiert",
+        "haben diskutiert"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-beschliessen",
+    "word": "beschließen",
+    "en": "to decide; to resolve",
+    "zh": "决定；通过",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "beschlossen",
+    "forms": {
+      "present": [
+        "beschließe",
+        "beschließt",
+        "beschließt",
+        "beschließen",
+        "beschließt",
+        "beschließen"
+      ],
+      "preterite": [
+        "beschloss",
+        "beschlossest",
+        "beschloss",
+        "beschlossen",
+        "beschlosst",
+        "beschlossen"
+      ],
+      "perfect": [
+        "habe beschlossen",
+        "hast beschlossen",
+        "hat beschlossen",
+        "haben beschlossen",
+        "habt beschlossen",
+        "haben beschlossen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-verursachen",
+    "word": "verursachen",
+    "en": "to cause",
+    "zh": "造成；引起",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verursacht",
+    "forms": {
+      "present": [
+        "verursache",
+        "verursachst",
+        "verursacht",
+        "verursachen",
+        "verursacht",
+        "verursachen"
+      ],
+      "preterite": [
+        "verursachte",
+        "verursachtest",
+        "verursachte",
+        "verursachten",
+        "verursachtet",
+        "verursachten"
+      ],
+      "perfect": [
+        "habe verursacht",
+        "hast verursacht",
+        "hat verursacht",
+        "haben verursacht",
+        "habt verursacht",
+        "haben verursacht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-f-rdern",
+    "word": "fördern",
+    "en": "to promote; to support",
+    "zh": "促进；资助",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gefördert",
+    "forms": {
+      "present": [
+        "fördere",
+        "förderst",
+        "fördert",
+        "fördern",
+        "fördert",
+        "fördern"
+      ],
+      "preterite": [
+        "förderte",
+        "fördertest",
+        "förderte",
+        "förderten",
+        "fördertet",
+        "förderten"
+      ],
+      "perfect": [
+        "habe gefördert",
+        "hast gefördert",
+        "hat gefördert",
+        "haben gefördert",
+        "habt gefördert",
+        "haben gefördert"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-gelten",
+    "word": "gelten",
+    "en": "to be valid; to apply",
+    "zh": "有效；适用",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gegolten",
+    "forms": {
+      "present": [
+        "gelte",
+        "giltst",
+        "gilt",
+        "gelten",
+        "geltet",
+        "gelten"
+      ],
+      "preterite": [
+        "galt",
+        "galtest",
+        "galt",
+        "galten",
+        "galtet",
+        "galten"
+      ],
+      "perfect": [
+        "habe gegolten",
+        "hast gegolten",
+        "hat gegolten",
+        "haben gegolten",
+        "habt gegolten",
+        "haben gegolten"
+      ]
+    },
+    "alternatives": {
+      "preterite": {
+        "1": [
+          "galtst"
+        ]
+      }
+    },
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-wachsen",
+    "word": "wachsen",
+    "en": "to grow",
+    "zh": "成长；增长",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gewachsen",
+    "forms": {
+      "present": [
+        "wachse",
+        "wächst",
+        "wächst",
+        "wachsen",
+        "wachst",
+        "wachsen"
+      ],
+      "preterite": [
+        "wuchs",
+        "wuchsest",
+        "wuchs",
+        "wuchsen",
+        "wuchst",
+        "wuchsen"
+      ],
+      "perfect": [
+        "bin gewachsen",
+        "bist gewachsen",
+        "ist gewachsen",
+        "sind gewachsen",
+        "seid gewachsen",
+        "sind gewachsen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-steigen",
+    "word": "steigen",
+    "en": "to rise; to climb",
+    "zh": "上升；攀登",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gestiegen",
+    "forms": {
+      "present": [
+        "steige",
+        "steigst",
+        "steigt",
+        "steigen",
+        "steigt",
+        "steigen"
+      ],
+      "preterite": [
+        "stieg",
+        "stiegst",
+        "stieg",
+        "stiegen",
+        "stiegt",
+        "stiegen"
+      ],
+      "perfect": [
+        "bin gestiegen",
+        "bist gestiegen",
+        "ist gestiegen",
+        "sind gestiegen",
+        "seid gestiegen",
+        "sind gestiegen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-sinken",
+    "word": "sinken",
+    "en": "to sink; to decrease",
+    "zh": "下沉；下降",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gesunken",
+    "forms": {
+      "present": [
+        "sinke",
+        "sinkst",
+        "sinkt",
+        "sinken",
+        "sinkt",
+        "sinken"
+      ],
+      "preterite": [
+        "sank",
+        "sankst",
+        "sank",
+        "sanken",
+        "sankt",
+        "sanken"
+      ],
+      "perfect": [
+        "bin gesunken",
+        "bist gesunken",
+        "ist gesunken",
+        "sind gesunken",
+        "seid gesunken",
+        "sind gesunken"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-verbringen",
+    "word": "verbringen",
+    "en": "to spend (time)",
+    "zh": "度过（时间）",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verbracht",
+    "forms": {
+      "present": [
+        "verbringe",
+        "verbringst",
+        "verbringt",
+        "verbringen",
+        "verbringt",
+        "verbringen"
+      ],
+      "preterite": [
+        "verbrachte",
+        "verbrachtest",
+        "verbrachte",
+        "verbrachten",
+        "verbrachtet",
+        "verbrachten"
+      ],
+      "perfect": [
+        "habe verbracht",
+        "hast verbracht",
+        "hat verbracht",
+        "haben verbracht",
+        "habt verbracht",
+        "haben verbracht"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-beitragen",
+    "word": "beitragen",
+    "en": "to contribute",
+    "zh": "贡献；促成",
+    "level": "B2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "bei",
+    "auxiliary": "haben",
+    "participle": "beigetragen",
+    "forms": {
+      "present": [
+        "trage bei",
+        "trägst bei",
+        "trägt bei",
+        "tragen bei",
+        "tragt bei",
+        "tragen bei"
+      ],
+      "preterite": [
+        "trug bei",
+        "trugst bei",
+        "trug bei",
+        "trugen bei",
+        "trugt bei",
+        "trugen bei"
+      ],
+      "perfect": [
+        "habe beigetragen",
+        "hast beigetragen",
+        "hat beigetragen",
+        "haben beigetragen",
+        "habt beigetragen",
+        "haben beigetragen"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-bernehmen",
+    "word": "übernehmen",
+    "en": "to take over; to assume",
+    "zh": "接管；承担",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "übernommen",
+    "forms": {
+      "present": [
+        "übernehme",
+        "übernimmst",
+        "übernimmt",
+        "übernehmen",
+        "übernehmt",
+        "übernehmen"
+      ],
+      "preterite": [
+        "übernahm",
+        "übernahmst",
+        "übernahm",
+        "übernahmen",
+        "übernahmt",
+        "übernahmen"
+      ],
+      "perfect": [
+        "habe übernommen",
+        "hast übernommen",
+        "hat übernommen",
+        "haben übernommen",
+        "habt übernommen",
+        "haben übernommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-erm-glichen",
+    "word": "ermöglichen",
+    "en": "to make possible; to enable",
+    "zh": "使可能；提供机会",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "ermöglicht",
+    "forms": {
+      "present": [
+        "ermögliche",
+        "ermöglichst",
+        "ermöglicht",
+        "ermöglichen",
+        "ermöglicht",
+        "ermöglichen"
+      ],
+      "preterite": [
+        "ermöglichte",
+        "ermöglichtest",
+        "ermöglichte",
+        "ermöglichten",
+        "ermöglichtet",
+        "ermöglichten"
+      ],
+      "perfect": [
+        "habe ermöglicht",
+        "hast ermöglicht",
+        "hat ermöglicht",
+        "haben ermöglicht",
+        "habt ermöglicht",
+        "haben ermöglicht"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-erfolgen",
+    "word": "erfolgen",
+    "en": "to take place; to occur",
+    "zh": "进行；发生",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "erfolgt",
+    "forms": {
+      "present": [
+        "erfolge",
+        "erfolgst",
+        "erfolgt",
+        "erfolgen",
+        "erfolgt",
+        "erfolgen"
+      ],
+      "preterite": [
+        "erfolgte",
+        "erfolgtest",
+        "erfolgte",
+        "erfolgten",
+        "erfolgtet",
+        "erfolgten"
+      ],
+      "perfect": [
+        "habe erfolgt",
+        "hast erfolgt",
+        "hat erfolgt",
+        "haben erfolgt",
+        "habt erfolgt",
+        "haben erfolgt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-umfassen",
+    "word": "umfassen",
+    "en": "to include; to comprise",
+    "zh": "包括；涵盖",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "umfasst",
+    "forms": {
+      "present": [
+        "umfasse",
+        "umfasst",
+        "umfasst",
+        "umfassen",
+        "umfasst",
+        "umfassen"
+      ],
+      "preterite": [
+        "umfasste",
+        "umfasstest",
+        "umfasste",
+        "umfassten",
+        "umfasstet",
+        "umfassten"
+      ],
+      "perfect": [
+        "habe umfasst",
+        "hast umfasst",
+        "hat umfasst",
+        "haben umfasst",
+        "habt umfasst",
+        "haben umfasst"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-ber-cksichtigen",
+    "word": "berücksichtigen",
+    "en": "to consider; to take into account",
+    "zh": "考虑；顾及",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "berücksichtigt",
+    "forms": {
+      "present": [
+        "berücksichtige",
+        "berücksichtigst",
+        "berücksichtigt",
+        "berücksichtigen",
+        "berücksichtigt",
+        "berücksichtigen"
+      ],
+      "preterite": [
+        "berücksichtigte",
+        "berücksichtigtest",
+        "berücksichtigte",
+        "berücksichtigten",
+        "berücksichtigtet",
+        "berücksichtigten"
+      ],
+      "perfect": [
+        "habe berücksichtigt",
+        "hast berücksichtigt",
+        "hat berücksichtigt",
+        "haben berücksichtigt",
+        "habt berücksichtigt",
+        "haben berücksichtigt"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-vermitteln",
+    "word": "vermitteln",
+    "en": "to convey; to mediate",
+    "zh": "传达；介绍",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "vermittelt",
+    "forms": {
+      "present": [
+        "vermittle",
+        "vermittelst",
+        "vermittelt",
+        "vermitteln",
+        "vermittelt",
+        "vermitteln"
+      ],
+      "preterite": [
+        "vermittelte",
+        "vermitteltest",
+        "vermittelte",
+        "vermittelten",
+        "vermitteltet",
+        "vermittelten"
+      ],
+      "perfect": [
+        "habe vermittelt",
+        "hast vermittelt",
+        "hat vermittelt",
+        "haben vermittelt",
+        "habt vermittelt",
+        "haben vermittelt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-beauftragen",
+    "word": "beauftragen",
+    "en": "to commission; to assign",
+    "zh": "委托；指派",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "beauftragt",
+    "forms": {
+      "present": [
+        "beauftrage",
+        "beauftragst",
+        "beauftragt",
+        "beauftragen",
+        "beauftragt",
+        "beauftragen"
+      ],
+      "preterite": [
+        "beauftragte",
+        "beauftragtest",
+        "beauftragte",
+        "beauftragten",
+        "beauftragtet",
+        "beauftragten"
+      ],
+      "perfect": [
+        "habe beauftragt",
+        "hast beauftragt",
+        "hat beauftragt",
+        "haben beauftragt",
+        "habt beauftragt",
+        "haben beauftragt"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-bezeichnen",
+    "word": "bezeichnen",
+    "en": "to describe; to designate",
+    "zh": "称为；标明",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "bezeichnet",
+    "forms": {
+      "present": [
+        "bezeichne",
+        "bezeichnest",
+        "bezeichnet",
+        "bezeichnen",
+        "bezeichnet",
+        "bezeichnen"
+      ],
+      "preterite": [
+        "bezeichnete",
+        "bezeichnetest",
+        "bezeichnete",
+        "bezeichneten",
+        "bezeichnetet",
+        "bezeichneten"
+      ],
+      "perfect": [
+        "habe bezeichnet",
+        "hast bezeichnet",
+        "hat bezeichnet",
+        "haben bezeichnet",
+        "habt bezeichnet",
+        "haben bezeichnet"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-beeinflussen",
+    "word": "beeinflussen",
+    "en": "to influence",
+    "zh": "影响",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "beeinflusst",
+    "forms": {
+      "present": [
+        "beeinflusse",
+        "beeinflusst",
+        "beeinflusst",
+        "beeinflussen",
+        "beeinflusst",
+        "beeinflussen"
+      ],
+      "preterite": [
+        "beeinflusste",
+        "beeinflusstest",
+        "beeinflusste",
+        "beeinflussten",
+        "beeinflusstet",
+        "beeinflussten"
+      ],
+      "perfect": [
+        "habe beeinflusst",
+        "hast beeinflusst",
+        "hat beeinflusst",
+        "haben beeinflusst",
+        "habt beeinflusst",
+        "haben beeinflusst"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-ablehnen",
+    "word": "ablehnen",
+    "en": "to reject; to decline",
+    "zh": "拒绝",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "ab",
+    "auxiliary": "haben",
+    "participle": "abgelehnt",
+    "forms": {
+      "present": [
+        "lehne ab",
+        "lehnst ab",
+        "lehnt ab",
+        "lehnen ab",
+        "lehnt ab",
+        "lehnen ab"
+      ],
+      "preterite": [
+        "lehnte ab",
+        "lehntest ab",
+        "lehnte ab",
+        "lehnten ab",
+        "lehntet ab",
+        "lehnten ab"
+      ],
+      "perfect": [
+        "habe abgelehnt",
+        "hast abgelehnt",
+        "hat abgelehnt",
+        "haben abgelehnt",
+        "habt abgelehnt",
+        "haben abgelehnt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-erscheinen",
+    "word": "erscheinen",
+    "en": "to appear; to be published",
+    "zh": "出现；出版",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "erschienen",
+    "forms": {
+      "present": [
+        "erscheine",
+        "erscheinst",
+        "erscheint",
+        "erscheinen",
+        "erscheint",
+        "erscheinen"
+      ],
+      "preterite": [
+        "erschien",
+        "erschienst",
+        "erschien",
+        "erschienen",
+        "erschient",
+        "erschienen"
+      ],
+      "perfect": [
+        "bin erschienen",
+        "bist erschienen",
+        "ist erschienen",
+        "sind erschienen",
+        "seid erschienen",
+        "sind erschienen"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-gelingen",
+    "word": "gelingen",
+    "en": "to succeed",
+    "zh": "成功；顺利完成",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "sein",
+    "participle": "gelungen",
+    "forms": {
+      "present": [
+        "gelinge",
+        "gelingst",
+        "gelingt",
+        "gelingen",
+        "gelingt",
+        "gelingen"
+      ],
+      "preterite": [
+        "gelang",
+        "gelangst",
+        "gelang",
+        "gelangen",
+        "gelangt",
+        "gelangen"
+      ],
+      "perfect": [
+        "bin gelungen",
+        "bist gelungen",
+        "ist gelungen",
+        "sind gelungen",
+        "seid gelungen",
+        "sind gelungen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-erkennen",
+    "word": "erkennen",
+    "en": "to recognize; to realize",
+    "zh": "认出；意识到",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "erkennt",
+    "forms": {
+      "present": [
+        "erkenne",
+        "erkennst",
+        "erkennt",
+        "erkennen",
+        "erkennt",
+        "erkennen"
+      ],
+      "preterite": [
+        "erkennte",
+        "erkenntest",
+        "erkennte",
+        "erkennten",
+        "erkenntet",
+        "erkennten"
+      ],
+      "perfect": [
+        "habe erkennt",
+        "hast erkennt",
+        "hat erkennt",
+        "haben erkennt",
+        "habt erkennt",
+        "haben erkennt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-berichten",
+    "word": "berichten",
+    "en": "to report",
+    "zh": "报道；报告",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "berichtet",
+    "forms": {
+      "present": [
+        "berichte",
+        "berichtest",
+        "berichtet",
+        "berichten",
+        "berichtet",
+        "berichten"
+      ],
+      "preterite": [
+        "berichtete",
+        "berichtetest",
+        "berichtete",
+        "berichteten",
+        "berichtetet",
+        "berichteten"
+      ],
+      "perfect": [
+        "habe berichtet",
+        "hast berichtet",
+        "hat berichtet",
+        "haben berichtet",
+        "habt berichtet",
+        "haben berichtet"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-verlangen",
+    "word": "verlangen",
+    "en": "to demand; to require",
+    "zh": "要求",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verlangt",
+    "forms": {
+      "present": [
+        "verlange",
+        "verlangst",
+        "verlangt",
+        "verlangen",
+        "verlangt",
+        "verlangen"
+      ],
+      "preterite": [
+        "verlangte",
+        "verlangtest",
+        "verlangte",
+        "verlangten",
+        "verlangtet",
+        "verlangten"
+      ],
+      "perfect": [
+        "habe verlangt",
+        "hast verlangt",
+        "hat verlangt",
+        "haben verlangt",
+        "habt verlangt",
+        "haben verlangt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-berzeugen",
+    "word": "überzeugen",
+    "en": "to convince",
+    "zh": "说服",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "überzeugt",
+    "forms": {
+      "present": [
+        "überzeuge",
+        "überzeugst",
+        "überzeugt",
+        "überzeugen",
+        "überzeugt",
+        "überzeugen"
+      ],
+      "preterite": [
+        "überzeugte",
+        "überzeugtest",
+        "überzeugte",
+        "überzeugten",
+        "überzeugtet",
+        "überzeugten"
+      ],
+      "perfect": [
+        "habe überzeugt",
+        "hast überzeugt",
+        "hat überzeugt",
+        "haben überzeugt",
+        "habt überzeugt",
+        "haben überzeugt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-bestehen",
+    "word": "bestehen",
+    "en": "to exist; to pass",
+    "zh": "存在；通过考试",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "bestanden",
+    "forms": {
+      "present": [
+        "bestehe",
+        "bestehst",
+        "besteht",
+        "bestehen",
+        "besteht",
+        "bestehen"
+      ],
+      "preterite": [
+        "bestand",
+        "bestandest",
+        "bestand",
+        "bestanden",
+        "bestandet",
+        "bestanden"
+      ],
+      "perfect": [
+        "habe bestanden",
+        "hast bestanden",
+        "hat bestanden",
+        "haben bestanden",
+        "habt bestanden",
+        "haben bestanden"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-betreffen",
+    "word": "betreffen",
+    "en": "to concern; to affect",
+    "zh": "涉及；影响",
+    "level": "B2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "betroffen",
+    "forms": {
+      "present": [
+        "betreffe",
+        "betriffst",
+        "betrifft",
+        "betreffen",
+        "betrefft",
+        "betreffen"
+      ],
+      "preterite": [
+        "betraf",
+        "betrafst",
+        "betraf",
+        "betrafen",
+        "betraft",
+        "betrafen"
+      ],
+      "perfect": [
+        "habe betroffen",
+        "hast betroffen",
+        "hat betroffen",
+        "haben betroffen",
+        "habt betroffen",
+        "haben betroffen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-abholen",
+    "word": "abholen",
+    "en": "to pick up",
+    "zh": "接；取",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "ab",
+    "auxiliary": "haben",
+    "participle": "abgeholt",
+    "forms": {
+      "present": [
+        "hole ab",
+        "holst ab",
+        "holt ab",
+        "holen ab",
+        "holt ab",
+        "holen ab"
+      ],
+      "preterite": [
+        "holte ab",
+        "holtest ab",
+        "holte ab",
+        "holten ab",
+        "holtet ab",
+        "holten ab"
+      ],
+      "perfect": [
+        "habe abgeholt",
+        "hast abgeholt",
+        "hat abgeholt",
+        "haben abgeholt",
+        "habt abgeholt",
+        "haben abgeholt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-anmelden",
+    "word": "anmelden",
+    "en": "to register; to sign up",
+    "zh": "登记；报名",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "an",
+    "auxiliary": "haben",
+    "participle": "angemeldet",
+    "forms": {
+      "present": [
+        "melde an",
+        "meldest an",
+        "meldet an",
+        "melden an",
+        "meldet an",
+        "melden an"
+      ],
+      "preterite": [
+        "meldete an",
+        "meldetest an",
+        "meldete an",
+        "meldeten an",
+        "meldetet an",
+        "meldeten an"
+      ],
+      "perfect": [
+        "habe angemeldet",
+        "hast angemeldet",
+        "hat angemeldet",
+        "haben angemeldet",
+        "habt angemeldet",
+        "haben angemeldet"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-mitnehmen",
+    "word": "mitnehmen",
+    "en": "to take along",
+    "zh": "带上",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "mit",
+    "auxiliary": "haben",
+    "participle": "mitgenommen",
+    "forms": {
+      "present": [
+        "nehme mit",
+        "nimmst mit",
+        "nimmt mit",
+        "nehmen mit",
+        "nehmt mit",
+        "nehmen mit"
+      ],
+      "preterite": [
+        "nahm mit",
+        "nahmst mit",
+        "nahm mit",
+        "nahmen mit",
+        "nahmt mit",
+        "nahmen mit"
+      ],
+      "perfect": [
+        "habe mitgenommen",
+        "hast mitgenommen",
+        "hat mitgenommen",
+        "haben mitgenommen",
+        "habt mitgenommen",
+        "haben mitgenommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-aufr-umen",
+    "word": "aufräumen",
+    "en": "to tidy up",
+    "zh": "收拾；整理",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "auf",
+    "auxiliary": "haben",
+    "participle": "aufgeräumt",
+    "forms": {
+      "present": [
+        "räume auf",
+        "räumst auf",
+        "räumt auf",
+        "räumen auf",
+        "räumt auf",
+        "räumen auf"
+      ],
+      "preterite": [
+        "räumte auf",
+        "räumtest auf",
+        "räumte auf",
+        "räumten auf",
+        "räumtet auf",
+        "räumten auf"
+      ],
+      "perfect": [
+        "habe aufgeräumt",
+        "hast aufgeräumt",
+        "hat aufgeräumt",
+        "haben aufgeräumt",
+        "habt aufgeräumt",
+        "haben aufgeräumt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-stattfinden",
+    "word": "stattfinden",
+    "en": "to take place",
+    "zh": "举行；发生",
+    "level": "A2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "statt",
+    "auxiliary": "haben",
+    "participle": "stattgefunden",
+    "forms": {
+      "present": [
+        "finde statt",
+        "findest statt",
+        "findet statt",
+        "finden statt",
+        "findet statt",
+        "finden statt"
+      ],
+      "preterite": [
+        "fand statt",
+        "fandest statt",
+        "fand statt",
+        "fanden statt",
+        "fandet statt",
+        "fanden statt"
+      ],
+      "perfect": [
+        "habe stattgefunden",
+        "hast stattgefunden",
+        "hat stattgefunden",
+        "haben stattgefunden",
+        "habt stattgefunden",
+        "haben stattgefunden"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-f-hren",
+    "word": "führen",
+    "en": "to lead; to guide",
+    "zh": "带领；引导",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geführt",
+    "forms": {
+      "present": [
+        "führe",
+        "führst",
+        "führt",
+        "führen",
+        "führt",
+        "führen"
+      ],
+      "preterite": [
+        "führte",
+        "führtest",
+        "führte",
+        "führten",
+        "führtet",
+        "führten"
+      ],
+      "perfect": [
+        "habe geführt",
+        "hast geführt",
+        "hat geführt",
+        "haben geführt",
+        "habt geführt",
+        "haben geführt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-planen",
+    "word": "planen",
+    "en": "to plan",
+    "zh": "计划",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geplant",
+    "forms": {
+      "present": [
+        "plane",
+        "planst",
+        "plant",
+        "planen",
+        "plant",
+        "planen"
+      ],
+      "preterite": [
+        "plante",
+        "plantest",
+        "plante",
+        "planten",
+        "plantet",
+        "planten"
+      ],
+      "perfect": [
+        "habe geplant",
+        "hast geplant",
+        "hat geplant",
+        "haben geplant",
+        "habt geplant",
+        "haben geplant"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-hoffen",
+    "word": "hoffen",
+    "en": "to hope",
+    "zh": "希望",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gehofft",
+    "forms": {
+      "present": [
+        "hoffe",
+        "hoffst",
+        "hofft",
+        "hoffen",
+        "hofft",
+        "hoffen"
+      ],
+      "preterite": [
+        "hoffte",
+        "hofftest",
+        "hoffte",
+        "hofften",
+        "hofftet",
+        "hofften"
+      ],
+      "perfect": [
+        "habe gehofft",
+        "hast gehofft",
+        "hat gehofft",
+        "haben gehofft",
+        "habt gehofft",
+        "haben gehofft"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A2",
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-feiern",
+    "word": "feiern",
+    "en": "to celebrate",
+    "zh": "庆祝",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gefeiert",
+    "forms": {
+      "present": [
+        "feiere",
+        "feierst",
+        "feiert",
+        "feiern",
+        "feiert",
+        "feiern"
+      ],
+      "preterite": [
+        "feierte",
+        "feiertest",
+        "feierte",
+        "feierten",
+        "feiertet",
+        "feierten"
+      ],
+      "perfect": [
+        "habe gefeiert",
+        "hast gefeiert",
+        "hat gefeiert",
+        "haben gefeiert",
+        "habt gefeiert",
+        "haben gefeiert"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-annehmen",
+    "word": "annehmen",
+    "en": "to accept; to assume",
+    "zh": "接受；假设",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "an",
+    "auxiliary": "haben",
+    "participle": "angenommen",
+    "forms": {
+      "present": [
+        "nehme an",
+        "nimmst an",
+        "nimmt an",
+        "nehmen an",
+        "nehmt an",
+        "nehmen an"
+      ],
+      "preterite": [
+        "nahm an",
+        "nahmst an",
+        "nahm an",
+        "nahmen an",
+        "nahmt an",
+        "nahmen an"
+      ],
+      "perfect": [
+        "habe angenommen",
+        "hast angenommen",
+        "hat angenommen",
+        "haben angenommen",
+        "habt angenommen",
+        "haben angenommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-ausdr-cken",
+    "word": "ausdrücken",
+    "en": "to express",
+    "zh": "表达",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "aus",
+    "auxiliary": "haben",
+    "participle": "ausgedrückt",
+    "forms": {
+      "present": [
+        "drücke aus",
+        "drückst aus",
+        "drückt aus",
+        "drücken aus",
+        "drückt aus",
+        "drücken aus"
+      ],
+      "preterite": [
+        "drückte aus",
+        "drücktest aus",
+        "drückte aus",
+        "drückten aus",
+        "drücktet aus",
+        "drückten aus"
+      ],
+      "perfect": [
+        "habe ausgedrückt",
+        "hast ausgedrückt",
+        "hat ausgedrückt",
+        "haben ausgedrückt",
+        "habt ausgedrückt",
+        "haben ausgedrückt"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-einf-hren",
+    "word": "einführen",
+    "en": "to introduce; to implement",
+    "zh": "引入；实施",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "ein",
+    "auxiliary": "haben",
+    "participle": "eingeführt",
+    "forms": {
+      "present": [
+        "führe ein",
+        "führst ein",
+        "führt ein",
+        "führen ein",
+        "führt ein",
+        "führen ein"
+      ],
+      "preterite": [
+        "führte ein",
+        "führtest ein",
+        "führte ein",
+        "führten ein",
+        "führtet ein",
+        "führten ein"
+      ],
+      "perfect": [
+        "habe eingeführt",
+        "hast eingeführt",
+        "hat eingeführt",
+        "haben eingeführt",
+        "habt eingeführt",
+        "haben eingeführt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-einhalten",
+    "word": "einhalten",
+    "en": "to comply with; to keep",
+    "zh": "遵守；保持",
+    "level": "B2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "ein",
+    "auxiliary": "haben",
+    "participle": "eingehalten",
+    "forms": {
+      "present": [
+        "halte ein",
+        "hältst ein",
+        "hält ein",
+        "halten ein",
+        "haltet ein",
+        "halten ein"
+      ],
+      "preterite": [
+        "hielt ein",
+        "hieltest ein",
+        "hielt ein",
+        "hielten ein",
+        "hieltet ein",
+        "hielten ein"
+      ],
+      "perfect": [
+        "habe eingehalten",
+        "hast eingehalten",
+        "hat eingehalten",
+        "haben eingehalten",
+        "habt eingehalten",
+        "haben eingehalten"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-einsetzen",
+    "word": "einsetzen",
+    "en": "to use; to deploy",
+    "zh": "使用；投入",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "ein",
+    "auxiliary": "haben",
+    "participle": "eingesetzt",
+    "forms": {
+      "present": [
+        "setze ein",
+        "setzt ein",
+        "setzt ein",
+        "setzen ein",
+        "setzt ein",
+        "setzen ein"
+      ],
+      "preterite": [
+        "setzte ein",
+        "setztest ein",
+        "setzte ein",
+        "setzten ein",
+        "setztet ein",
+        "setzten ein"
+      ],
+      "perfect": [
+        "habe eingesetzt",
+        "hast eingesetzt",
+        "hat eingesetzt",
+        "haben eingesetzt",
+        "habt eingesetzt",
+        "haben eingesetzt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-enthalten",
+    "word": "enthalten",
+    "en": "to contain",
+    "zh": "包含",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "enthalten",
+    "forms": {
+      "present": [
+        "enthalte",
+        "enthältst",
+        "enthält",
+        "enthalten",
+        "enthaltet",
+        "enthalten"
+      ],
+      "preterite": [
+        "enthielt",
+        "enthieltest",
+        "enthielt",
+        "enthielten",
+        "enthieltet",
+        "enthielten"
+      ],
+      "perfect": [
+        "habe enthalten",
+        "hast enthalten",
+        "hat enthalten",
+        "haben enthalten",
+        "habt enthalten",
+        "haben enthalten"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-erledigen",
+    "word": "erledigen",
+    "en": "to complete; to take care of",
+    "zh": "处理；完成",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "erledigt",
+    "forms": {
+      "present": [
+        "erledige",
+        "erledigst",
+        "erledigt",
+        "erledigen",
+        "erledigt",
+        "erledigen"
+      ],
+      "preterite": [
+        "erledigte",
+        "erledigtest",
+        "erledigte",
+        "erledigten",
+        "erledigtet",
+        "erledigten"
+      ],
+      "perfect": [
+        "habe erledigt",
+        "hast erledigt",
+        "hat erledigt",
+        "haben erledigt",
+        "habt erledigt",
+        "haben erledigt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-erfordern",
+    "word": "erfordern",
+    "en": "to require",
+    "zh": "需要；要求",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "erfordert",
+    "forms": {
+      "present": [
+        "erfordere",
+        "erforderst",
+        "erfordert",
+        "erfordern",
+        "erfordert",
+        "erfordern"
+      ],
+      "preterite": [
+        "erforderte",
+        "erfordertest",
+        "erforderte",
+        "erforderten",
+        "erfordertet",
+        "erforderten"
+      ],
+      "perfect": [
+        "habe erfordert",
+        "hast erfordert",
+        "hat erfordert",
+        "haben erfordert",
+        "habt erfordert",
+        "haben erfordert"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-erf-llen",
+    "word": "erfüllen",
+    "en": "to fulfill",
+    "zh": "履行；满足",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "erfüllt",
+    "forms": {
+      "present": [
+        "erfülle",
+        "erfüllst",
+        "erfüllt",
+        "erfüllen",
+        "erfüllt",
+        "erfüllen"
+      ],
+      "preterite": [
+        "erfüllte",
+        "erfülltest",
+        "erfüllte",
+        "erfüllten",
+        "erfülltet",
+        "erfüllten"
+      ],
+      "perfect": [
+        "habe erfüllt",
+        "hast erfüllt",
+        "hat erfüllt",
+        "haben erfüllt",
+        "habt erfüllt",
+        "haben erfüllt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-festlegen",
+    "word": "festlegen",
+    "en": "to determine; to set",
+    "zh": "确定；规定",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "fest",
+    "auxiliary": "haben",
+    "participle": "festgelegt",
+    "forms": {
+      "present": [
+        "lege fest",
+        "legst fest",
+        "legt fest",
+        "legen fest",
+        "legt fest",
+        "legen fest"
+      ],
+      "preterite": [
+        "legte fest",
+        "legtest fest",
+        "legte fest",
+        "legten fest",
+        "legtet fest",
+        "legten fest"
+      ],
+      "perfect": [
+        "habe festgelegt",
+        "hast festgelegt",
+        "hat festgelegt",
+        "haben festgelegt",
+        "habt festgelegt",
+        "haben festgelegt"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-herausfinden",
+    "word": "herausfinden",
+    "en": "to find out",
+    "zh": "查明；发现",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "heraus",
+    "auxiliary": "haben",
+    "participle": "herausgefunden",
+    "forms": {
+      "present": [
+        "finde heraus",
+        "findest heraus",
+        "findet heraus",
+        "finden heraus",
+        "findet heraus",
+        "finden heraus"
+      ],
+      "preterite": [
+        "fand heraus",
+        "fandest heraus",
+        "fand heraus",
+        "fanden heraus",
+        "fandet heraus",
+        "fanden heraus"
+      ],
+      "perfect": [
+        "habe herausgefunden",
+        "hast herausgefunden",
+        "hat herausgefunden",
+        "haben herausgefunden",
+        "habt herausgefunden",
+        "haben herausgefunden"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-hinterlassen",
+    "word": "hinterlassen",
+    "en": "to leave behind",
+    "zh": "留下",
+    "level": "B2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "hinterlassen",
+    "forms": {
+      "present": [
+        "hinterlasse",
+        "hinterlässt",
+        "hinterlässt",
+        "hinterlassen",
+        "hinterlasst",
+        "hinterlassen"
+      ],
+      "preterite": [
+        "hinterließ",
+        "hinterließest",
+        "hinterließ",
+        "hinterließen",
+        "hinterließt",
+        "hinterließen"
+      ],
+      "perfect": [
+        "habe hinterlassen",
+        "hast hinterlassen",
+        "hat hinterlassen",
+        "haben hinterlassen",
+        "habt hinterlassen",
+        "haben hinterlassen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-hervorheben",
+    "word": "hervorheben",
+    "en": "to emphasize",
+    "zh": "强调；突出",
+    "level": "B2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "hervor",
+    "auxiliary": "haben",
+    "participle": "hervorgehoben",
+    "forms": {
+      "present": [
+        "hebe hervor",
+        "hebst hervor",
+        "hebt hervor",
+        "heben hervor",
+        "hebt hervor",
+        "heben hervor"
+      ],
+      "preterite": [
+        "hob hervor",
+        "hobst hervor",
+        "hob hervor",
+        "hoben hervor",
+        "hobt hervor",
+        "hoben hervor"
+      ],
+      "perfect": [
+        "habe hervorgehoben",
+        "hast hervorgehoben",
+        "hat hervorgehoben",
+        "haben hervorgehoben",
+        "habt hervorgehoben",
+        "haben hervorgehoben"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-reagieren",
+    "word": "reagieren",
+    "en": "to react",
+    "zh": "反应",
+    "level": "B1",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "reagiert",
+    "forms": {
+      "present": [
+        "reagiere",
+        "reagierst",
+        "reagiert",
+        "reagieren",
+        "reagiert",
+        "reagieren"
+      ],
+      "preterite": [
+        "reagierte",
+        "reagiertest",
+        "reagierte",
+        "reagierten",
+        "reagiertet",
+        "reagierten"
+      ],
+      "perfect": [
+        "habe reagiert",
+        "hast reagiert",
+        "hat reagiert",
+        "haben reagiert",
+        "habt reagiert",
+        "haben reagiert"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc A2"
+    ]
+  },
+  {
+    "id": "verb-scheinen",
+    "word": "scheinen",
+    "en": "to seem; to shine",
+    "zh": "似乎；发光",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "geschienen",
+    "forms": {
+      "present": [
+        "scheine",
+        "scheinst",
+        "scheint",
+        "scheinen",
+        "scheint",
+        "scheinen"
+      ],
+      "preterite": [
+        "schien",
+        "schienst",
+        "schien",
+        "schienen",
+        "schient",
+        "schienen"
+      ],
+      "perfect": [
+        "habe geschienen",
+        "hast geschienen",
+        "hat geschienen",
+        "haben geschienen",
+        "habt geschienen",
+        "haben geschienen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe A1",
+      "Goethe A2",
+      "Goethe B1",
+      "telc A1"
+    ]
+  },
+  {
+    "id": "verb-verf-gen",
+    "word": "verfügen",
+    "en": "to have at one's disposal",
+    "zh": "拥有；支配",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verfügt",
+    "forms": {
+      "present": [
+        "verfüge",
+        "verfügst",
+        "verfügt",
+        "verfügen",
+        "verfügt",
+        "verfügen"
+      ],
+      "preterite": [
+        "verfügte",
+        "verfügtest",
+        "verfügte",
+        "verfügten",
+        "verfügtet",
+        "verfügten"
+      ],
+      "perfect": [
+        "habe verfügt",
+        "hast verfügt",
+        "hat verfügt",
+        "haben verfügt",
+        "habt verfügt",
+        "haben verfügt"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-voraussetzen",
+    "word": "voraussetzen",
+    "en": "to presuppose; to require",
+    "zh": "以……为前提；要求",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "voraus",
+    "auxiliary": "haben",
+    "participle": "vorausgesetzt",
+    "forms": {
+      "present": [
+        "setze voraus",
+        "setzt voraus",
+        "setzt voraus",
+        "setzen voraus",
+        "setzt voraus",
+        "setzen voraus"
+      ],
+      "preterite": [
+        "setzte voraus",
+        "setztest voraus",
+        "setzte voraus",
+        "setzten voraus",
+        "setztet voraus",
+        "setzten voraus"
+      ],
+      "perfect": [
+        "habe vorausgesetzt",
+        "hast vorausgesetzt",
+        "hat vorausgesetzt",
+        "haben vorausgesetzt",
+        "habt vorausgesetzt",
+        "haben vorausgesetzt"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-wahrnehmen",
+    "word": "wahrnehmen",
+    "en": "to perceive; to attend",
+    "zh": "察觉；出席",
+    "level": "B2",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "wahr",
+    "auxiliary": "haben",
+    "participle": "wahrgenommen",
+    "forms": {
+      "present": [
+        "nehme wahr",
+        "nimmst wahr",
+        "nimmt wahr",
+        "nehmen wahr",
+        "nehmt wahr",
+        "nehmen wahr"
+      ],
+      "preterite": [
+        "nahm wahr",
+        "nahmst wahr",
+        "nahm wahr",
+        "nahmen wahr",
+        "nahmt wahr",
+        "nahmen wahr"
+      ],
+      "perfect": [
+        "habe wahrgenommen",
+        "hast wahrgenommen",
+        "hat wahrgenommen",
+        "haben wahrgenommen",
+        "habt wahrgenommen",
+        "haben wahrgenommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-zunehmen",
+    "word": "zunehmen",
+    "en": "to increase; to gain weight",
+    "zh": "增加；体重增加",
+    "level": "B1",
+    "kind": "unregelmäßig",
+    "category": "",
+    "separable": true,
+    "prefix": "zu",
+    "auxiliary": "haben",
+    "participle": "zugenommen",
+    "forms": {
+      "present": [
+        "nehme zu",
+        "nimmst zu",
+        "nimmt zu",
+        "nehmen zu",
+        "nehmt zu",
+        "nehmen zu"
+      ],
+      "preterite": [
+        "nahm zu",
+        "nahmst zu",
+        "nahm zu",
+        "nahmen zu",
+        "nahmt zu",
+        "nahmen zu"
+      ],
+      "perfect": [
+        "habe zugenommen",
+        "hast zugenommen",
+        "hat zugenommen",
+        "haben zugenommen",
+        "habt zugenommen",
+        "haben zugenommen"
+      ]
+    },
+    "alternatives": {},
+    "sources": [
+      "Goethe B1",
+      "telc B1"
+    ]
+  },
+  {
+    "id": "verb-verhandeln",
+    "word": "verhandeln",
+    "en": "to negotiate",
+    "zh": "谈判；协商",
+    "level": "B2",
+    "kind": "regelmäßig",
+    "category": "",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "verhandelt",
+    "forms": {
+      "present": [
+        "verhandle",
+        "verhandelst",
+        "verhandelt",
+        "verhandeln",
+        "verhandelt",
+        "verhandeln"
+      ],
+      "preterite": [
+        "verhandelte",
+        "verhandeltest",
+        "verhandelte",
+        "verhandelten",
+        "verhandeltet",
+        "verhandelten"
+      ],
+      "perfect": [
+        "habe verhandelt",
+        "hast verhandelt",
+        "hat verhandelt",
+        "haben verhandelt",
+        "habt verhandelt",
+        "haben verhandelt"
+      ]
+    },
+    "alternatives": {},
+    "sources": []
+  },
+  {
+    "id": "verb-sich-freuen",
+    "word": "sich freuen",
+    "en": "to be happy; to look forward to",
+    "zh": "高兴；期待",
+    "level": "A1",
+    "kind": "regelmäßig",
+    "category": "Reflexiv",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "gefreut",
+    "forms": {
+      "present": [
+        "freue mich",
+        "freust dich",
+        "freut sich",
+        "freuen uns",
+        "freut euch",
+        "freuen sich"
+      ],
+      "preterite": [
+        "freute mich",
+        "freutest dich",
+        "freute sich",
+        "freuten uns",
+        "freutet euch",
+        "freuten sich"
+      ],
+      "perfect": [
+        "habe mich gefreut",
+        "hast dich gefreut",
+        "hat sich gefreut",
+        "haben uns gefreut",
+        "habt euch gefreut",
+        "haben sich gefreut"
+      ]
+    },
+    "sources": [
+      "Goethe B1"
+    ]
+  },
+  {
+    "id": "verb-sich-interessieren",
+    "word": "sich interessieren",
+    "en": "to be interested",
+    "zh": "感兴趣",
+    "level": "A2",
+    "kind": "regelmäßig",
+    "category": "Reflexiv",
+    "separable": false,
+    "prefix": "",
+    "auxiliary": "haben",
+    "participle": "interessiert",
+    "forms": {
+      "present": [
+        "interessiere mich",
+        "interessierst dich",
+        "interessiert sich",
+        "interessieren uns",
+        "interessiert euch",
+        "interessieren sich"
+      ],
+      "preterite": [
+        "interessierte mich",
+        "interessiertest dich",
+        "interessierte sich",
+        "interessierten uns",
+        "interessiertet euch",
+        "interessierten sich"
+      ],
+      "perfect": [
+        "habe mich interessiert",
+        "hast dich interessiert",
+        "hat sich interessiert",
+        "haben uns interessiert",
+        "habt euch interessiert",
+        "haben sich interessiert"
+      ]
+    },
+    "sources": []
+  }
+]

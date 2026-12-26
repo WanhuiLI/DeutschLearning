@@ -1,19 +1,24 @@
-# 名词卡 · Deutsch
+# 德语学习卡 · Deutsch
 
-一个适合 iPhone Safari 的德语闪卡 PWA。名词卡正面显示英文，可切换中文；翻开后显示德语名词、冠词、级别和设备合成的德语发音。选择“再考我一次”会把卡片排到稍后；选择“再也别出现”会移到“已掌握”列表，之后仍可单独复习或移回日常卡组。
+一个适合 iPhone Safari 的德语学习 PWA。首页下拉菜单可切换名词和动词变位模块。复习进度保存在当前设备。
 
-## 词库范围与来源
+## 模块 1：名词
 
-当前有 1,097 张名词卡，其中 946 张可对应到 Goethe A1–B1、telc《Einfach gut!》A1–B1 或 telc《Einfach besser! 500》B2 的词目，另有 151 张精选补充词。卡片背面显示复数和名词变格类型：强变化、弱变化（N-Deklination）或混合变化；少数不可数词标为“无常用复数”，复数名词单独标注。词条释义由本项目自行编写，没有复制来源中的例句或整段释义。
+当前有 1,097 张名词卡，其中 946 张可对应到 Goethe A1–B1、telc《Einfach gut!》A1–B1 或 telc《Einfach besser! 500》B2 的词目，另有 151 张精选补充词。卡背显示冠词、复数和强/弱/混合变格类型；正面以英文提示，可切换中文。网页语音使用设备的德语语音。
 
-这还不是官方词表的完整合并，尤其 B1–B2 仍有很多词未加入。Goethe 的考试词表范围为 A1–B1；Goethe 没有覆盖所有通用 B2 词汇的完整考试名词表。telc B2 这份《Einfach besser! 500》面向职业德语，不能代表通用 B2 全部名词。来源入口：[Goethe 考试准备页](https://www.goethe.de/de/spr/prf.html)、[telc 下载中心](https://www.telc.net/lehrmaterialien/downloadbereich/)。
+## 模块 2：动词变位
+
+当前准备了 173 个 A1–B2 常用动词学习条目，其中 158 个能与 Goethe 或 telc 词目对应；等级用于学习参考，词库不是官方完整清单。每轮练一个动词的六个人称，固定顺序为 ich、du、er/sie/es、wir、ihr、sie/Sie。可以练 Präsens、Präteritum 和 Perfekt；Perfekt 的每个人称都要求输入助动词与 Partizip II，例如 `habe gemacht`。答案直接拼写，支持 ä/ö/ü/ß 快捷输入。
+
+进度按“动词 + 时态”分别保存在本机。Präteritum 的可接受变体会一并判对；当前 Perfekt 以数据中标注的常用助动词为准。词库仍是精选集，不代表 A1–B2 所有动词。
+
+来源入口：[Goethe 考试准备页](https://www.goethe.de/de/spr/prf.html)、[telc 下载中心](https://www.telc.net/lehrmaterialien/downloadbereich/)。Goethe 的考试词表范围为 A1–B1，没有覆盖所有通用 B2 词汇的完整考试表；telc《Einfach besser! 500》属于职业德语材料。
 
 ## 后续模块建议
 
-1. **名词**：冠词、复数、强/弱/混合变格，以及常见复合词拆分。
-2. **动词变位**：按人称练 Präsens；另练 Präteritum、Partizip II、haben/sein 助动词，并标记规则、不规则、可分前缀。
-3. **动词词族**：以词根分组，比较可分与不可分前缀、搭配和含义变化。
-4. **搭配与支配**：动词 + 介词 + 格，以及常用名词搭配，适合从 B1 向 B2 过渡。
+1. **动词词族**：以词根分组，比较可分与不可分前缀、搭配和含义变化。
+2. **形容词词尾**：按冠词类型、性、数和格练直接拼写。
+3. **搭配与支配**：动词 + 介词 + 格，以及常用名词搭配，适合从 B1 向 B2 过渡。
 
 每个模块用自己的题卡结构和出题方式，复用同一套进度、间隔复习、筛选、音频和本地存储。
 
@@ -36,7 +41,8 @@ iPhone 的普通网页应用不能直接提供系统桌面小组件。可选用 
 ## 文件
 
 - `index.html`：界面与样式
-- `app.js`：词库、闪卡和复习逻辑
+- `app.js`：名词卡和复习逻辑
+- `verb-module.js`、`verbs.json`：动词题型、动词词库和变位数据
 - `manifest.webmanifest`、`sw.js`：主屏幕与离线支持
 - `icon-512.png`、`apple-touch-icon.png`：应用图标
 - `Wortkarte-Widget.js`：可选的 Scriptable 桌面小组件脚本
